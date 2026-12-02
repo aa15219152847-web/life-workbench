@@ -1,6 +1,62 @@
 {
- "updated_at": "2026-12-01 02:21",
+ "updated_at": "2026-12-02 02:47",
  "ai": [
+  {
+   "category": "ai",
+   "title": "请升级：Docker 沙箱曝泄密漏洞，影响 OpenAI、GitHub 等 AI 服务",
+   "summary": "",
+   "link": "https://www.ithome.com/1/035/419.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "三星 AI 电视商标 TVi 申请曝光，参考手机品类划分 Core / Pro / Ultra 档位",
+   "summary": "",
+   "link": "https://www.ithome.com/1/035/388.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "百度开源文心 Unlimited SVG：基于 DeepSeek-OCR，照片一键变可编辑矢量图",
+   "summary": "",
+   "link": "https://www.ithome.com/1/035/053.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "人类必须掌控方向盘：谷歌 DeepMind 哈萨比斯力挺英国首相，呼吁全球共管 AI 风险",
+   "summary": "",
+   "link": "https://www.ithome.com/1/035/006.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "松口气：21 位顶尖专家评估 Anthropic 量子加密研究，具有学术价值、尚无现实威胁",
+   "summary": "",
+   "link": "https://www.ithome.com/1/034/975.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "Counterpoint：长期协议已锁定 NAND 厂商 2027-2028 年过半产能",
+   "summary": "",
+   "link": "https://www.ithome.com/1/034/949.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "Rust 编写：AI 助力开源 Linux 显卡驱动，性能较英伟达原版最高提升 23%",
+   "summary": "",
+   "link": "https://www.ithome.com/1/034/848.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
   {
    "category": "ai",
    "title": "“手搓代码时代已结束”：微软 Copilot 负责人称未来编程会“说人话”就行，推荐试用 Claude Code 等",
@@ -104,248 +160,200 @@
    "link": "https://www.ithome.com/1/033/838.htm",
    "source": "IT之家",
    "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "要求遏制 AI 发展脚步：抗议者在 Anthropic 总部绝食已至第 4 天，抗议“AI 自我进化”",
-   "summary": "",
-   "link": "https://www.ithome.com/1/033/833.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "Edge 浏览器右键菜单不加新 AI 了，微软对搁置可能造成的不便深表歉意",
-   "summary": "",
-   "link": "https://www.ithome.com/1/033/810.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "卡巴斯基 CEO 警告：AI 短期内未必毁灭人类，但正成为黑客新武器",
-   "summary": "",
-   "link": "https://www.ithome.com/1/033/532.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "Ubuntu 新桌面启动器曝光：找应用、找文件、问 AI 一站完成",
-   "summary": "",
-   "link": "https://www.ithome.com/1/033/525.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "一个标签页曾吃掉 8.4GB 内存：谷歌称已修复 Chrome 浏览器 Gemini 吃内存问题",
-   "summary": "",
-   "link": "https://www.ithome.com/1/033/416.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "全球近 3 万开发者洞察：JetBrains 称 55% 受访者认为 AI 提高其创造力",
-   "summary": "",
-   "link": "https://www.ithome.com/1/033/368.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "不到 90 天从空地到建筑群：SpaceX 数据中心已初具规模，网友直呼“中国速度”",
-   "summary": "",
-   "link": "https://www.ithome.com/1/033/342.htm",
-   "source": "IT之家",
-   "published_at": ""
   }
  ],
  "finance": [
   {
    "category": "finance",
-   "title": "我国成功发射天罡系统01组卫星",
-   "summary": "北京时间2026年12月1日9时49分，我国太原卫星发射中心在广东阳江附近海域使用力箭一号遥十七运载火箭，成功将天罡系统01组卫星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。此次任务是力箭一号运载火箭的第17次飞行。（央视新闻）",
-   "link": "https://wallstreetcn.com/news/global/3208311",
+   "title": "美国纽约州民主党众议员Gregory Meeks：有些事情黄仁勋本该记得更清楚。 在某些时刻黄仁勋也",
+   "summary": "美国纽约州民主党众议员Gregory Meeks：有些事情黄仁勋本该记得更清楚。 在某些时刻黄仁勋也坦率地表达了自己的立场。",
+   "link": "https://wallstreetcn.com/news/global/3209088",
    "source": "华尔街见闻",
-   "published_at": "2026-12-01 02:18"
+   "published_at": "2026-12-02 02:45"
   },
   {
    "category": "finance",
-   "title": "北京11月二手住宅网签14945套 环比增长14.2%",
-   "summary": "北京链家研究院根据北京市住建委官网数据统计，11月北京市二手住宅网签量为14945套，同比增长3.5%，环比增长14.2%。北京链家研究院分析师冷会表示，网签量环比增长主要是因为10月份基数低，而10月份网签量较低主要受国庆假期影响。",
-   "link": "https://wallstreetcn.com/news/global/3208310",
+   "title": "美国纽约州民主党众议员Gregory Meeks：黄仁勋表示英伟达所作所为均在法律允许范围内。",
+   "summary": "美国纽约州民主党众议员Gregory Meeks：黄仁勋表示英伟达所作所为均在法律允许范围内。",
+   "link": "https://wallstreetcn.com/news/global/3209087",
    "source": "华尔街见闻",
-   "published_at": "2026-12-01 02:17"
+   "published_at": "2026-12-02 02:43"
   },
   {
    "category": "finance",
-   "title": "深圳11月一二手商品房合计网签9296套 环比上涨6%",
-   "summary": "据乐有家研究中心监测数据，今年11月深圳一二手商品房合计网签9296套，环比上涨6%，同比上涨2%；一二手商品住宅网签合计6801套，环比下跌2%，同比下跌4%。其中，一手住宅预售网签1665套，环比上涨16%，同比回落2%；现售网签1002套，环比回落14%，同比上涨7%；预售与现售住宅合计网签2667套，环比上涨3%，同比上涨1%。当月二手住宅网签4134套，环比回落5%，同比回落8%。",
-   "link": "https://wallstreetcn.com/news/global/3208309",
+   "title": "恒生科技指数盘中下跌2%。",
+   "summary": "恒生科技指数盘中下跌2%。",
+   "link": "https://wallstreetcn.com/news/global/3209085",
    "source": "华尔街见闻",
-   "published_at": "2026-12-01 02:16"
+   "published_at": "2026-12-02 02:41"
   },
   {
    "category": "finance",
-   "title": "陕西发行5年期其他专项地方债，规模9.8000亿元，发行利率1.3800%，边际倍数1.99倍，倍数",
-   "summary": "陕西发行5年期其他专项地方债，规模9.8000亿元，发行利率1.3800%，边际倍数1.99倍，倍数预期1.38； 陕西发行7年期棚改专项地方债，规模1.1000亿元，发行利率1.4800%，边际倍数1.82倍，倍数预期1.48； 陕西发行10年期其他专项地方债，规模5.1400亿元，发行利率1.6400%，边际倍数2.20倍，倍数预期1.64； 陕西发行20年期其他专项地方债，规模53.5300",
-   "link": "https://wallstreetcn.com/news/global/3208308",
+   "title": "美国纽约州民主党众议员Gregory Meeks：黄仁勋未援引行政特权，也未援引宪法第五修正案保持沉",
+   "summary": "美国纽约州民主党众议员Gregory Meeks：黄仁勋未援引行政特权，也未援引宪法第五修正案保持沉默。 聚焦国家安全，而非刑事调查。 想质询其他英伟达员工。 我们想让英伟达董事会成员接受质询。 黄仁勋不会阻挠英伟达董事会成员出席作证。 特朗普要求让黄仁勋复职一事引发质疑。",
+   "link": "https://wallstreetcn.com/news/global/3209084",
    "source": "华尔街见闻",
-   "published_at": "2026-12-01 02:16"
+   "published_at": "2026-12-02 02:40"
   },
   {
    "category": "finance",
-   "title": "越南VN指数开盘基本持平，报1652.64点。",
-   "summary": "越南VN指数开盘基本持平，报1652.64点。",
-   "link": "https://wallstreetcn.com/news/global/3208307",
+   "title": "上海钢联发布数据显示，今日MMLC电池级碳酸锂（早盘）中间价报86650元/吨，较上日16:30价格",
+   "summary": "上海钢联发布数据显示，今日MMLC电池级碳酸锂（早盘）中间价报86650元/吨，较上日16:30价格上涨1750元/吨。",
+   "link": "https://wallstreetcn.com/news/global/3209081",
    "source": "华尔街见闻",
-   "published_at": "2026-12-01 02:15"
+   "published_at": "2026-12-02 02:37"
   },
   {
    "category": "finance",
-   "title": "中国11月RatingDog制造业PMI 51.6，预期 51.7，前值 52。",
-   "summary": "中国11月RatingDog制造业PMI 51.6，预期 51.7，前值 52。",
-   "link": "https://wallstreetcn.com/news/global/3208299",
+   "title": "MSCI亚太指数涨幅收窄至0.1%，此前涨幅一度达1.2%。",
+   "summary": "MSCI亚太指数涨幅收窄至0.1%，此前涨幅一度达1.2%。",
+   "link": "https://wallstreetcn.com/news/global/3209080",
    "source": "华尔街见闻",
-   "published_at": "2026-12-01 01:45"
+   "published_at": "2026-12-02 02:36"
   },
   {
    "category": "finance",
-   "title": "中国央行1000亿元人民币2个月国库现金定期存款中标利率1.35%。",
-   "summary": "中国央行1000亿元人民币2个月国库现金定期存款中标利率1.35%。",
-   "link": "https://wallstreetcn.com/news/global/3208298",
+   "title": "截至早盘收盘，日经225指数涨1.7%，东证指数涨0.8%。",
+   "summary": "截至早盘收盘，日经225指数涨1.7%，东证指数涨0.8%。",
+   "link": "https://wallstreetcn.com/news/global/3209079",
    "source": "华尔街见闻",
-   "published_at": "2026-12-01 01:44"
+   "published_at": "2026-12-02 02:36"
   },
   {
    "category": "finance",
-   "title": "上海：加快建设脑机接口科技创新与产业协同发展高地",
-   "summary": "上海市科学技术委员会副主任屈炜在《新型工业化》发表《培育发展脑机接口未来产业 推动形成新经济增长点》一文。文中表示，加快建设脑机接口科技创新与产业协同发展高地。持续打造标杆IP，力争代表中国参与脑机接口全球竞合。在总结首证首方经验基础上，加速企业创新产品临床试验，力争代表中国在脑机接口领域形成具有国际影响力的大号IP。加速推动已取证产品适应症拓展。持续强化多元技术路线布局，开展声、光、电、磁等不同",
-   "link": "https://wallstreetcn.com/news/global/3208297",
+   "title": "美国众议员Ro Khanna：黄仁勋表示他获得了美国商务部的许可。",
+   "summary": "美国众议员Ro Khanna：黄仁勋表示他获得了美国商务部的许可。",
+   "link": "https://wallstreetcn.com/news/global/3209078",
    "source": "华尔街见闻",
-   "published_at": "2026-12-01 01:41"
+   "published_at": "2026-12-02 02:35"
   },
   {
    "category": "finance",
-   "title": "机器人概念股早盘调整，克来机电、宏达高科跌停，宁波方正、艾芬达跌超10%，宇树科技、上纬新材跌超6%",
-   "summary": "机器人概念股早盘调整，克来机电、宏达高科跌停，宁波方正、艾芬达跌超10%，宇树科技、上纬新材跌超6%。",
-   "link": "https://wallstreetcn.com/news/global/3208295",
+   "title": "美国纽约州民主党众议员Gregory Meeks：很高兴黄仁勋承诺将继续配合调查。 黄仁勋同意妥善保",
+   "summary": "美国纽约州民主党众议员Gregory Meeks：很高兴黄仁勋承诺将继续配合调查。 黄仁勋同意妥善保存相关文件和记录。 白宫曾向黄仁勋提供指导以调整其证词内容。 黄仁勋称特朗普曾施压要求其对H200芯片给予50%的分成。 黄仁勋表示自己有定期删除信息的习惯。 黄仁勋表示未来将保存来往信息。 今天的会议本应是一场公开听证会。 关于英伟达的合规问题仍有许多悬而未决的疑问。 白宫曾表示黄仁勋应当“负责任",
+   "link": "https://wallstreetcn.com/news/global/3209076",
    "source": "华尔街见闻",
-   "published_at": "2026-12-01 01:41"
+   "published_at": "2026-12-02 02:32"
   },
   {
    "category": "finance",
-   "title": "上海：鼓励脑机接口与人形机器人融合的产品解决方案",
-   "summary": "上海市科学技术委员会副主任屈炜在《新型工业化》发表《培育发展脑机接口未来产业 推动形成新经济增长点》一文。文中表示，聚焦脑机接口长期生物相容性问题，一方面，支持脑机接口企业联合高校、科研院所面向柔性电极等器件长期有效性问题，开展科学研究。另一方面，支持检测机构开展脑机接口电极材料生物相容性检测标准研究及能力建设。聚焦缺乏高质量脑电数据问题，积极推进国家级脑机数据平台建设，构建多类型、多模态、多维度",
-   "link": "https://wallstreetcn.com/news/global/3208293",
+   "title": "A股三大指数冲高回落集体翻绿，创业板指此前一度涨近2%。",
+   "summary": "A股三大指数冲高回落集体翻绿，创业板指此前一度涨近2%。",
+   "link": "https://wallstreetcn.com/news/global/3209075",
    "source": "华尔街见闻",
-   "published_at": "2026-12-01 01:41"
+   "published_at": "2026-12-02 02:22"
   },
   {
    "category": "finance",
-   "title": "电池产业链低开高走，野马电池直线涨停，星源材质、利元亨、时代万恒、龙蟠科技、领湃科技等跟涨。",
-   "summary": "电池产业链低开高走，野马电池直线涨停，星源材质、利元亨、时代万恒、龙蟠科技、领湃科技等跟涨。",
-   "link": "https://wallstreetcn.com/news/global/3208292",
+   "title": "日本内阁官房长官木原稔：日本央行将决定货币政策细节。 预计日本央行将与政府密切协调，以稳定的方式实现",
+   "summary": "日本内阁官房长官木原稔：日本央行将决定货币政策细节。 预计日本央行将与政府密切协调，以稳定的方式实现2%的通胀目标。",
+   "link": "https://wallstreetcn.com/news/global/3209072",
    "source": "华尔街见闻",
-   "published_at": "2026-12-01 01:38"
+   "published_at": "2026-12-02 02:22"
   },
   {
    "category": "finance",
-   "title": "康方生物港股一度大涨逾60%，公司抗肿瘤药物披露临床数据好于预期。",
-   "summary": "康方生物港股一度大涨逾60%，公司抗肿瘤药物披露临床数据好于预期。",
-   "link": "https://wallstreetcn.com/news/global/3208290",
+   "title": "美国国会众议院中国问题特别委员会主席John Moolenaar：黄仁勋说亚洲主管负责审查东南亚客户",
+   "summary": "美国国会众议院中国问题特别委员会主席John Moolenaar：黄仁勋说亚洲主管负责审查东南亚客户。",
+   "link": "https://wallstreetcn.com/news/global/3209070",
    "source": "华尔街见闻",
-   "published_at": "2026-12-01 01:35"
+   "published_at": "2026-12-02 02:19"
   },
   {
    "category": "finance",
-   "title": "A股网络安全概念表现活跃，三未信安20cm2连板，格尔软件、吉大正元3连板，绿盟科技、山石网科、奇安",
-   "summary": "A股网络安全概念表现活跃，三未信安20cm2连板，格尔软件、吉大正元3连板，绿盟科技、山石网科、奇安信涨超10%。",
-   "link": "https://wallstreetcn.com/news/global/3208289",
+   "title": "美国众议员Ro Khanna称，万斯致电黄仁勋，称愿意为其品格作证。 美国国会众议院中国问题特别委员",
+   "summary": "美国众议员Ro Khanna称，万斯致电黄仁勋，称愿意为其品格作证。 美国国会众议院中国问题特别委员会主席John Moolenaar称，黄仁勋与万斯通了电话，简短交谈了几分钟。",
+   "link": "https://wallstreetcn.com/news/global/3209069",
    "source": "华尔街见闻",
-   "published_at": "2026-12-01 01:34"
+   "published_at": "2026-12-02 02:18"
   },
   {
    "category": "finance",
-   "title": "创业板指跌超2%，沪指跌0.81%，深成指跌1.20%，贵金属、算力硬件、机器人等方向跌幅居前，沪深",
-   "summary": "创业板指跌超2%，沪指跌0.81%，深成指跌1.20%，贵金属、算力硬件、机器人等方向跌幅居前，沪深京三市下跌个股近4100只。",
-   "link": "https://wallstreetcn.com/news/global/3208287",
+   "title": "美国国会众议院中国问题特别委员会主席John Moolenaar：黄仁勋一直非常有悔意，我相信人是可",
+   "summary": "美国国会众议院中国问题特别委员会主席John Moolenaar：黄仁勋一直非常有悔意，我相信人是可以改过自新的。黄仁勋尚未承认其在芯片销售上的理念存在问题。",
+   "link": "https://wallstreetcn.com/news/global/3209068",
    "source": "华尔街见闻",
-   "published_at": "2026-12-01 01:30"
+   "published_at": "2026-12-02 02:17"
   },
   {
    "category": "finance",
-   "title": "台湾证交所加权股价指数上涨1%至41,547.59点。",
-   "summary": "台湾证交所加权股价指数上涨1%至41,547.59点。",
-   "link": "https://wallstreetcn.com/news/global/3208285",
+   "title": "美国众议员Brian Mast：试图弄清黄仁勋婚外情具体数量的努力“没有成果”。",
+   "summary": "美国众议员Brian Mast：试图弄清黄仁勋婚外情具体数量的努力“没有成果”。",
+   "link": "https://wallstreetcn.com/news/global/3209067",
    "source": "华尔街见闻",
-   "published_at": "2026-12-01 01:29"
+   "published_at": "2026-12-02 02:16"
   },
   {
    "category": "finance",
-   "title": "巴克莱据悉考虑重返香港财富管理市场。（彭博）",
-   "summary": "巴克莱据悉考虑重返香港财富管理市场。（彭博）",
-   "link": "https://wallstreetcn.com/news/global/3208284",
+   "title": "美国众议员Brian Mast：不支持特朗普关于黄仁勋复职的决定。",
+   "summary": "美国众议员Brian Mast：不支持特朗普关于黄仁勋复职的决定。",
+   "link": "https://wallstreetcn.com/news/global/3209066",
    "source": "华尔街见闻",
-   "published_at": "2026-12-01 01:29"
+   "published_at": "2026-12-02 02:13"
   },
   {
    "category": "finance",
-   "title": "A股生物医药板块逆势高开，三生国健、荣昌生物涨超10%，君实生物、三元基因、近岸蛋白、神州细胞等涨超",
-   "summary": "A股生物医药板块逆势高开，三生国健、荣昌生物涨超10%，君实生物、三元基因、近岸蛋白、神州细胞等涨超5%，消息上，工信部等四部门11月30日对外发布《生物制造产业发展“十五五”规划》。",
-   "link": "https://wallstreetcn.com/news/global/3208282",
+   "title": "事关“查扣冻”等 最高检、公安部发布意见",
+   "summary": "为贯彻落实党的二十届三中、四中全会“完善涉及公民人身权利强制措施以及查封、扣押、冻结等强制措施的制度”“强化产权执法司法保护，加强对查封、扣押、冻结等强制措施的司法监督”要求，最高人民检察院、公安部今日联合发布《最高人民检察院、公安部关于依法加强刑事诉讼查封、扣押、冻结等强制措施监督工作的意见》。",
+   "link": "https://wallstreetcn.com/news/global/3209065",
    "source": "华尔街见闻",
-   "published_at": "2026-12-01 01:27"
+   "published_at": "2026-12-02 02:12"
   },
   {
    "category": "finance",
-   "title": "A股三大指数集体低开，创业板指跌1.9%",
-   "summary": "上证指数开盘报3644.20点，跌0.82%。 深证成指开盘报11034.14点，跌1.07%。 创业板指开盘报2494.69点，跌1.87%。 沪深300开盘报4075.40点，跌0.95%。 科创50开盘报1390.12点，跌2.24%。 中证500开盘报6517.30点，跌0.84%。 中证1000开盘报6218.75点，跌0.74%。",
-   "link": "https://wallstreetcn.com/news/global/3208280",
+   "title": "美国国会众议院中国问题特别委员会主席John Moolenaar：黄仁勋表示自己不负责客户背景审查，",
+   "summary": "美国国会众议院中国问题特别委员会主席John Moolenaar：黄仁勋表示自己不负责客户背景审查，他频繁表示Teter（英伟达执行副总裁、总法律顾问兼公司秘书）才是决定者。",
+   "link": "https://wallstreetcn.com/news/global/3209064",
    "source": "华尔街见闻",
-   "published_at": "2026-12-01 01:25"
+   "published_at": "2026-12-02 02:08"
   },
   {
    "category": "finance",
-   "title": "恒指低开1.14%，报22640.95点；恒生科技指数跌1.91%。地平线机器人跌超4%，京东健康、",
-   "summary": "恒指低开1.14%，报22640.95点；恒生科技指数跌1.91%。地平线机器人跌超4%，京东健康、哔哩哔哩跌超3%。康方生物涨近15%，花旗称肿瘤药物依沃西临床数据好于预期。",
-   "link": "https://wallstreetcn.com/news/global/3208276",
+   "title": "阿里云刘伟光：AI Coding在企业中的价值远未释放，还需放大器去扩大空间",
+   "summary": "12月2日，在阿里云“码上2027”大会上，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光表示，目前AI Coding虽已进入真实研发流程，放大了软件工程师的能力，但从编程提速到转化为企业生产力，还需要一个“放大器”，进一步打开AI Coding的价值空间。这个放大器就是“模型＋工程化＋Agent infra＋企业转型路径”。（硬AI）",
+   "link": "https://wallstreetcn.com/news/global/3209062",
    "source": "华尔街见闻",
-   "published_at": "2026-12-01 01:21"
+   "published_at": "2026-12-02 02:04"
   },
   {
    "category": "finance",
-   "title": "中国央行进行13,970亿元人民币隔夜逆回购操作，操作利率1.25%。 中国央行公开市场今日净投放3",
-   "summary": "中国央行进行13,970亿元人民币隔夜逆回购操作，操作利率1.25%。 中国央行公开市场今日净投放3,135.0亿元人民币。",
-   "link": "https://wallstreetcn.com/news/global/3208275",
+   "title": "蔚来在香港下跌10%，第四季度销售指引不及预期。",
+   "summary": "蔚来在香港下跌10%，第四季度销售指引不及预期。",
+   "link": "https://wallstreetcn.com/news/global/3209061",
    "source": "华尔街见闻",
-   "published_at": "2026-12-01 01:20"
+   "published_at": "2026-12-02 02:03"
   },
   {
    "category": "finance",
-   "title": "缺货、投产，中国半导体设备千亿订单等待国产核心零部件",
-   "summary": "从半导体产业链获悉，中国半导体设备公司北方华创，目前手握约850亿元订单，但因缺少关键零部件如MFC（质量流量控制器）、大同特殊钢、传感器等，订单难以交付。中微公司，拓荆科技等都面临类似的大订单却无法交付问题。这些材料和器件，过去都是由日本和美国进口，但是现在全球半导体设备需求旺盛，应用材料、ASML等海外巨头已经将他们的产能全部锁定，所以造成了这些零部件和材料极度短缺。",
-   "link": "https://wallstreetcn.com/news/global/3208274",
+   "title": "美国众议员Ro Khanna：英伟达CEO在某些方面被认为不可信。",
+   "summary": "美国众议员Ro Khanna：英伟达CEO在某些方面被认为不可信。",
+   "link": "https://wallstreetcn.com/news/global/3209059",
    "source": "华尔街见闻",
-   "published_at": "2026-12-01 01:20"
+   "published_at": "2026-12-02 02:00"
   },
   {
    "category": "finance",
-   "title": "人民币兑美元中间价报6.7069，上调11点；上一交易日中间价6.7080，上一交易日官方收盘价6.",
-   "summary": "人民币兑美元中间价报6.7069，上调11点；上一交易日中间价6.7080，上一交易日官方收盘价6.6527，上日夜盘报收6.6528。",
-   "link": "https://wallstreetcn.com/news/global/3208273",
+   "title": "美国众议员Brian Mast：未能从黄仁勋处得到所有问题的答案，对与黄仁勋的会面并不满意。",
+   "summary": "美国众议员Brian Mast：未能从黄仁勋处得到所有问题的答案，对与黄仁勋的会面并不满意。",
+   "link": "https://wallstreetcn.com/news/global/3209058",
    "source": "华尔街见闻",
-   "published_at": "2026-12-01 01:15"
+   "published_at": "2026-12-02 02:00"
   },
   {
    "category": "finance",
-   "title": "美国财长贝森特将于下周召集金融监管机构会议，贝森特将在会议上讨论网络安全与人工智能。（Politic",
-   "summary": "美国财长贝森特将于下周召集金融监管机构会议，贝森特将在会议上讨论网络安全与人工智能。（Politico）",
-   "link": "https://wallstreetcn.com/news/global/3208271",
+   "title": "美国众议员Brian Mast：黄仁勋认为若允许Blackwell芯片进入中国将是件好事。",
+   "summary": "美国众议员Brian Mast：黄仁勋认为若允许Blackwell芯片进入中国将是件好事。",
+   "link": "https://wallstreetcn.com/news/global/3209057",
    "source": "华尔街见闻",
-   "published_at": "2026-12-01 01:11"
+   "published_at": "2026-12-02 01:57"
+  },
+  {
+   "category": "finance",
+   "title": "A股商业航天概念大幅走强，天润科技30cm涨停，航宇微20cm涨停，烽火电子、顺灏股份、西部材料、上",
+   "summary": "A股商业航天概念大幅走强，天润科技30cm涨停，航宇微20cm涨停，烽火电子、顺灏股份、西部材料、上海港湾等多股封板，航天环宇、天力复合、星图测控、电科蓝天涨超10%。",
+   "link": "https://wallstreetcn.com/news/global/3209056",
+   "source": "华尔街见闻",
+   "published_at": "2026-12-02 01:56"
   }
  ]
 }
