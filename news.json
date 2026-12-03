@@ -1,6 +1,118 @@
 {
- "updated_at": "2026-12-02 02:47",
+ "updated_at": "2026-12-03 07:36",
  "ai": [
+  {
+   "category": "ai",
+   "title": "全球首富马斯克：未来 AI 可能比人聪明，但人类依然不可替代",
+   "summary": "",
+   "link": "https://www.ithome.com/1/036/265.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "OpenAI 称 ChatGPT AI 周活用户超 12 亿，付费用户超过 1 亿",
+   "summary": "",
+   "link": "https://www.ithome.com/1/036/242.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "“别把 AI 当人”：微软苏莱曼称聊天机器人没有意识，只是在预测下一个词",
+   "summary": "",
+   "link": "https://www.ithome.com/1/036/222.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "Claude Opus 5 接入活体小鼠脑电信号，三晚构建出数字孪生体",
+   "summary": "",
+   "link": "https://www.ithome.com/1/036/089.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "微软发布 DirectX 12 Agility SDK 1.621，神经渲染推理最高提速 10 倍",
+   "summary": "",
+   "link": "https://www.ithome.com/1/036/073.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "谷歌酝酿重塑搜索业务：定位升级“个人知识 AI 管家”，越用越懂你、还能替你办事",
+   "summary": "",
+   "link": "https://www.ithome.com/1/036/070.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "谷歌拟斥资 170 亿美元在佐治亚州新建数据中心园区，加码 AI 算力基建",
+   "summary": "",
+   "link": "https://www.ithome.com/1/036/062.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "JetBrains 宣布启动自愿离职计划，缩减团队规模、适应 AI 时代变化",
+   "summary": "",
+   "link": "https://www.ithome.com/1/035/957.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "携程 CEO 孙洁：来自 AI 相关渠道的流量和预订量正快速增长",
+   "summary": "",
+   "link": "https://www.ithome.com/1/035/845.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "零图片、零脚本：谷歌 AI 调动 10 万个单元格，纯靠公式“捏”出 3D 光影",
+   "summary": "",
+   "link": "https://www.ithome.com/1/035/663.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "微软宣布 Copilot AI 可单独购买，不再必须订阅 Microsoft 365",
+   "summary": "",
+   "link": "https://www.ithome.com/1/035/632.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "谷歌基础设施负责人：对外出售 TPU 芯片，不会让我们在 AI 赛道掉队",
+   "summary": "",
+   "link": "https://www.ithome.com/1/035/508.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "速查：专盯 AI Skills 的新型攻击肆虐网络，超 480 个开源仓库沦陷",
+   "summary": "",
+   "link": "https://www.ithome.com/1/035/502.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "近万人联手叫板世界首富：当地居民抵制马斯克 AI 数据中心 Colossus 3 落地",
+   "summary": "",
+   "link": "https://www.ithome.com/1/035/465.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
   {
    "category": "ai",
    "title": "请升级：Docker 沙箱曝泄密漏洞，影响 OpenAI、GitHub 等 AI 服务",
@@ -40,320 +152,208 @@
    "link": "https://www.ithome.com/1/034/975.htm",
    "source": "IT之家",
    "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "Counterpoint：长期协议已锁定 NAND 厂商 2027-2028 年过半产能",
-   "summary": "",
-   "link": "https://www.ithome.com/1/034/949.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "Rust 编写：AI 助力开源 Linux 显卡驱动，性能较英伟达原版最高提升 23%",
-   "summary": "",
-   "link": "https://www.ithome.com/1/034/848.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "“手搓代码时代已结束”：微软 Copilot 负责人称未来编程会“说人话”就行，推荐试用 Claude Code 等",
-   "summary": "",
-   "link": "https://www.ithome.com/1/034/816.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "OpenAI ChatGPT 6.2 Astra 检索海量史料，20 分钟破解尘封 200 年素描本作者之谜",
-   "summary": "",
-   "link": "https://www.ithome.com/1/034/763.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "马斯克 AI 版图扩容：Cursor 改名 Grok Build，智能体窗口提速 3 倍",
-   "summary": "",
-   "link": "https://www.ithome.com/1/034/760.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "宇树王兴兴：AI 越强数据和算力越关键，大规模提升芯片产能是产业发展的迫切需求",
-   "summary": "",
-   "link": "https://www.ithome.com/1/034/724.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "高通调研：超七成智能眼镜用户经常使用 AI，近六成关注隐私",
-   "summary": "",
-   "link": "https://www.ithome.com/1/034/635.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "年薪 40 万美元的谷歌电气工程师自述：AI 时代我们被忽视了",
-   "summary": "",
-   "link": "https://www.ithome.com/1/034/447.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "特朗普称美国证券交易委员会将强制要求用“超级智能”代替“人工智能”",
-   "summary": "",
-   "link": "https://www.ithome.com/1/034/389.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "《黑神话：悟空》制作人冯骥：无论如何论证 AI 给普通人赋能，人类智力的总稀缺性都大大下降",
-   "summary": "",
-   "link": "https://www.ithome.com/1/034/049.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "《黑神话：悟空》制作人冯骥：AI 正在改写一条数百年未变的硬边界，智力首次脱离肉身变资本要素",
-   "summary": "",
-   "link": "https://www.ithome.com/1/033/986.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "美国多个学区禁用谷歌 AI 功能，并考虑彻底弃用谷歌产品",
-   "summary": "",
-   "link": "https://www.ithome.com/1/033/977.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "《黑神话：悟空》制作人冯骥：从四年前开始，AI 可能已经逐渐控制了世界",
-   "summary": "",
-   "link": "https://www.ithome.com/1/033/945.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "英特尔 Gaudi2 加速卡逆袭：软件优化后部分 AI 性能超英伟达 H100",
-   "summary": "",
-   "link": "https://www.ithome.com/1/033/841.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "不眠不休的芯片设计师：台积电推出 ADK 套件，用 AI 设计下一代芯片",
-   "summary": "",
-   "link": "https://www.ithome.com/1/033/838.htm",
-   "source": "IT之家",
-   "published_at": ""
   }
  ],
  "finance": [
   {
    "category": "finance",
-   "title": "美国纽约州民主党众议员Gregory Meeks：有些事情黄仁勋本该记得更清楚。 在某些时刻黄仁勋也",
-   "summary": "美国纽约州民主党众议员Gregory Meeks：有些事情黄仁勋本该记得更清楚。 在某些时刻黄仁勋也坦率地表达了自己的立场。",
-   "link": "https://wallstreetcn.com/news/global/3209088",
+   "title": "港府：正考虑完善AI相关法律法规，已初步检视超600条现行法例",
+   "summary": "12月2日，香港科技大学联同清华大学及新加坡国立大学举办“2026人工智能合作与治理国际论坛”。香港特别行政区政府律政司司长林定国致辞时表示，今年3月至今，跨部门工作小组已完成超过600条现行法例初步检视，政府正考虑立法或修例完善AI（人工智能）相关法律法规。法律改革委员会会就打击利用AI进行犯罪活动的问题开展独立研究，律政司亦会成立专责小组，研究有关保障未成年人使用社交媒体（包括与AI互动）的安",
+   "link": "https://wallstreetcn.com/news/global/3209881",
    "source": "华尔街见闻",
-   "published_at": "2026-12-02 02:45"
+   "published_at": "2026-12-03 07:36"
   },
   {
    "category": "finance",
-   "title": "美国纽约州民主党众议员Gregory Meeks：黄仁勋表示英伟达所作所为均在法律允许范围内。",
-   "summary": "美国纽约州民主党众议员Gregory Meeks：黄仁勋表示英伟达所作所为均在法律允许范围内。",
-   "link": "https://wallstreetcn.com/news/global/3209087",
+   "title": "产业规模突破7300亿元，我国智能康复辅具产业加速发展",
+   "summary": "第六届中国康复辅助器具产业创新大会今天在江苏苏州开幕，民政部党组书记、部长李常官在会上介绍，近年来，我国康复辅助器具产业持续扩容提质，2026年产业规模突破7300亿元，康复辅助器具产品达1万多种，相关经营主体近24万家，京津冀、长三角、粤港澳大湾区已形成49个产业集聚区和特色产业园，产业布局持续完善；康复辅具的应用场景不断丰富，目前我国已建成43个康复辅助器具产品服务信息平台，落地4381个社区",
+   "link": "https://wallstreetcn.com/news/global/3209880",
    "source": "华尔街见闻",
-   "published_at": "2026-12-02 02:43"
+   "published_at": "2026-12-03 07:35"
   },
   {
    "category": "finance",
-   "title": "恒生科技指数盘中下跌2%。",
-   "summary": "恒生科技指数盘中下跌2%。",
-   "link": "https://wallstreetcn.com/news/global/3209085",
+   "title": "外交部：中国和尼日利亚经贸合作本质上是互利共赢的",
+   "summary": "12月3日，外交部发言人毛宁主持例行记者会。有记者就中国同尼日利亚经贸关系相关问题提问。对此，毛宁表示，中国和尼日利亚是重要的贸易伙伴，两国的经贸合作本质上是互利共赢的。我们一贯要求中国企业和中国公民在海外依法依规经营，我们也相信尼日利亚方面将保护中国企业和中国公民的合法权益，为推动两国的高质量合作提供有利的营商环境。（央视新闻）",
+   "link": "https://wallstreetcn.com/news/global/3209878",
    "source": "华尔街见闻",
-   "published_at": "2026-12-02 02:41"
+   "published_at": "2026-12-03 07:34"
   },
   {
    "category": "finance",
-   "title": "美国纽约州民主党众议员Gregory Meeks：黄仁勋未援引行政特权，也未援引宪法第五修正案保持沉",
-   "summary": "美国纽约州民主党众议员Gregory Meeks：黄仁勋未援引行政特权，也未援引宪法第五修正案保持沉默。 聚焦国家安全，而非刑事调查。 想质询其他英伟达员工。 我们想让英伟达董事会成员接受质询。 黄仁勋不会阻挠英伟达董事会成员出席作证。 特朗普要求让黄仁勋复职一事引发质疑。",
-   "link": "https://wallstreetcn.com/news/global/3209084",
+   "title": "中国工商银行牵头主承销法国外贸银行2026年第二期熊猫债",
+   "summary": "记者获悉，中国工商银行日前作为独家牵头主承销商、牵头簿记管理人和账户管理行，支持法国外贸银行在中国银行间债券市场发行2026年第二期10亿元人民币熊猫债。该笔债券发行期限3年，票面利率1.74%，吸引境内外投资人踊跃认购，最终发行倍数1.83倍。（上证报）",
+   "link": "https://wallstreetcn.com/news/global/3209877",
    "source": "华尔街见闻",
-   "published_at": "2026-12-02 02:40"
+   "published_at": "2026-12-03 07:30"
   },
   {
    "category": "finance",
-   "title": "上海钢联发布数据显示，今日MMLC电池级碳酸锂（早盘）中间价报86650元/吨，较上日16:30价格",
-   "summary": "上海钢联发布数据显示，今日MMLC电池级碳酸锂（早盘）中间价报86650元/吨，较上日16:30价格上涨1750元/吨。",
-   "link": "https://wallstreetcn.com/news/global/3209081",
+   "title": "中俄美是否有可能在美国举行三方会晤？外交部：没有可提供的信息",
+   "summary": "12月3日，外交部发言人毛宁主持例行记者会。彭博社记者提问，据报道，中俄美有可能在美国举行三方元首会晤，发言人对此有何评论？能否提供一些细节的信息？毛宁表示，这个问题我没有可以提供的信息。（北京日报）",
+   "link": "https://wallstreetcn.com/news/global/3209876",
    "source": "华尔街见闻",
-   "published_at": "2026-12-02 02:37"
+   "published_at": "2026-12-03 07:30"
   },
   {
    "category": "finance",
-   "title": "MSCI亚太指数涨幅收窄至0.1%，此前涨幅一度达1.2%。",
-   "summary": "MSCI亚太指数涨幅收窄至0.1%，此前涨幅一度达1.2%。",
-   "link": "https://wallstreetcn.com/news/global/3209080",
+   "title": "AI攻破RSA-2048传闻引爆加密圈！马斯克：比特币是安全的（暂时）",
+   "summary": "马斯克在X上转发Grok关于比特币安全性的回答，并配文称“比特币是安全的（暂时）”。",
+   "link": "https://wallstreetcn.com/news/global/3209875",
    "source": "华尔街见闻",
-   "published_at": "2026-12-02 02:36"
+   "published_at": "2026-12-03 07:29"
   },
   {
    "category": "finance",
-   "title": "截至早盘收盘，日经225指数涨1.7%，东证指数涨0.8%。",
-   "summary": "截至早盘收盘，日经225指数涨1.7%，东证指数涨0.8%。",
-   "link": "https://wallstreetcn.com/news/global/3209079",
+   "title": "朝鲜劳动党总书记、国务委员长金正恩访华 外交部：访问取得圆满成功",
+   "summary": "12月3日，外交部发言人毛宁主持例行记者会。有记者就朝鲜劳动党总书记、国务委员长金正恩访华相关问题提问。对此，毛宁表示，访问期间，两党两国最高领导人进行了长时间的深入交流，共同为中朝关系作出了顶层设计和战略指引。访问取得了圆满成功。我们愿意同朝方加强战略协作和务实合作，推动两国关系迈向更高水平。（央视新闻）",
+   "link": "https://wallstreetcn.com/news/global/3209871",
    "source": "华尔街见闻",
-   "published_at": "2026-12-02 02:36"
+   "published_at": "2026-12-03 07:22"
   },
   {
    "category": "finance",
-   "title": "美国众议员Ro Khanna：黄仁勋表示他获得了美国商务部的许可。",
-   "summary": "美国众议员Ro Khanna：黄仁勋表示他获得了美国商务部的许可。",
-   "link": "https://wallstreetcn.com/news/global/3209078",
+   "title": "外交部：希望美方停止将经贸问题政治化",
+   "summary": "外交部发言人毛宁3日在例行记者会上答问时表示，中国汽车产业的发展为全球消费者提供了高质量、高性价比的产品，也为全球绿色低碳转型做出了积极贡献。保护主义只会损害美国企业和消费者的利益，破坏全球产供链的稳定，也不利于世界经济的发展。中方希望美方能够尊重市场规律，停止将经贸问题政治化。（新华社）",
+   "link": "https://wallstreetcn.com/news/global/3209870",
    "source": "华尔街见闻",
-   "published_at": "2026-12-02 02:35"
+   "published_at": "2026-12-03 07:21"
   },
   {
    "category": "finance",
-   "title": "美国纽约州民主党众议员Gregory Meeks：很高兴黄仁勋承诺将继续配合调查。 黄仁勋同意妥善保",
-   "summary": "美国纽约州民主党众议员Gregory Meeks：很高兴黄仁勋承诺将继续配合调查。 黄仁勋同意妥善保存相关文件和记录。 白宫曾向黄仁勋提供指导以调整其证词内容。 黄仁勋称特朗普曾施压要求其对H200芯片给予50%的分成。 黄仁勋表示自己有定期删除信息的习惯。 黄仁勋表示未来将保存来往信息。 今天的会议本应是一场公开听证会。 关于英伟达的合规问题仍有许多悬而未决的疑问。 白宫曾表示黄仁勋应当“负责任",
-   "link": "https://wallstreetcn.com/news/global/3209076",
+   "title": "外交部：中方对于美国对华出口芯片管制的立场是一贯的",
+   "summary": "12月3日，外交部发言人毛宁主持例行记者会。有记者就英伟达公司首席执行官黄仁勋在美国国会山出席闭门听证会相关问题提问。对此，毛宁表示，具体情况我不了解，但是我们对于美国对华出口芯片管制的立场是一贯的。（央视新闻）",
+   "link": "https://wallstreetcn.com/news/global/3209869",
    "source": "华尔街见闻",
-   "published_at": "2026-12-02 02:32"
+   "published_at": "2026-12-03 07:20"
   },
   {
    "category": "finance",
-   "title": "A股三大指数冲高回落集体翻绿，创业板指此前一度涨近2%。",
-   "summary": "A股三大指数冲高回落集体翻绿，创业板指此前一度涨近2%。",
-   "link": "https://wallstreetcn.com/news/global/3209075",
+   "title": "商务部：中方将继续秉持“入世”初心，推动世贸组织改革取得更多发展导向型成果",
+   "summary": "12月3日，商务部召开例行新闻发布会。商务部新闻发言人何亚东表示，加入世贸组织是中国对外开放的里程碑，今年是中国加入世贸组织25周年。11月25日，中方在日内瓦主办高级别对话会，来自世界各地的专家学者和驻世贸组织大使围绕中国“入世”以来的开放实践、发展成就和世界贡献深入研讨。与会各方高度赞赏中国全面履行“入世”承诺，持续推进改革开放，不断为世界发展提供新机遇，期待中方在世贸组织改革中继续发挥建设性",
+   "link": "https://wallstreetcn.com/news/global/3209868",
    "source": "华尔街见闻",
-   "published_at": "2026-12-02 02:22"
+   "published_at": "2026-12-03 07:19"
   },
   {
    "category": "finance",
-   "title": "日本内阁官房长官木原稔：日本央行将决定货币政策细节。 预计日本央行将与政府密切协调，以稳定的方式实现",
-   "summary": "日本内阁官房长官木原稔：日本央行将决定货币政策细节。 预计日本央行将与政府密切协调，以稳定的方式实现2%的通胀目标。",
-   "link": "https://wallstreetcn.com/news/global/3209072",
+   "title": "国债期货收盘，30年期主力合约涨0.13%，10年期主力合约跌0.00%，5年期主力合约涨0.01%",
+   "summary": "国债期货收盘，30年期主力合约涨0.13%，10年期主力合约跌0.00%，5年期主力合约涨0.01%，2年期主力合约跌0.01%。",
+   "link": "https://wallstreetcn.com/news/global/3209867",
    "source": "华尔街见闻",
-   "published_at": "2026-12-02 02:22"
+   "published_at": "2026-12-03 07:15"
   },
   {
    "category": "finance",
-   "title": "美国国会众议院中国问题特别委员会主席John Moolenaar：黄仁勋说亚洲主管负责审查东南亚客户",
-   "summary": "美国国会众议院中国问题特别委员会主席John Moolenaar：黄仁勋说亚洲主管负责审查东南亚客户。",
-   "link": "https://wallstreetcn.com/news/global/3209070",
+   "title": "世界气象组织：有记录以来最强厄尔尼诺预计持续至2027年3月",
+   "summary": "当地时间12月3日，世界气象组织发布最新厄尔尼诺与拉尼娜现象预测报告指出，本轮厄尔尼诺现象是自1950年有现代观测记录以来最强的一次，预计于今年12月至明年1月达到峰值，并将至少持续至2027年3月。即使其强度减弱，对全球气温、降水及海洋生态系统的影响仍将持续较长时间。根据世界气象组织最新预测，厄尔尼诺现象持续至2027年3月的概率接近100%，明年2月至4月出现厄尔尼诺现象的概率为90%，3月至",
+   "link": "https://wallstreetcn.com/news/global/3209865",
    "source": "华尔街见闻",
-   "published_at": "2026-12-02 02:19"
+   "published_at": "2026-12-03 07:10"
   },
   {
    "category": "finance",
-   "title": "美国众议员Ro Khanna称，万斯致电黄仁勋，称愿意为其品格作证。 美国国会众议院中国问题特别委员",
-   "summary": "美国众议员Ro Khanna称，万斯致电黄仁勋，称愿意为其品格作证。 美国国会众议院中国问题特别委员会主席John Moolenaar称，黄仁勋与万斯通了电话，简短交谈了几分钟。",
-   "link": "https://wallstreetcn.com/news/global/3209069",
+   "title": "沪深两市今日成交额合计16282.70亿元",
+   "summary": "12月3日，沪深两市全天成交额合计16282.70亿元。其中，沪市成交额为7287.20亿元；深市成交额为8995.50亿元；创业板成交额为4281.41亿元。",
+   "link": "https://wallstreetcn.com/news/global/3209864",
    "source": "华尔街见闻",
-   "published_at": "2026-12-02 02:18"
+   "published_at": "2026-12-03 07:05"
   },
   {
    "category": "finance",
-   "title": "美国国会众议院中国问题特别委员会主席John Moolenaar：黄仁勋一直非常有悔意，我相信人是可",
-   "summary": "美国国会众议院中国问题特别委员会主席John Moolenaar：黄仁勋一直非常有悔意，我相信人是可以改过自新的。黄仁勋尚未承认其在芯片销售上的理念存在问题。",
-   "link": "https://wallstreetcn.com/news/global/3209068",
+   "title": "A股收盘：创业板指缩量跌0.8%，化工、量子科技概念逆势爆发",
+   "summary": "1、沪指全天横盘震荡，创业板指午后一度跌超1%。化工、民爆概念逆势爆发，江南化工、金牛化工、北化股份、保利联合等多股涨停。网络安全、量子科技概念表现活跃，科大国创、三未信安、山石网科、国盾量子等涨停。华为算力概念继续走强，常山北明6连板，荣联科技、直真科技等涨停。下跌方面，AI漫剧概念下挫，芒果超媒跌超10%；零售板块走低，杭州解百、中央商场跌停。指数黄白二线分化，个股涨多跌少，沪深京三市超350",
+   "link": "https://wallstreetcn.com/news/global/3209863",
    "source": "华尔街见闻",
-   "published_at": "2026-12-02 02:17"
+   "published_at": "2026-12-03 07:02"
   },
   {
    "category": "finance",
-   "title": "美国众议员Brian Mast：试图弄清黄仁勋婚外情具体数量的努力“没有成果”。",
-   "summary": "美国众议员Brian Mast：试图弄清黄仁勋婚外情具体数量的努力“没有成果”。",
-   "link": "https://wallstreetcn.com/news/global/3209067",
+   "title": "上证指数收报3664.02点，跌0.10%。 深证成指收报11035.20点，跌0.25%。 创业板",
+   "summary": "上证指数收报3664.02点，跌0.10%。 深证成指收报11035.20点，跌0.25%。 创业板指收报2464.51点，跌0.80%。 沪深300收报4059.93点，跌0.40%。 科创50收报1383.20点，跌1.04%。 中证500收报6594.31点，涨0.33%。 中证1000收报6315.79点，涨0.54%。",
+   "link": "https://wallstreetcn.com/news/global/3209862",
    "source": "华尔街见闻",
-   "published_at": "2026-12-02 02:16"
+   "published_at": "2026-12-03 07:01"
   },
   {
    "category": "finance",
-   "title": "美国众议员Brian Mast：不支持特朗普关于黄仁勋复职的决定。",
-   "summary": "美国众议员Brian Mast：不支持特朗普关于黄仁勋复职的决定。",
-   "link": "https://wallstreetcn.com/news/global/3209066",
+   "title": "商品期货收盘，钯主力合约涨超11%，沪银涨超7%，铂涨超6%，沪锡、乙二醇、碳酸锂涨超2%。燃料油、",
+   "summary": "商品期货收盘，钯主力合约涨超11%，沪银涨超7%，铂涨超6%，沪锡、乙二醇、碳酸锂涨超2%。燃料油、苹果、纸浆、LU燃油跌超2%。",
+   "link": "https://wallstreetcn.com/news/global/3209860",
    "source": "华尔街见闻",
-   "published_at": "2026-12-02 02:13"
+   "published_at": "2026-12-03 07:00"
   },
   {
    "category": "finance",
-   "title": "事关“查扣冻”等 最高检、公安部发布意见",
-   "summary": "为贯彻落实党的二十届三中、四中全会“完善涉及公民人身权利强制措施以及查封、扣押、冻结等强制措施的制度”“强化产权执法司法保护，加强对查封、扣押、冻结等强制措施的司法监督”要求，最高人民检察院、公安部今日联合发布《最高人民检察院、公安部关于依法加强刑事诉讼查封、扣押、冻结等强制措施监督工作的意见》。",
-   "link": "https://wallstreetcn.com/news/global/3209065",
+   "title": "赛百味增资至4.5亿",
+   "summary": "天眼查App显示，近日，赛百味餐饮管理（上海）有限公司发生工商变更，注册资本由约3.85亿人民币增至约4.5亿人民币。该公司成立于2014年4月，法定代表人为朱付强，经营范围包括餐饮管理、货物进出口、技术进出口等，由上海富瑞食企业发展有限公司全资持股。",
+   "link": "https://wallstreetcn.com/news/global/3209856",
    "source": "华尔街见闻",
-   "published_at": "2026-12-02 02:12"
+   "published_at": "2026-12-03 06:53"
   },
   {
    "category": "finance",
-   "title": "美国国会众议院中国问题特别委员会主席John Moolenaar：黄仁勋表示自己不负责客户背景审查，",
-   "summary": "美国国会众议院中国问题特别委员会主席John Moolenaar：黄仁勋表示自己不负责客户背景审查，他频繁表示Teter（英伟达执行副总裁、总法律顾问兼公司秘书）才是决定者。",
-   "link": "https://wallstreetcn.com/news/global/3209064",
+   "title": "MINIMAX午后持续走高，一度涨约20%。",
+   "summary": "MINIMAX午后持续走高，一度涨约20%。",
+   "link": "https://wallstreetcn.com/news/global/3209858",
    "source": "华尔街见闻",
-   "published_at": "2026-12-02 02:08"
+   "published_at": "2026-12-03 06:50"
   },
   {
    "category": "finance",
-   "title": "阿里云刘伟光：AI Coding在企业中的价值远未释放，还需放大器去扩大空间",
-   "summary": "12月2日，在阿里云“码上2027”大会上，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光表示，目前AI Coding虽已进入真实研发流程，放大了软件工程师的能力，但从编程提速到转化为企业生产力，还需要一个“放大器”，进一步打开AI Coding的价值空间。这个放大器就是“模型＋工程化＋Agent infra＋企业转型路径”。（硬AI）",
-   "link": "https://wallstreetcn.com/news/global/3209062",
+   "title": "【MiniMax、月之暗面开始招聘具身智能人才】从多位知情人士处获悉，大模型公司MiniMax（稀宇",
+   "summary": "【MiniMax、月之暗面开始招聘具身智能人才】从多位知情人士处获悉，大模型公司MiniMax（稀宇科技）近期新开具身智能方向岗位。在招岗位为具身智能方向的大模型算法工程师，岗位职责为研发面向具身智能任务的多模态大模型、探索长程任务、参与多模态数据构建与模型训练，以及搭建可复现的具身能力评测。 此外，大模型独角兽公司月之暗面近期也在秘密接触具身智能人才，“月之暗面内部有一个小团队在招具身的人，但目",
+   "link": "https://wallstreetcn.com/news/global/3209855",
    "source": "华尔街见闻",
-   "published_at": "2026-12-02 02:04"
+   "published_at": "2026-12-03 06:49"
   },
   {
    "category": "finance",
-   "title": "蔚来在香港下跌10%，第四季度销售指引不及预期。",
-   "summary": "蔚来在香港下跌10%，第四季度销售指引不及预期。",
-   "link": "https://wallstreetcn.com/news/global/3209061",
+   "title": "云南发行7年期棚改专项地方债，规模4.5500亿元，发行利率1.4500%，边际倍数3.01倍，倍数",
+   "summary": "云南发行7年期棚改专项地方债，规模4.5500亿元，发行利率1.4500%，边际倍数3.01倍，倍数预期1.45； 云南发行10年期其他专项地方债，规模25.1800亿元，发行利率1.6300%，边际倍数3.63倍，倍数预期1.63； 云南发行30年期其他专项地方债，规模9.5100亿元，发行利率2.1600%，边际倍数1.24倍，倍数预期2.18； 云南发行5年期土储专项地方债，规模31.850",
+   "link": "https://wallstreetcn.com/news/global/3209853",
    "source": "华尔街见闻",
-   "published_at": "2026-12-02 02:03"
+   "published_at": "2026-12-03 06:46"
   },
   {
    "category": "finance",
-   "title": "美国众议员Ro Khanna：英伟达CEO在某些方面被认为不可信。",
-   "summary": "美国众议员Ro Khanna：英伟达CEO在某些方面被认为不可信。",
-   "link": "https://wallstreetcn.com/news/global/3209059",
+   "title": "现货黄金日内涨幅达0.5%，报3683.75美元/盎司。",
+   "summary": "现货黄金日内涨幅达0.5%，报3683.75美元/盎司。",
+   "link": "https://wallstreetcn.com/news/global/3209852",
    "source": "华尔街见闻",
-   "published_at": "2026-12-02 02:00"
+   "published_at": "2026-12-03 06:44"
   },
   {
    "category": "finance",
-   "title": "美国众议员Brian Mast：未能从黄仁勋处得到所有问题的答案，对与黄仁勋的会面并不满意。",
-   "summary": "美国众议员Brian Mast：未能从黄仁勋处得到所有问题的答案，对与黄仁勋的会面并不满意。",
-   "link": "https://wallstreetcn.com/news/global/3209058",
+   "title": "上期所沪银主力合约上涨7%，报10962元/千克。",
+   "summary": "上期所沪银主力合约上涨7%，报10962元/千克。",
+   "link": "https://wallstreetcn.com/news/global/3209850",
    "source": "华尔街见闻",
-   "published_at": "2026-12-02 02:00"
+   "published_at": "2026-12-03 06:39"
   },
   {
    "category": "finance",
-   "title": "美国众议员Brian Mast：黄仁勋认为若允许Blackwell芯片进入中国将是件好事。",
-   "summary": "美国众议员Brian Mast：黄仁勋认为若允许Blackwell芯片进入中国将是件好事。",
-   "link": "https://wallstreetcn.com/news/global/3209057",
+   "title": "广期所铂主力合约上涨6%，报333.3元/克。",
+   "summary": "广期所铂主力合约上涨6%，报333.3元/克。",
+   "link": "https://wallstreetcn.com/news/global/3209849",
    "source": "华尔街见闻",
-   "published_at": "2026-12-02 01:57"
+   "published_at": "2026-12-03 06:38"
   },
   {
    "category": "finance",
-   "title": "A股商业航天概念大幅走强，天润科技30cm涨停，航宇微20cm涨停，烽火电子、顺灏股份、西部材料、上",
-   "summary": "A股商业航天概念大幅走强，天润科技30cm涨停，航宇微20cm涨停，烽火电子、顺灏股份、西部材料、上海港湾等多股封板，航天环宇、天力复合、星图测控、电科蓝天涨超10%。",
-   "link": "https://wallstreetcn.com/news/global/3209056",
+   "title": "日经225指数收盘上涨1.6%，报61,609.90点。 日本东证指数收盘上涨1.7%，报3,985",
+   "summary": "日经225指数收盘上涨1.6%，报61,609.90点。 日本东证指数收盘上涨1.7%，报3,985.45点。 韩国KOSPI指数收盘上涨3.17%，报5518.27点。",
+   "link": "https://wallstreetcn.com/news/global/3209848",
    "source": "华尔街见闻",
-   "published_at": "2026-12-02 01:56"
+   "published_at": "2026-12-03 06:32"
+  },
+  {
+   "category": "finance",
+   "title": "美元兑日元突破161，报161.0255，日内涨0.1%。",
+   "summary": "美元兑日元突破161，报161.0255，日内涨0.1%。",
+   "link": "https://wallstreetcn.com/news/global/3209847",
+   "source": "华尔街见闻",
+   "published_at": "2026-12-03 06:30"
   }
  ]
 }
