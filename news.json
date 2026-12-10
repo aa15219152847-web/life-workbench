@@ -1,6 +1,62 @@
 {
- "updated_at": "2026-12-09 11:34",
+ "updated_at": "2026-12-10 03:13",
  "ai": [
+  {
+   "category": "ai",
+   "title": "Anthropic 联手 OpenAI 编写 WAG 标准，为 AI 智能体配“专属工作证”",
+   "summary": "",
+   "link": "https://www.ithome.com/1/039/665.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "AI 帮你预约餐厅等：OpenAI 正测试让 ChatGPT dots 替你开口打电话",
+   "summary": "",
+   "link": "https://www.ithome.com/1/039/661.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "OpenAI 公开 AI 文本水印 textGrain 研究：改动 20% 单词，识别率降至 47.26%",
+   "summary": "",
+   "link": "https://www.ithome.com/1/039/655.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "微软 CEO 纳德拉：盲目追求最强 AI，就像修了铁路却没有目的地",
+   "summary": "",
+   "link": "https://www.ithome.com/1/039/627.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "民调显示：46% 受访美国人对黄仁勋持负面看法",
+   "summary": "",
+   "link": "https://www.ithome.com/1/039/623.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "一键二创：Anthropic 推出 Explore 页面，别人做好的 AI 工具直接拿来改",
+   "summary": "",
+   "link": "https://www.ithome.com/1/039/621.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "不再只靠英伟达？5 家顶尖 AI 巨头携手博通秘密研发定制芯片",
+   "summary": "",
+   "link": "https://www.ithome.com/1/039/586.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
   {
    "category": "ai",
    "title": "暴涨 500%！2026 年 Linux 内核安全修复创纪录，首席维护者称“今年太难熬了”",
@@ -104,232 +160,192 @@
    "link": "https://www.ithome.com/1/037/027.htm",
    "source": "IT之家",
    "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "全球最佳转录 AI 模型：微软推出 MAI Transcribe 2.5，一小时音频 6 秒内转完",
-   "summary": "",
-   "link": "https://www.ithome.com/1/036/925.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "Claude AI 解析约 2 分钟行车异响录音，帮车主精准定位后轮轴承问题",
-   "summary": "",
-   "link": "https://www.ithome.com/1/036/842.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "ChatGPT 调整外部链接打开方式引发乌龙，Statcounter AI 机器人市场流量统计出现大幅偏差",
-   "summary": "",
-   "link": "https://www.ithome.com/1/036/725.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "谷歌最强医疗 AI 模型：MedGemma 2 登场，查漏补缺辅助医生看病",
-   "summary": "",
-   "link": "https://www.ithome.com/1/036/705.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "微软苏莱曼：已发现多个 AI “对暗号”案例",
-   "summary": "",
-   "link": "https://www.ithome.com/1/036/694.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "手绘草图秒变可玩游戏：谷歌推出 AI 游戏创作工具 Pillowfort，打破编程门槛",
-   "summary": "",
-   "link": "https://www.ithome.com/1/036/690.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "全球首富马斯克：未来 AI 可能比人聪明，但人类依然不可替代",
-   "summary": "",
-   "link": "https://www.ithome.com/1/036/265.htm",
-   "source": "IT之家",
-   "published_at": ""
   }
  ],
  "finance": [
   {
    "category": "finance",
-   "title": "花旗因预期百度将派发股息，给予该股30天短期正面展望。",
-   "summary": "花旗因预期百度将派发股息，给予该股30天短期正面展望。",
-   "link": "https://wallstreetcn.com/news/global/3212773",
+   "title": "隔夜SHIBOR报1.2520%，上涨0.00个基点。 7天SHIBOR报1.2800%，上涨0.9",
+   "summary": "隔夜SHIBOR报1.2520%，上涨0.00个基点。 7天SHIBOR报1.2800%，上涨0.90个基点。 3个月SHIBOR报1.3835%，下降0.10个基点。",
+   "link": "https://wallstreetcn.com/news/global/3213170",
    "source": "华尔街见闻",
-   "published_at": "2026-12-09 11:29"
+   "published_at": "2026-12-10 03:01"
   },
   {
    "category": "finance",
-   "title": "上交所：会同有关方面抓紧研究出台更多增量政策，持续完善资本市场稳市机制",
-   "summary": "12月9日，上交所召开市场专家座谈会，与证券公司、基金公司、保险公司、外资机构及专家学者代表深入交流，就当前资本市场形势充分听取意见建议。",
-   "link": "https://wallstreetcn.com/news/global/3212771",
+   "title": "科创50指数涨超6%，创业板指涨超4%，沪指涨超1%，深成指涨2.5%，半导体芯片、算力硬件、大消费",
+   "summary": "科创50指数涨超6%，创业板指涨超4%，沪指涨超1%，深成指涨2.5%，半导体芯片、算力硬件、大消费等方向涨幅居前，沪深京三市上涨个股超5000只。",
+   "link": "https://wallstreetcn.com/news/global/3213168",
    "source": "华尔街见闻",
-   "published_at": "2026-12-09 11:26"
+   "published_at": "2026-12-10 02:55"
   },
   {
    "category": "finance",
-   "title": "中证协召开投资银行专业委员会全体会议",
-   "summary": "中国证券业协会投资银行专业委员会全体会议2026年11月27日在北京召开。会议认为，当前大国博弈持续向科技、金融领域延伸，跨境资本流动波动性增强，资本市场外部环境的复杂性、不确定性显著上升。投资银行要切实扛起“看门人”职责，坚守中国特色金融发展之路，发挥好企业培育与价值发现功能，助推产业转型升级。",
-   "link": "https://wallstreetcn.com/news/global/3212767",
+   "title": "半导体产业链持续拉升，托伦斯、臻宝科技均20cm涨停，北方华创、金海通、先导基电等多股封板，神工股份",
+   "summary": "半导体产业链持续拉升，托伦斯、臻宝科技均20cm涨停，北方华创、金海通、先导基电等多股封板，神工股份、拓荆科技、中科飞测、江丰电子等涨超10%。",
+   "link": "https://wallstreetcn.com/news/global/3213166",
    "source": "华尔街见闻",
-   "published_at": "2026-12-09 11:20"
+   "published_at": "2026-12-10 02:54"
   },
   {
    "category": "finance",
-   "title": "全球首个GLP-1双周制剂获批，用于2型糖尿病",
-   "summary": "银诺医药宣布，其自主研发的依苏帕格鲁肽α注射液（商品名：怡诺轻）药品补充申请已获中国国家药品监督管理局（NMPA）批准，新增3mg每两周一次给药方案，用于成人2型糖尿病治疗。当前获批的GLP-1药物基本都需要每周一次，每周两次的给药可进一步减少注射频次，对于需要长期治疗的2型糖尿病而言，这意味着更好的便利性和灵活性。（澎湃新闻）",
-   "link": "https://wallstreetcn.com/news/global/3212766",
+   "title": "恒生科技指数日内涨幅扩大至2%。天数智芯涨超14%，壁仞科技涨超11%，MINIMAX涨超8%，智谱",
+   "summary": "恒生科技指数日内涨幅扩大至2%。天数智芯涨超14%，壁仞科技涨超11%，MINIMAX涨超8%，智谱涨超7%。",
+   "link": "https://wallstreetcn.com/news/global/3213164",
    "source": "华尔街见闻",
-   "published_at": "2026-12-09 11:19"
+   "published_at": "2026-12-10 02:54"
   },
   {
    "category": "finance",
-   "title": "欧洲央行管委兼德国央行行长Nagel：欧洲央行可能还需要加息一次。 欧元区通胀率可能在2027年第一",
-   "summary": "欧洲央行管委兼德国央行行长Nagel：欧洲央行可能还需要加息一次。 欧元区通胀率可能在2027年第一季见顶。",
-   "link": "https://wallstreetcn.com/news/global/3212765",
+   "title": "创业板指、科创50均涨超3%，大消费、半导体芯片、算力硬件等方向涨幅居前，沪深京三市上涨个股超490",
+   "summary": "创业板指、科创50均涨超3%，大消费、半导体芯片、算力硬件等方向涨幅居前，沪深京三市上涨个股超4900只。",
+   "link": "https://wallstreetcn.com/news/global/3213163",
    "source": "华尔街见闻",
-   "published_at": "2026-12-09 11:18"
+   "published_at": "2026-12-10 02:49"
   },
   {
    "category": "finance",
-   "title": "美国中央司令部证实将就中东问题与石油行业领袖举行会议。（彭博）",
-   "summary": "美国中央司令部证实将就中东问题与石油行业领袖举行会议。（彭博）",
-   "link": "https://wallstreetcn.com/news/global/3212762",
+   "title": "小米公开循环语言模型MiMiMo：罗福莉带队，大幅提升参数效率和Token效率",
+   "summary": "小米大模型负责人罗福莉近日在社交媒体上发文，介绍了全新循环语言模型MiMiMo的技术论文。据悉，这项工作由小米核心大模型团队与上海交通大学LUMIA实验室联合完成，论文通讯作者兼项目负责人小米大模型核心负责人罗福莉。",
+   "link": "https://wallstreetcn.com/news/global/3213161",
    "source": "华尔街见闻",
-   "published_at": "2026-12-09 11:08"
+   "published_at": "2026-12-10 02:48"
   },
   {
    "category": "finance",
-   "title": "深圳证监局联合多部门推动辖区上市公司稳市值稳预期",
-   "summary": "近日，深圳证监局联合深圳市委金融办、人民银行深圳市分行、深圳金融监管局组织辖区上市公司座谈，传达证监会关于稳市场稳预期相关工作部署，引导上市公司用好用足股票回购增持再贷款等各项政策工具开展回购增持，鼓励上市公司结合三季报经营业绩等情况充分展示良好发展态势，稳定市场预期、提振投资者信心。辖区40家重点上市公司及多家头部银行、证券公司代表参加。",
-   "link": "https://wallstreetcn.com/news/global/3212761",
+   "title": "截至早盘收盘，日经225指数、东证指数均涨0.5%。",
+   "summary": "截至早盘收盘，日经225指数、东证指数均涨0.5%。",
+   "link": "https://wallstreetcn.com/news/global/3213159",
    "source": "华尔街见闻",
-   "published_at": "2026-12-09 11:02"
+   "published_at": "2026-12-10 02:37"
   },
   {
    "category": "finance",
-   "title": "电科网安：连续三个交易日收盘价涨幅偏离值累计超20%；公司注意到近期抗量子密码相关媒体报道引发了大量",
-   "summary": "电科网安：连续三个交易日收盘价涨幅偏离值累计超20%；公司注意到近期抗量子密码相关媒体报道引发了大量关注和讨论，国内抗量子算法标准尚未正式发布，公司抗量子密码领域的新业务均尚在布局、培育期，目前尚未产生业务收入。",
-   "link": "https://wallstreetcn.com/news/global/3212758",
+   "title": "万斯：特朗普说GDP数据需要更高。",
+   "summary": "万斯：特朗普说GDP数据需要更高。",
+   "link": "https://wallstreetcn.com/news/global/3213158",
    "source": "华尔街见闻",
-   "published_at": "2026-12-09 10:57"
+   "published_at": "2026-12-10 02:35"
   },
   {
    "category": "finance",
-   "title": "亚行推出新一期中国国别伙伴战略",
-   "summary": "从亚洲开发银行（亚行）驻中国代表处获悉，亚行12月8日推出《中国国别伙伴战略（2026-2031年）》，支持中国推进高质量发展，并扩大双方在惠及亚太地区解决方案方面的合作。",
-   "link": "https://wallstreetcn.com/news/global/3212756",
+   "title": "创业板指涨超2%，沪指涨0.55%，深成指涨1.56%，旅游、白酒、食品、零售等消费方向领涨，沪深京",
+   "summary": "创业板指涨超2%，沪指涨0.55%，深成指涨1.56%，旅游、白酒、食品、零售等消费方向领涨，沪深京三市上涨个股超4800只。",
+   "link": "https://wallstreetcn.com/news/global/3213156",
    "source": "华尔街见闻",
-   "published_at": "2026-12-09 10:53"
+   "published_at": "2026-12-10 02:31"
   },
   {
    "category": "finance",
-   "title": "银河通用发布新一代银河太空舱，相关产品已覆盖全国60座城市、超230个点位",
-   "summary": "银河通用在2026全球生态大会上发布新一代Galbot Store Plus+银河太空舱，面向文商旅服务与零售场景，集成导购、库存管理、商品补货及现制商品交付等功能。据公司披露，目前其银河太空舱已覆盖全国60座城市、超230个点位。（界面）",
-   "link": "https://wallstreetcn.com/news/global/3212755",
+   "title": "上海钢联发布数据显示，今日MMLC电池级碳酸锂（早盘）中间价报86550元/吨，较上日16:30价格",
+   "summary": "上海钢联发布数据显示，今日MMLC电池级碳酸锂（早盘）中间价报86550元/吨，较上日16:30价格下跌250元/吨。",
+   "link": "https://wallstreetcn.com/news/global/3213154",
    "source": "华尔街见闻",
-   "published_at": "2026-12-09 10:50"
+   "published_at": "2026-12-10 02:31"
   },
   {
    "category": "finance",
-   "title": "银河通用首次揭晓新一代全尺寸人形机器人，另披露工业机器人累计自主作业100万小时",
-   "summary": "银河通用在2026全球生态大会上展示银河星仔Galbot ET1最新技术进展，首次揭晓新一代全尺寸人形机器人，并发布新一代银河太空舱等产品。",
-   "link": "https://wallstreetcn.com/news/global/3212754",
+   "title": "工信部：开展工业互联网平台培育培优工作",
+   "summary": "工业和信息化部办公厅发布关于开展工业互联网平台培育培优工作的通知。通知提到，申报主体包含服务商和制造业企业，应为所申报工业互联网平台的建设运营主体或自用主体，并同时具备以下条件：",
+   "link": "https://wallstreetcn.com/news/global/3213153",
    "source": "华尔街见闻",
-   "published_at": "2026-12-09 10:49"
+   "published_at": "2026-12-10 02:29"
   },
   {
    "category": "finance",
-   "title": "领益智造自主部署智元精灵G2，一周完成产线并线",
-   "summary": "从智元处获悉，首批智元精灵G2机器人已在领益智造AOI尺寸检测产线实现并线，承担料盘上下料任务，目前已连续作业数天。据介绍，该批机器人从开箱到并线仅用时一周，由领益智造团队依托智元Genie Studio工具链自主完成工位定义、场景适配、模型训练及现场部署，智元未派驻工程团队。相比此前约一个月的常规部署周期，此次缩短至一周。（界面）",
-   "link": "https://wallstreetcn.com/news/global/3212751",
+   "title": "中证白酒指数早盘涨逾3%，创近七个月新高。",
+   "summary": "中证白酒指数早盘涨逾3%，创近七个月新高。",
+   "link": "https://wallstreetcn.com/news/global/3213149",
    "source": "华尔街见闻",
-   "published_at": "2026-12-09 10:49"
+   "published_at": "2026-12-10 02:11"
   },
   {
    "category": "finance",
-   "title": "葛兰素史克启动带状疱疹疫苗心血管获益三期试验",
-   "summary": "从葛兰素史克获悉，公司启动一项前瞻性、全球多中心三期随机对照试验，评估其重组带状疱疹疫苗能否降低心肌梗死、卒中等主要不良心血管事件风险，为潜在适应症扩展提供依据。该试验拟在超过25个国家入组逾1.6万名受试者。（界面）",
-   "link": "https://wallstreetcn.com/news/global/3212749",
+   "title": "日本内阁官房长官木原稔：密切关注美国经济对外汇及日本的影响。 不对FOMC利率决议置评。",
+   "summary": "日本内阁官房长官木原稔：密切关注美国经济对外汇及日本的影响。 不对FOMC利率决议置评。",
+   "link": "https://wallstreetcn.com/news/global/3213148",
    "source": "华尔街见闻",
-   "published_at": "2026-12-09 10:48"
+   "published_at": "2026-12-10 02:08"
   },
   {
    "category": "finance",
-   "title": "葡萄牙称向汉莎航空出售TAP航空的谈判必须立即启动。",
-   "summary": "葡萄牙称向汉莎航空出售TAP航空的谈判必须立即启动。",
-   "link": "https://wallstreetcn.com/news/global/3212747",
+   "title": "韩国央行将在延长6个月后结束超额准备金外汇付息政策。",
+   "summary": "韩国央行将在延长6个月后结束超额准备金外汇付息政策。",
+   "link": "https://wallstreetcn.com/news/global/3213146",
    "source": "华尔街见闻",
-   "published_at": "2026-12-09 10:43"
+   "published_at": "2026-12-10 02:05"
   },
   {
    "category": "finance",
-   "title": "Clearlake Capital（明湖资本）拟以约20亿美元收购Troon Golf。（华尔街日报",
-   "summary": "Clearlake Capital（明湖资本）拟以约20亿美元收购Troon Golf。（华尔街日报）",
-   "link": "https://wallstreetcn.com/news/global/3212740",
+   "title": "恒生科技指数涨幅扩大至1%。",
+   "summary": "恒生科技指数涨幅扩大至1%。",
+   "link": "https://wallstreetcn.com/news/global/3213145",
    "source": "华尔街见闻",
-   "published_at": "2026-12-09 10:34"
+   "published_at": "2026-12-10 02:04"
   },
   {
    "category": "finance",
-   "title": "摩根士丹利：预计布伦特原油2027年第一季度为每桶95美元，到2027年第四季度为每桶75美元。",
-   "summary": "摩根士丹利：预计布伦特原油2027年第一季度为每桶95美元，到2027年第四季度为每桶75美元。",
-   "link": "https://wallstreetcn.com/news/global/3212739",
+   "title": "野村下调韩国Kospi指数目标位，并削减芯片股盈利预期",
+   "summary": "在调降韩国首尔综指（Kospi）成分股（包括韩国两大芯片巨头）的盈利预期后，野村将2027年上半年该基准指数的目标位下调最高25%，至7,500–8,000点区间。其表示，此前设定的2027年Kospi指数10,000点目标现已转为牛市乐观情景。",
+   "link": "https://wallstreetcn.com/news/global/3213144",
    "source": "华尔街见闻",
-   "published_at": "2026-12-09 10:32"
+   "published_at": "2026-12-10 02:03"
   },
   {
    "category": "finance",
-   "title": "伊拉克外长会见伊朗外长",
-   "summary": "当地时间9日，伊拉克外长侯赛因在巴格达会见了到访的伊朗外长阿拉格齐。双方在会上讨论了两伊双边关系和两国边境口岸等议题。",
-   "link": "https://wallstreetcn.com/news/global/3212738",
+   "title": "澳大利亚新州将在公立中小学禁用AI眼镜",
+   "summary": "澳大利亚新南威尔士州教育部9日宣布，自2027年2月新学年起，该州公立中小学将禁止使用人工智能（AI）眼镜，禁用场景包含学校举办的各类活动。因医疗或残障原因需要使用的人员可获豁免。新州教育部说，此举旨在进一步减少学生学习分心的情况，并防范在校内对学生和教职员工进行偷拍。（新华社）",
+   "link": "https://wallstreetcn.com/news/global/3213142",
    "source": "华尔街见闻",
-   "published_at": "2026-12-09 10:25"
+   "published_at": "2026-12-10 02:00"
   },
   {
    "category": "finance",
-   "title": "全国第九，无锡外贸首破万亿元",
-   "summary": "据无锡日报，12月9日，无锡海关发布数据，今年前11个月，无锡累计进出口首次突破万亿大关，达到1.02万亿元，同比增长35.3%，规模位居全国第九。前11个月无锡集成电路出口增长58.5%，电脑零件附件出口增长4.8倍，光模块、光纤光缆等配套产品均保持高速增长。",
-   "link": "https://wallstreetcn.com/news/global/3212736",
+   "title": "纳指期货跌2%，黄金、白银下跌",
+   "summary": "纳斯达克100指数期货跌幅扩大至2%，标普500指数期货跌幅扩大至1.2%。 日经225指数、东证指数回吐日内涨幅，转为下跌；韩国首尔综指涨幅收窄至0.8%。 现货黄金跌幅扩大，下跌逾2%至3,754.05美元/盎司。 现货白银跌破45美元关口，日内跌逾4%。",
+   "link": "https://wallstreetcn.com/news/global/3213139",
    "source": "华尔街见闻",
-   "published_at": "2026-12-09 10:23"
+   "published_at": "2026-12-10 01:48"
   },
   {
    "category": "finance",
-   "title": "俄副外长称欧洲正试图“破门”挤进乌克兰问题谈判",
-   "summary": "俄罗斯副外长里亚布科夫表示，欧洲国家正试图“破门”挤进乌克兰问题谈判。里亚布科夫说，俄方没有收到任何关于谈判进程下一步安排的提议，无论是此前直接参加前几轮谈判的参与方，还是那个试图“破门”挤进谈判的欧洲集团，都没有提出。他说，欧洲“正非常用力地试图闯进来”。",
-   "link": "https://wallstreetcn.com/news/global/3212733",
+   "title": "欧盟理事会和欧洲议会就数字欧元达成一致。",
+   "summary": "欧盟理事会和欧洲议会就数字欧元达成一致。",
+   "link": "https://wallstreetcn.com/news/global/3213137",
    "source": "华尔街见闻",
-   "published_at": "2026-12-09 10:22"
+   "published_at": "2026-12-10 01:46"
   },
   {
    "category": "finance",
-   "title": "破壳机器人RoboAPI调用超330万次，觅蜂提供真机训练数据",
-   "summary": "破壳机器人推出的具身智能API RoboAPI上线一个月，全球动作调用量已超过330万次。觅蜂科技为其背后的世界-动作模型Poke-Aurora提供真机训练数据。据介绍，在破壳机器人构建的零样本（Zero-shot）泛化评测中，Poke-Aurora针对近千种训练中未见过的物体、80个动作动词及约一万种指令组合，平均任务成功率达到74.1%。（界面）",
-   "link": "https://wallstreetcn.com/news/global/3212732",
+   "title": "A股零售股早盘走高，南宁百货直线涨停，上海九百、家家悦、东百集团、百大集团、广百股份跟涨。",
+   "summary": "A股零售股早盘走高，南宁百货直线涨停，上海九百、家家悦、东百集团、百大集团、广百股份跟涨。",
+   "link": "https://wallstreetcn.com/news/global/3213136",
    "source": "华尔街见闻",
-   "published_at": "2026-12-09 10:20"
+   "published_at": "2026-12-10 01:46"
   },
   {
    "category": "finance",
-   "title": "创新高！中巴边境口岸人员、车辆查验总量双破历史纪录",
-   "summary": "近日，地处帕米尔高原的新疆红其拉甫口岸，依托中巴经济走廊核心区位优势，常年开放红利持续释放，口岸经贸、人文往来愈发活跃，通关流量再创新高。截至12月8日，红其拉甫边检站累计验放出入境人员81094人次、交通运输工具1.7万辆次，与2025年全年数据相比，出入境人员查验量增长约93.25%，交通运输工具查验量增长约126.49%，人员、车辆查验总量双双创下历史新高。（央视）",
-   "link": "https://wallstreetcn.com/news/global/3212731",
+   "title": "崇太长江隧道今日贯通，建成运营后将大幅缩短上海与江苏的时空距离。",
+   "summary": "崇太长江隧道今日贯通，建成运营后将大幅缩短上海与江苏的时空距离。",
+   "link": "https://wallstreetcn.com/news/global/3213134",
    "source": "华尔街见闻",
-   "published_at": "2026-12-09 10:20"
+   "published_at": "2026-12-10 01:43"
+  },
+  {
+   "category": "finance",
+   "title": "现货白银日内跌幅扩大至4%，报45.13美元/盎司。现货黄金跌幅扩大至1.6%。",
+   "summary": "现货白银日内跌幅扩大至4%，报45.13美元/盎司。现货黄金跌幅扩大至1.6%。",
+   "link": "https://wallstreetcn.com/news/global/3213133",
+   "source": "华尔街见闻",
+   "published_at": "2026-12-10 01:42"
+  },
+  {
+   "category": "finance",
+   "title": "银河航天IPO辅导状态变更为“辅导验收”",
+   "summary": "证监会网站披露，近日，银河航天（北京）科技集团股份有限公司IPO辅导状态变更为“辅导验收”，辅导机构为华泰联合证券。公开资料显示，银河航天是卫星互联网解决方案提供商和卫星制造商，是中国商业航天领域第一家独角兽公司。",
+   "link": "https://wallstreetcn.com/news/global/3213132",
+   "source": "华尔街见闻",
+   "published_at": "2026-12-10 01:41"
   }
  ]
 }
