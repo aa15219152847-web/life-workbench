@@ -1,6 +1,46 @@
 {
- "updated_at": "2026-12-10 22:56",
+ "updated_at": "2026-12-11 15:16",
  "ai": [
+  {
+   "category": "ai",
+   "title": "报道称英伟达 AI 商业模式大调整，从卖铲子转向收租金",
+   "summary": "",
+   "link": "https://www.ithome.com/1/040/421.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "零门槛玩转自动化：谷歌 Chrome 浏览器升级 AI 体验，帮你比价、查资料等",
+   "summary": "",
+   "link": "https://www.ithome.com/1/040/222.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "“读心术”照进现实：Meta 发布新 AI，扫一下大脑就能还原画面和声音",
+   "summary": "",
+   "link": "https://www.ithome.com/1/040/212.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "谷歌家居 AI 学会“记事”：记住你家宠物长相，随时调录像帮你寻宠",
+   "summary": "",
+   "link": "https://www.ithome.com/1/040/209.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "谷歌发布 2 款 Gemini AI 转录模型：可处理 8 小时录音，为每个词添加时间戳",
+   "summary": "",
+   "link": "https://www.ithome.com/1/040/207.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
   {
    "category": "ai",
    "title": "24 小时为你在线打工：Anthropic 开放主动式 AI 智能体 Claude Duet",
@@ -112,240 +152,176 @@
    "link": "https://www.ithome.com/1/039/147.htm",
    "source": "IT之家",
    "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "查看量破 820 万：专家官宣靠 Claude AI 连续攻克 ABC 猜想等重磅数学难题",
-   "summary": "",
-   "link": "https://www.ithome.com/1/039/071.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "0.3.20 版 Magnitude 发布：本地提速阿里 Qwen4 模型近 3 倍，RTX 5090 每秒生成 710 个 AI 词元",
-   "summary": "",
-   "link": "https://www.ithome.com/1/038/982.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "索尼新专利曝光：PS6 有望靠 AI 实现 4K 120FPS 游戏体验",
-   "summary": "",
-   "link": "https://www.ithome.com/1/038/482.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "马斯克：比特币暂时安全，距离被 AI 破解还很远",
-   "summary": "",
-   "link": "https://www.ithome.com/1/038/391.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "因担心 AI 破解风险，《富爸爸穷爸爸》作者清崎清仓全部加密货币",
-   "summary": "",
-   "link": "https://www.ithome.com/1/037/951.htm",
-   "source": "IT之家",
-   "published_at": ""
   }
  ],
  "finance": [
   {
    "category": "finance",
-   "title": "年内熊猫债发行规模创新高",
-   "summary": "今年以来，熊猫债市场持续扩容。万得数据显示，截至12月10日，年内熊猫债发行规模达3057.05亿元，同比增长69.40%，总量超过2025年、2024年全年发行规模，再度刷新历史纪录。同期，熊猫债存量规模升至5721.79亿元，同比增长35.8%。（证券日报）",
-   "link": "https://wallstreetcn.com/news/global/3213681",
+   "title": "WTI原油日内跌幅达7.5%，报75.71美元/桶；布伦特原油日内跌幅达7.0%，报83.78美元/",
+   "summary": "WTI原油日内跌幅达7.5%，报75.71美元/桶；布伦特原油日内跌幅达7.0%，报83.78美元/桶。",
+   "link": "https://wallstreetcn.com/news/global/3214201",
    "source": "华尔街见闻",
-   "published_at": "2026-12-10 22:52"
+   "published_at": "2026-12-11 15:07"
   },
   {
    "category": "finance",
-   "title": "据日本读卖新闻报道，预计日本要将“特別议会”延长至12月23日。",
-   "summary": "据日本读卖新闻报道，预计日本要将“特別议会”延长至12月23日。",
-   "link": "https://wallstreetcn.com/news/global/3213680",
+   "title": "瑞士内政部长Elisabeth Baume-Schneider在新闻发布会上表示：我们希望做好准备，",
+   "summary": "瑞士内政部长Elisabeth Baume-Schneider在新闻发布会上表示：我们希望做好准备，以防美国对瑞士药品价格施压，从而影响新药的获取。",
+   "link": "https://wallstreetcn.com/news/global/3214199",
    "source": "华尔街见闻",
-   "published_at": "2026-12-10 22:47"
+   "published_at": "2026-12-11 15:07"
   },
   {
    "category": "finance",
-   "title": "全球资本加码“中国阿尔法”",
-   "summary": "近日，中东资本和CPPIB（加拿大养老金计划投资委员会）投向国内量化私募的消息备受关注。采访获悉，今年以来，多家百亿级私募旗下产品获得外资机构申购，且不同于以往“只买中性策略”，今年部分外资机构对量化多头策略产品也兴趣盎然。与此同时，有头部主观多头策略私募透露，外资今年整体对公司产品保持净申购状态。Choice数据也显示，截至今年三季度末，不少合格境外投资者现身A股上市公司的前十大股东名单，持股市",
-   "link": "https://wallstreetcn.com/news/global/3213679",
+   "title": "美国芝加哥联储主席Goolsbee：存在美联储政策行动落后于形势（曲线）的危险。 一年过去了，我们并",
+   "summary": "美国芝加哥联储主席Goolsbee：存在美联储政策行动落后于形势（曲线）的危险。 一年过去了，我们并没有看到通胀消退。 数据可能意味着，未来有必要采取更激进的政策行动。",
+   "link": "https://wallstreetcn.com/news/global/3214198",
    "source": "华尔街见闻",
-   "published_at": "2026-12-10 22:40"
+   "published_at": "2026-12-11 15:07"
   },
   {
    "category": "finance",
-   "title": "大行抽身村镇银行",
-   "summary": "近日，工商银行最后一家村镇银行——浙江平湖工银村镇银行获批解散，这意味着工行旗下村镇银行法人机构实现清零。国有大行中，工行、农行、交行均已在今年完成村镇银行退出工作。与此同时，多家股份制银行及城农商行也在加快推进村镇银行改革。根据金融监管总局最新披露的金融许可证信息统计，今年以来，已有243家村镇银行被纳入退出列表。业内人士认为，村镇银行法人牌照的减少，并不意味着金融服务的收缩，农村金融供给正在经",
-   "link": "https://wallstreetcn.com/news/global/3213677",
+   "title": "瑞士考虑修改药品定价以保护制药业，并应对美国压力",
+   "summary": "瑞士政府表示，正在考虑采取一系列措施以提高其制药行业的竞争力，包括修改药品定价，以回应特朗普政府对该关键出口行业施加的压力。 一个由政策制定者和制药业游说团体组成的工作组发布了一份报告，提出了60项旨在加强生命科学行业并应对日益激烈的国际竞争、医疗保险成本上升以及药品定价等挑战的建议。 政府表示，重视包括保护主义抬头在内的国际事态发展至关重要。",
+   "link": "https://wallstreetcn.com/news/global/3214197",
    "source": "华尔街见闻",
-   "published_at": "2026-12-10 22:36"
+   "published_at": "2026-12-11 15:06"
   },
   {
    "category": "finance",
-   "title": "投小投新，险资股权投资流行“组团”",
-   "summary": "今年以来，保险资金在股权投资上呈现两大新变化：投资案例增加，投资金额下降，保险资金在股权投资上更趋谨慎，追求风险分散；多家险资机构合作成立公司进行股权投资。中泰证券非银金融首席分析师葛玉翔表示，当前一级市场募资能力整体承压，基金管理人缺少长钱，险资成了稀缺出资人，议价地位明显上升，于是“多家险企联合出资，单一GP操盘”成为标准范式。",
-   "link": "https://wallstreetcn.com/news/global/3213675",
+   "title": "美国地区银行股指数势将迈入熊市，受网络安全风险和利率忧虑影响",
+   "summary": "随着网络安全风险和利率相关担忧推动银行股进一步下跌，追踪美国地区银行股表现的一项指数正迈向熊市，追随大型银行股的走势。 KBW地区银行指数周五一度下跌1.2%，较7月高点累计下跌逾20%。 该指数中表现最差的成分股包括Banc of California和Provident Financial Services。 KBW银行指数同样走低，跌幅超过1%。",
+   "link": "https://wallstreetcn.com/news/global/3214196",
    "source": "华尔街见闻",
-   "published_at": "2026-12-10 22:32"
+   "published_at": "2026-12-11 15:04"
   },
   {
    "category": "finance",
-   "title": "提醒：日内请重点关注（以下均为北京时间）",
-   "summary": "① 08:30 2026年度TGA颁奖典礼（有直播）在美国洛杉矶举行； ② 09:30 中国智算产业大会算电协同年会在北京首钢会展中心举行； ③ 15:00 英国10月GDP，工业产出，商品贸易帐； ④ 17:00 国际能源署（IEA）公布月度原油市场报告； ⑤ 18:15 欧洲央行执委Cipollone参与一场和数字欧元有关的炉边闲聊； ⑥ 22:40 美国芝加哥联储主席Goolsbee在该地方",
-   "link": "https://wallstreetcn.com/news/global/3213676",
+   "title": "美国国债价格涨幅扩大，5/10年期美债收益率刷新日低。",
+   "summary": "美国国债价格涨幅扩大，5/10年期美债收益率刷新日低。",
+   "link": "https://wallstreetcn.com/news/global/3214195",
    "source": "华尔街见闻",
-   "published_at": "2026-12-10 22:30"
+   "published_at": "2026-12-11 15:03"
   },
   {
    "category": "finance",
-   "title": "穿越“L”形磨底期，光伏企业重寻增长极",
-   "summary": "2026年，光伏行业延续“L”形磨底阶段。记者在12月9日至10日举办的2026光伏行业年度大会现场了解到，多家企业判断，光伏需求平稳期可能还将延续两年，行业磨底的根本原因仍在供需错配。然而，作为承担新型电力系统建设重要任务的关键产业，光伏行业依然在寻找高质量增长途径。虽然各家企业的打法并不一致，但有两条路径清晰可辨：其一，控出货量、保现金流，“活下去，熬过去”是前提；其二，增量不在旧赛道上，而在",
-   "link": "https://wallstreetcn.com/news/global/3213674",
+   "title": "美国芝加哥联储主席Goolsbee：尽管大家都在谈论人工智能（AI）数据中心和英伟达对经济的拉动作用",
+   "summary": "美国芝加哥联储主席Goolsbee：尽管大家都在谈论人工智能（AI）数据中心和英伟达对经济的拉动作用，但推动经济的主要因素一直是消费者支出。",
+   "link": "https://wallstreetcn.com/news/global/3214193",
    "source": "华尔街见闻",
-   "published_at": "2026-12-10 22:19"
+   "published_at": "2026-12-11 15:00"
   },
   {
    "category": "finance",
-   "title": "又有机构取得资格，QDII业务格局多元化发展",
-   "summary": "近日，青岛证监局发布公告称，核准国联证券资管作为合格境内机构投资者（QDII），从事境外证券投资管理业务。至此，今年以来取得QDII业务资格的机构合计达到5家。业内人士认为，随着QDII产品规模站上1万亿元，相关新品持续落地，跨境投资赛道竞争逐步深化，差异化布局、打造全球配置方案突围或成为行业发展新方向。（上证报）",
-   "link": "https://wallstreetcn.com/news/global/3213673",
+   "title": "报告显示在欧中企经营保持较强韧性",
+   "summary": "欧盟中国商会与管理咨询公司罗兰贝格12月11日在布鲁塞尔联合发布的中国企业在欧盟发展报告显示，尽管面临日益复杂的营商环境，在欧中企仍保持较强韧性，对在欧洲市场长期发展的信心未变，但投资意愿趋于审慎，更加注重本地化布局和可持续发展。（新华社）",
+   "link": "https://wallstreetcn.com/news/global/3214191",
    "source": "华尔街见闻",
-   "published_at": "2026-12-10 22:17"
+   "published_at": "2026-12-11 14:53"
   },
   {
    "category": "finance",
-   "title": "周四（12月10日）纽约尾盘，标普500股指期货最终跌3.09%，道指期货跌3.27%，纳斯达克10",
-   "summary": "周四（12月10日）纽约尾盘，标普500股指期货最终跌3.09%，道指期货跌3.27%，纳斯达克100股指期货跌3.52%。 罗素2000股指期货跌3.18%。",
-   "link": "https://wallstreetcn.com/news/global/3213672",
+   "title": "美国芝加哥联储主席Goolsbee：通胀充其量只是持平。 多项通胀指标的走向错误。 我之前支持了加息",
+   "summary": "美国芝加哥联储主席Goolsbee：通胀充其量只是持平。 多项通胀指标的走向错误。 我之前支持了加息。 经济增长一直都相当稳健。",
+   "link": "https://wallstreetcn.com/news/global/3214190",
    "source": "华尔街见闻",
-   "published_at": "2026-12-10 22:10"
+   "published_at": "2026-12-11 14:47"
   },
   {
    "category": "finance",
-   "title": "周四（12月10日）纽约尾盘（周五北京时间05:59），离岸人民币（CNH）兑美元报6.6831元，",
-   "summary": "周四（12月10日）纽约尾盘（周五北京时间05:59），离岸人民币（CNH）兑美元报6.6831元，较周三纽约尾盘跌87点，日内整体交投于6.6702-6.6846元区间，21:30发布美国CPI通胀数据以来持续走低。",
-   "link": "https://wallstreetcn.com/news/global/3213671",
+   "title": "WTI原油日内跌幅达6.5%，报76.55美元/桶；布伦特原油日内跌幅达6.5%，报84.28美元/",
+   "summary": "WTI原油日内跌幅达6.5%，报76.55美元/桶；布伦特原油日内跌幅达6.5%，报84.28美元/桶。",
+   "link": "https://wallstreetcn.com/news/global/3214189",
    "source": "华尔街见闻",
-   "published_at": "2026-12-10 22:03"
+   "published_at": "2026-12-11 14:46"
   },
   {
    "category": "finance",
-   "title": "国际金价在美国CPI发布日跌3.9%，白银跌8.1%",
-   "summary": "周四（12月10日，美联储加息的次日）纽约尾盘，现货黄金跌3.91%，刷新日低至3681.65美元/盎司，几乎全天处于下跌状态，北京时间21:30发布美国CPI通胀数据之前持续交投于3780美元附近，数据发布时几乎完全收复失地、逼近3840美元，随后持续扩大跌幅。 现货白银跌8.10%，刷新日低至43.1514美元/盎司。 COMEX铜期货跌2.66%，报5.5070美元/磅。 在美股时段交易的费",
-   "link": "https://wallstreetcn.com/news/global/3213670",
+   "title": "美国国会民主党议员们发函毕马威（KPMG）首席执行官，询问关于委内瑞拉石油资金的事宜。（纽约时报）",
+   "summary": "美国国会民主党议员们发函毕马威（KPMG）首席执行官，询问关于委内瑞拉石油资金的事宜。（纽约时报）",
+   "link": "https://wallstreetcn.com/news/global/3214188",
    "source": "华尔街见闻",
-   "published_at": "2026-12-10 22:00"
+   "published_at": "2026-12-11 14:41"
   },
   {
    "category": "finance",
-   "title": "明晟公司MSCI新兴市场股票指数跌0.1%，发展中国家外汇指数跌0.4%。",
-   "summary": "明晟公司MSCI新兴市场股票指数跌0.1%，发展中国家外汇指数跌0.4%。",
-   "link": "https://wallstreetcn.com/news/global/3213669",
+   "title": "富国预计美股抛售将持续，直至标普500指数突破7400点",
+   "summary": "富国银行首席股票策略师Ohsung Kwon预计，在市场转为看涨之前，美股将面临更多抛售。 Kwon在致客户的报告中写道，商品交易顾问(CTA)持有美股空头头寸，并将继续抛售股票，直至标普500指数突破7400点，也就是较周四收盘水平高出5%。他表示，商品交易顾问过去一周卖出了40亿美元的股票，同时买入了190亿美元的欧洲股票。",
+   "link": "https://wallstreetcn.com/news/global/3214187",
    "source": "华尔街见闻",
-   "published_at": "2026-12-10 21:50"
+   "published_at": "2026-12-11 14:39"
   },
   {
    "category": "finance",
-   "title": "美国众议院Perry：英伟达CEO黄仁勋今天的听证会已经结束。",
-   "summary": "美国众议院Perry：英伟达CEO黄仁勋今天的听证会已经结束。",
-   "link": "https://wallstreetcn.com/news/global/3213668",
+   "title": "全球航空业ETF涨5.15%，在美股盘初领跑行业ETF，可选消费ETF涨1.37%，半导体ETF涨0",
+   "summary": "全球航空业ETF涨5.15%，在美股盘初领跑行业ETF，可选消费ETF涨1.37%，半导体ETF涨0.47%，能源业ETF跌3.86%。 国际油价大跌之际，航空股集体走高，阿拉斯加航空涨7.90%，美国西南航空涨6.92%，联合大陆航空涨6.61%，Ryanair涨6.39%，美国航空涨5.80%，南美航空集团涨5.76%，达美航空涨4.83%，科帕控股涨4.71%。",
+   "link": "https://wallstreetcn.com/news/global/3214186",
    "source": "华尔街见闻",
-   "published_at": "2026-12-10 21:48"
+   "published_at": "2026-12-11 14:38"
   },
   {
    "category": "finance",
-   "title": "美国联邦航空管理局（FAA）批准波音新建737生产线。 波音北线为737更高的生产速率提供了条件。",
-   "summary": "美国联邦航空管理局（FAA）批准波音新建737生产线。 波音北线为737更高的生产速率提供了条件。 首架在埃弗里特制造的737 MAX 10完成试飞。",
-   "link": "https://wallstreetcn.com/news/global/3213667",
+   "title": "能量奇点洪荒70实现19835秒稳态运行，刷新世界纪录",
+   "summary": "可控核聚变商业公司能量奇点宣布，当天17时23分，全球首台全高温超导托卡马克洪荒70实现连续19835秒(约5小时30分)的稳态长脉冲等离子体运行。该结果在第10699次实验中取得。",
+   "link": "https://wallstreetcn.com/news/global/3214185",
    "source": "华尔街见闻",
-   "published_at": "2026-12-10 21:45"
+   "published_at": "2026-12-11 14:34"
   },
   {
    "category": "finance",
-   "title": "美国共和党议员：黄仁勋不宜担任CEO，民众应该“感到担忧”",
-   "summary": "美国共和党众议员Pat Fallon在英伟达首席执行官黄仁勋出席众议院情报委员会的闭门听证会后对记者表示，他不确定黄仁勋的行为是犯罪，还是仅仅是极其严重的疏忽。 Fallon表示，他认为黄仁勋不应继续担任首席执行官，并认为美国民众应该“感到担忧”，“两党一致认为”早就应该建立合规机制。",
-   "link": "https://wallstreetcn.com/news/global/3213666",
+   "title": "美股开盘：纳斯达克100指数涨0.1%，中概指数涨2.3%",
+   "summary": "美股盘初，英伟达跌0.1%，戴尔跌8.7%，谷歌A、Palantir、特斯拉至多跌2%，Anthropic、Ceberas系统、Meta、博通、闪迪、Nebius集团、CoreWeave、美光至多涨2.3%。 游戏驿站GME跌14%，创8月初以来最大盘中跌幅。 Principal Financial Group跌4%，最近两个交易日迄今累计跌幅达到12%。 中概股理想、蔚来、百度、小鹏、阿里巴巴至",
+   "link": "https://wallstreetcn.com/news/global/3214183",
    "source": "华尔街见闻",
-   "published_at": "2026-12-10 21:44"
+   "published_at": "2026-12-11 14:31"
   },
   {
    "category": "finance",
-   "title": "黄金ETF收跌4.13%，领跌美股大类资产类ETF",
-   "summary": "周四（12月10日），黄金ETF收跌4.13%，新兴市场ETF跌3.39%，纳斯达克100 ETF跌3.23%，道指ETF跌3.16%，罗素2000指数ETF跌3.05%，标普500 ETF跌2.93%，美国房地产ETF、巴克莱美国可转债ETF、欧元做多至多跌1.92%，日元做多、美国布伦特油价基金、农产品基金至多跌0.44%。 大豆基金收涨0.25%，美国国债20+年ETF涨0.59%，做多美元",
-   "link": "https://wallstreetcn.com/news/global/3213665",
+   "title": "标普500指数低开10.84点，跌幅0.15%，报7035.73点； 道琼斯工业平均指数低开179.",
+   "summary": "标普500指数低开10.84点，跌幅0.15%，报7035.73点； 道琼斯工业平均指数低开179.64点，跌幅0.37%，报48968.95点； 纳斯达克综合指数高开24.17点，涨幅0.10%，报23358.51点。",
+   "link": "https://wallstreetcn.com/news/global/3214182",
    "source": "华尔街见闻",
-   "published_at": "2026-12-10 21:36"
+   "published_at": "2026-12-11 14:30"
   },
   {
    "category": "finance",
-   "title": "提醒：美国在《联邦公报》发布 H-1B 签证薪资强制规定公告。美国将在2027财年额外发放最多64,",
-   "summary": "提醒：美国在《联邦公报》发布 H-1B 签证薪资强制规定公告。美国将在2027财年额外发放最多64,716个H-2B签证。",
-   "link": "https://wallstreetcn.com/news/global/3213659",
+   "title": "高途披露网络安全事件：部分业务系统数据遭未授权获取，涉及手机号等信息",
+   "summary": "高途发布公告称，公司部分业务系统发生网络安全事件。初步调查显示，未经授权的第三方获取了大量数据，可能包括用户手机号、自选昵称、课程及订单信息。公司目前认为，事件未涉及账户密码、邮寄地址、支付账户标识及身份证号码等敏感个人信息，受影响人数仍在调查中。",
+   "link": "https://wallstreetcn.com/news/global/3214181",
    "source": "华尔街见闻",
-   "published_at": "2026-12-10 21:23"
+   "published_at": "2026-12-11 14:27"
   },
   {
    "category": "finance",
-   "title": "开市客第一财季总营收757.7亿美元，分析师预期749.2亿美元。 第一财季总体同店销售（含汽油价格",
-   "summary": "开市客第一财季总营收757.7亿美元，分析师预期749.2亿美元。 第一财季总体同店销售（含汽油价格、汇率因素）增长11%，分析师预期增长9.72%。 第一财季总体同店销售（剔除汽油价格、汇率因素）增长7.7%，分析师预期增长7.07%。 第一财季每股收益（EPS）为5.66美元，分析师预期4.96美元。",
-   "link": "https://wallstreetcn.com/news/global/3213658",
+   "title": "戴尔科技美股盘前跌6.7%，恐将连续第二个交易日下跌，此前英伟达宣布改变商业模式。",
+   "summary": "戴尔科技美股盘前跌6.7%，恐将连续第二个交易日下跌，此前英伟达宣布改变商业模式。",
+   "link": "https://wallstreetcn.com/news/global/3214180",
    "source": "华尔街见闻",
-   "published_at": "2026-12-10 21:18"
+   "published_at": "2026-12-11 14:24"
   },
   {
    "category": "finance",
-   "title": "富时A50期指连续夜盘收跌0.81%，报12565点。",
-   "summary": "富时A50期指连续夜盘收跌0.81%，报12565点。",
-   "link": "https://wallstreetcn.com/news/global/3213656",
+   "title": "以色列总理艾森科特任命总理办公室主任和内阁秘书",
+   "summary": "以色列总理办公室11日发表声明说，新任以总理加迪·艾森科特当天任命科比·哈贝尔为总理办公室主任、亚登·本-约瑟夫为内阁秘书。",
+   "link": "https://wallstreetcn.com/news/global/3214179",
    "source": "华尔街见闻",
-   "published_at": "2026-12-10 21:15"
+   "published_at": "2026-12-11 14:21"
   },
   {
    "category": "finance",
-   "title": "美国劳工部全面改革H-1B签证制度，上调最低工资标准。",
-   "summary": "美国劳工部全面改革H-1B签证制度，上调最低工资标准。",
-   "link": "https://wallstreetcn.com/news/global/3213655",
+   "title": "英国国债价格涨幅扩大，两年期英债收益率跌11个基点，刷新一个月最低位至4.73%。",
+   "summary": "英国国债价格涨幅扩大，两年期英债收益率跌11个基点，刷新一个月最低位至4.73%。",
+   "link": "https://wallstreetcn.com/news/global/3214176",
    "source": "华尔街见闻",
-   "published_at": "2026-12-10 21:12"
+   "published_at": "2026-12-11 14:16"
   },
   {
    "category": "finance",
-   "title": "伊朗称在霍尔木兹海峡击落美军无人机",
-   "summary": "伊朗防空部队当地时间11日凌晨称利用电子战系统，拦截并击落了一架美军MQM-170无人机。（央视新闻）",
-   "link": "https://wallstreetcn.com/news/global/3213654",
+   "title": "也门胡塞武装称沙特空袭萨那附近致8死12伤",
+   "summary": "据也门胡塞武装控制的马西拉电视台11日报道，沙特阿拉伯当天对也门首都萨那附近地区发动空袭，造成至少8人死亡、12人受伤。",
+   "link": "https://wallstreetcn.com/news/global/3214175",
    "source": "华尔街见闻",
-   "published_at": "2026-12-10 21:12"
-  },
-  {
-   "category": "finance",
-   "title": "标普500指数的11个板块全线收跌，原材料板跌3.93%，信息技术/科技板块跌3.82%，工业板块跌",
-   "summary": "标普500指数的11个板块全线收跌，原材料板跌3.93%，信息技术/科技板块跌3.82%，工业板块跌3.63%，金融板块跌2.71%。 所有成分股里，Ciena、联合租赁、信安金融、应用材料、Generac控股、闪迪、卡特彼勒、维谛技术领跌，博通、科帕特公司（CPRT）、天空之舞（SKYD）领涨。",
-   "link": "https://wallstreetcn.com/news/global/3213653",
-   "source": "华尔街见闻",
-   "published_at": "2026-12-10 21:12"
-  },
-  {
-   "category": "finance",
-   "title": "美元指数涨1%，彭博美元指数创年内最大单日涨幅",
-   "summary": "周四（12月10日）纽约尾盘，ICE美元指数涨1.01%，报105.710点，北京时间21:30发布美国CPI通胀报告时跳水至104.444点刷新日低，随后恢复欧洲股市开盘以来持续上扬的趋势，9月9日跌至98.599点以来持续上扬，不断逼近2025年3月5日盘中最高位105.773点、当年1月13日顶部110.176点。 彭博美元指数涨0.92%，报1264.07点，日内交投区间为1252.06-",
-   "link": "https://wallstreetcn.com/news/global/3213624",
-   "source": "华尔街见闻",
-   "published_at": "2026-12-10 21:08"
-  },
-  {
-   "category": "finance",
-   "title": "周四（12月10日），美股行业ETF全线溃败，半导体ETF收跌5.11%，全球科技股指数ETF跌4.",
-   "summary": "周四（12月10日），美股行业ETF全线溃败，半导体ETF收跌5.11%，全球科技股指数ETF跌4.2%，科技行业ETF跌4.15%，网络股指数ETF跌3.04%。",
-   "link": "https://wallstreetcn.com/news/global/3213652",
-   "source": "华尔街见闻",
-   "published_at": "2026-12-10 21:07"
+   "published_at": "2026-12-11 14:14"
   }
  ]
 }
