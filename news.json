@@ -1,6 +1,54 @@
 {
- "updated_at": "2026-12-14 14:19",
+ "updated_at": "2026-12-15 14:01",
  "ai": [
+  {
+   "category": "ai",
+   "title": "浙大博士生孙俊涵号称已“彻底解决 JEPA”引爆 AI 圈：豪言多模态时代正在到来，杨立昆也来围观",
+   "summary": "",
+   "link": "https://www.ithome.com/1/042/206.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "Unsloth 成功量化 DeepSeek V4.1-Flash-1214 模型：64GB 内存以上配置可部署",
+   "summary": "",
+   "link": "https://www.ithome.com/1/042/195.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "日本企业票选 2026 年度汉字：变、耐、高、忍，凸显 AI 改变工作方式、经营环境严峻",
+   "summary": "",
+   "link": "https://www.ithome.com/1/042/118.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "欧盟拟立法禁止 AI 解雇员工，要求重大雇佣决策必须由人类做出",
+   "summary": "",
+   "link": "https://www.ithome.com/1/041/956.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "国产 AI 算力新引擎：DeepSeek 携手华为开发评测集，昇腾效率暴涨 3.57 倍",
+   "summary": "",
+   "link": "https://www.ithome.com/1/041/933.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "领英调查：近三分之一美国人遇到过求职诈骗，近半数受害者选择沉默",
+   "summary": "",
+   "link": "https://www.ithome.com/1/041/804.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
   {
    "category": "ai",
    "title": "韩国推出“全民 AI”免费服务：基于本土大模型，不装 App 也能用",
@@ -112,256 +160,208 @@
    "link": "https://www.ithome.com/1/040/900.htm",
    "source": "IT之家",
    "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "AI 额度已重置：OpenAI 欢庆 GPT-6.3 Astra 发布，ChatGPT Plus 等享 3x 额度",
-   "summary": "",
-   "link": "https://www.ithome.com/1/040/897.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "即将执掌美国银行委员会：沃伦盯上英伟达，称黄仁勋证词前后矛盾",
-   "summary": "",
-   "link": "https://www.ithome.com/1/040/894.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "被唱衰三年 X 逆势成 AI 圈“主场”，马斯克回应流量大涨称“酷”",
-   "summary": "",
-   "link": "https://www.ithome.com/1/040/840.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "奥尔特曼：OpenAI 不再做“专才”AI 模型，押注“全能型”选手",
-   "summary": "",
-   "link": "https://www.ithome.com/1/040/835.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "OpenAI 开始算“性价比”：GPT-6.3 Astra 跑分表首次标注 AI 单任务成本",
-   "summary": "",
-   "link": "https://www.ithome.com/1/040/832.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "OpenAI 奥尔特曼直言“大家对 6.2 系列 AI 有些不满”，时隔 24 天火速迭代补课",
-   "summary": "",
-   "link": "https://www.ithome.com/1/040/828.htm",
-   "source": "IT之家",
-   "published_at": ""
   }
  ],
  "finance": [
   {
    "category": "finance",
-   "title": "vivo正式发布S70系列手机，售价3399元起",
-   "summary": "vivo正式发布S70系列手机，包含S70标准版和S70旗舰版两款产品，主打人像与Live拍摄体验。价格方面，vivo S70标准版售价3399元起，旗舰版售价3999元起。其中，标准版12GB+512GB售价3999元；旗舰版16GB+512GB售价4999元。（澎湃）",
-   "link": "https://wallstreetcn.com/news/global/3214999",
+   "title": "德国新任极右翼州长公布设立移民“回迁”办公室计划",
+   "summary": "德国新任极右翼州长乌尔里希·西格蒙德（Ulrich Siegmund）在萨克森-安哈尔特州发表其首次议会施政演说，宣布计划设立一个“回迁”（remigration）办公室，以加速遣返无权留在该州的移民。根据一份十点施政纲领，西格蒙德承诺在其上任后的头100天内，将“从第一分钟起”遣返无权合法留在德国的人员，并对寻求庇护者强制推行工作要求。",
+   "link": "https://wallstreetcn.com/news/global/3215658",
    "source": "华尔街见闻",
-   "published_at": "2026-12-14 14:18"
+   "published_at": "2026-12-15 13:51"
   },
   {
    "category": "finance",
-   "title": "于立军已任中央统战部副部长、全国工商联党组书记（正部长级）",
-   "summary": "近日，中华全国工商业联合会网站“领导之窗”栏目更新显示，于立军现任中共二十届中央委员，中央统战部副部长，全国工商联党组书记（正部长级）。（澎湃）",
-   "link": "https://wallstreetcn.com/news/global/3214997",
+   "title": "长鑫科技：拟以25亿元至50亿元回购公司股份",
+   "summary": "长鑫科技公告，公司拟以集中竞价交易方式回购股份，回购金额不低于25亿元且不超过50亿元，回购价格不超过63.78元/股。本次股份回购拟用于股权激励/员工持股计划、注销并减少注册资本及为维护公司价值及股东权益。其中，用于股权激励或员工持股计划的回购金额不低于人民币50,000万元（含），不超过人民币100,000万元（含）；用于注销并减少注册资本的回购金额不低于人民币50,000万元（含），不超过人",
+   "link": "https://wallstreetcn.com/news/global/3215657",
    "source": "华尔街见闻",
-   "published_at": "2026-12-14 14:12"
+   "published_at": "2026-12-15 13:48"
   },
   {
    "category": "finance",
-   "title": "美团、大众点评月均拦截恶意差评超60万条",
-   "summary": "据美团消息，过去一年，美团、大众点评月均拦截恶意差评超60万条，保护了超200万商家。截至目前，美团已处置3500多家给同行刷差评的商家。通过AI识别和人工审核，大众点评对异常评价的前置主动拦截率已达92%。",
-   "link": "https://wallstreetcn.com/news/global/3214996",
+   "title": "美国披露针对墨西哥展开301条款调查的信息。",
+   "summary": "美国披露针对墨西哥展开301条款调查的信息。",
+   "link": "https://wallstreetcn.com/news/global/3215656",
    "source": "华尔街见闻",
-   "published_at": "2026-12-14 14:10"
+   "published_at": "2026-12-15 13:48"
   },
   {
    "category": "finance",
-   "title": "报道：印美或于周一下午签署贸易协议",
-   "summary": "一位白宫官员向ANI通讯社表示，印度与美国可能于周一下午在迈阿密签署一项双边贸易协议。印度总理纳伦德拉·莫迪正在美国访问，出席正在迈阿密举行的二十国集团（G20）峰会。",
-   "link": "https://wallstreetcn.com/news/global/3214994",
+   "title": "据美国纽约联储数据，上个交易日（12月14日）担保隔夜融资利率（SOFR）报4.14%，之前一天报4",
+   "summary": "据美国纽约联储数据，上个交易日（12月14日）担保隔夜融资利率（SOFR）报4.14%，之前一天报4.13%。 上个交易日有效的联邦基金利率报4.14%，之前一天报4.14%。",
+   "link": "https://wallstreetcn.com/news/global/3215654",
    "source": "华尔街见闻",
-   "published_at": "2026-12-14 14:05"
+   "published_at": "2026-12-15 13:46"
   },
   {
    "category": "finance",
-   "title": "欧盟以网络攻击为由制裁伊朗3名个人和1个实体",
-   "summary": "欧盟理事会14日发布公报说，欧盟当天决定制裁伊朗3名个人和1个实体，称其应对发生在欧盟境内的重大网络攻击事件负责。",
-   "link": "https://wallstreetcn.com/news/global/3214993",
+   "title": "周二美股盘前你需要了解的全球要闻",
+   "summary": "据新华社，《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》。 中美同意延长关税暂停措施的期限？外交部：关于中美元首互动会适时发布消息。 新一代全国产超节点发布，提升我国算力供给能力。 做多利率债已成“一致预期”！10年期国债收益率跌破1.5%。 美国11月PPI同比增速放缓至5.7%，但核心PPI增速加快至4.9%，显示通胀压力仍存。 韩国“AI for All”服务正式上线，全",
+   "link": "https://wallstreetcn.com/news/global/3215653",
    "source": "华尔街见闻",
-   "published_at": "2026-12-14 14:02"
+   "published_at": "2026-12-15 13:45"
   },
   {
    "category": "finance",
-   "title": "周一美股盘前你需要了解的全球要闻",
-   "summary": "中国11月新增社融1.6万亿元，新增人民币贷款2200亿元，M2-M1剪刀差扩大。 中央财办有关负责同志详解2026年中央经济工作会议精神：首次单独强调就业优先政策，充分发挥中央汇金公司类“平准基金”功能，关键时刻该出手时就出手。 明年起消费税部分应税消费品征收环节后移。 证监会：坚持稳字当头，加力发挥“国家队”稳市作用，支持新型消费、现代服务业以及传统产业等领域优质企业融资发展。 中国央行：12",
-   "link": "https://wallstreetcn.com/news/global/3214992",
+   "title": "加拿大总理卡尼：在G20峰会上，美国贸易谈判既未向前推进，也未后退。",
+   "summary": "加拿大总理卡尼：在G20峰会上，美国贸易谈判既未向前推进，也未后退。",
+   "link": "https://wallstreetcn.com/news/global/3215652",
    "source": "华尔街见闻",
-   "published_at": "2026-12-14 13:59"
+   "published_at": "2026-12-15 13:42"
   },
   {
    "category": "finance",
-   "title": "美国圣路易斯联储主席Musalem：仍需加息数次以遏制通胀",
-   "summary": "美国圣路易斯联储主席Musalem表示，目前的利率水平仍在刺激经济，有必要进一步加息，以推动通胀及时回归美联储2%的目标。我认为直到明年春季，我们仍需采取更多行动，因此，我预计还会有几次加息。当然，前提是经济保持目前的强劲势头，劳动力市场继续保持平衡。",
-   "link": "https://wallstreetcn.com/news/global/3214991",
+   "title": "美国11月PPI速评",
+   "summary": "美国11月PPI同比增长5.7%，预期增长5.9%，前值由增长6.5%修正为增长6.3%。美国11月核心PPI同比增长4.9%，预期增长5%，前值由增长5%修正为增长4.7%。美国11月PPI环比下降0.1%，符合预期，前值由增长0.3%修正为增长0.1%；核心PPI环比增长0.4%，增幅高于预期值0.2%，前值由增长0.3%修正为增长0%。该报告表明，尽管能源价格下降，通胀压力上月仍在持续发酵。",
+   "link": "https://wallstreetcn.com/news/global/3215651",
    "source": "华尔街见闻",
-   "published_at": "2026-12-14 13:57"
+   "published_at": "2026-12-15 13:39"
   },
   {
    "category": "finance",
-   "title": "交通运输部：加快推进交通基础设施更新和数智化改造",
-   "summary": "交通运输部党组书记、部长刘伟主持召开部分省区市交通运输工作座谈会。 刘伟指出，要坚持做优增量、提质存量，加快推进交通基础设施更新和数智化改造，落实物流网建设重点任务，全面实施多式联运攻坚行动，不断推动交通运输数智化、绿色化转型，围绕高速公路通行、服务区、城乡交通等实施一批交通为民实事，坚决筑牢交通运输安全生产底线。",
-   "link": "https://wallstreetcn.com/news/global/3214990",
+   "title": "美国11月PPI数据公布后，美元指数、美股期货、美债收益率短线波动不大",
+   "summary": "美元指数短线波动不大，现报106.03。美股期货短线波动不大，纳斯达克100指数期货维持约1%的涨幅。美国10年期国债收益率短线波动不大，现报4.870%。现货黄金短线走低约10美元，现报3701.57美元/盎司。",
+   "link": "https://wallstreetcn.com/news/global/3215650",
    "source": "华尔街见闻",
-   "published_at": "2026-12-14 13:54"
+   "published_at": "2026-12-15 13:32"
   },
   {
    "category": "finance",
-   "title": "据美国纽约联储数据，上个交易日（12月11日）担保隔夜融资利率（SOFR）报4.13%，之前一天报4",
-   "summary": "据美国纽约联储数据，上个交易日（12月11日）担保隔夜融资利率（SOFR）报4.13%，之前一天报4.15%。 上个交易日有效的联邦基金利率报4.14%，之前一天报4.14%。",
-   "link": "https://wallstreetcn.com/news/global/3214987",
+   "title": "美国11月核心PPI环比 0.4%，预期 0.2%，前值 0.3%。",
+   "summary": "美国11月核心PPI环比 0.4%，预期 0.2%，前值 0.3%。",
+   "link": "https://wallstreetcn.com/news/global/3215649",
    "source": "华尔街见闻",
-   "published_at": "2026-12-14 13:52"
+   "published_at": "2026-12-15 13:30"
   },
   {
    "category": "finance",
-   "title": "白宫官员：特朗普和莫迪今日将在G20期间会面。",
-   "summary": "白宫官员：特朗普和莫迪今日将在G20期间会面。",
-   "link": "https://wallstreetcn.com/news/global/3214985",
+   "title": "美国11月PPI环比 -0.1%，预期 -0.1%，前值 0.3%。",
+   "summary": "美国11月PPI环比 -0.1%，预期 -0.1%，前值 0.3%。",
+   "link": "https://wallstreetcn.com/news/global/3215648",
    "source": "华尔街见闻",
-   "published_at": "2026-12-14 13:51"
+   "published_at": "2026-12-15 13:30"
   },
   {
    "category": "finance",
-   "title": "法国政府在一日内的四项不信任动议表决中全部过关",
-   "summary": "当地时间12月14日，法国国民议会先后否决左翼反对党提交的四项针对政府的不信任动议，法国总理勒科尔尼领导的政府在所有不信任动议表决中全部过关。",
-   "link": "https://wallstreetcn.com/news/global/3214980",
+   "title": "美国11月核心PPI同比 4.9%，预期 5%，前值 5%。",
+   "summary": "美国11月核心PPI同比 4.9%，预期 5%，前值 5%。",
+   "link": "https://wallstreetcn.com/news/global/3215647",
    "source": "华尔街见闻",
-   "published_at": "2026-12-14 13:48"
+   "published_at": "2026-12-15 13:30"
   },
   {
    "category": "finance",
-   "title": "伦敦金属交易所第三次干预市场 以遏制铝市场逼仓",
-   "summary": "伦敦金属交易所(LME)决定将借贷规则下提供流动性时适用的溢价水平下调50%，这是该交易所为应对市场状况而对借贷规则作出的进一步修订。同时将现货升水上限及延期交割机制下的相关限额下调50%。相关调整将于12月15日周二生效。",
-   "link": "https://wallstreetcn.com/news/global/3214979",
+   "title": "美国11月PPI同比 5.7%，预期 5.9%，前值 6.5%。",
+   "summary": "美国11月PPI同比 5.7%，预期 5.9%，前值 6.5%。",
+   "link": "https://wallstreetcn.com/news/global/3215646",
    "source": "华尔街见闻",
-   "published_at": "2026-12-14 13:37"
+   "published_at": "2026-12-15 13:30"
   },
   {
    "category": "finance",
-   "title": "CoreWeave完成43亿美元投资级融资安排。（彭博）",
-   "summary": "CoreWeave完成43亿美元投资级融资安排。（彭博）",
-   "link": "https://wallstreetcn.com/news/global/3214977",
+   "title": "加拿大10月批发销售环比 -0.8%，前值 0.7%。",
+   "summary": "加拿大10月批发销售环比 -0.8%，前值 0.7%。",
+   "link": "https://wallstreetcn.com/news/global/3215645",
    "source": "华尔街见闻",
-   "published_at": "2026-12-14 13:34"
+   "published_at": "2026-12-15 13:30"
   },
   {
    "category": "finance",
-   "title": "加拿大10月核心CPI同比 1.7%，前值 1.7%。",
-   "summary": "加拿大10月核心CPI同比 1.7%，前值 1.7%。",
-   "link": "https://wallstreetcn.com/news/global/3214976",
+   "title": "美国12月纽约联储制造业指数 15.9，预期 10，前值 7.8。",
+   "summary": "美国12月纽约联储制造业指数 15.9，预期 10，前值 7.8。",
+   "link": "https://wallstreetcn.com/news/global/3215644",
    "source": "华尔街见闻",
-   "published_at": "2026-12-14 13:33"
+   "published_at": "2026-12-15 13:30"
   },
   {
    "category": "finance",
-   "title": "美国圣路易斯联储主席Musalem：到目前为止，对金融条件收紧并不过度担忧。",
-   "summary": "美国圣路易斯联储主席Musalem：到目前为止，对金融条件收紧并不过度担忧。",
-   "link": "https://wallstreetcn.com/news/global/3214975",
+   "title": "美国贸易代表格里尔：美国将继续与墨西哥合作推进贸易协议。 将于周二与加拿大贸易代表通话。",
+   "summary": "美国贸易代表格里尔：美国将继续与墨西哥合作推进贸易协议。 将于周二与加拿大贸易代表通话。",
+   "link": "https://wallstreetcn.com/news/global/3215643",
    "source": "华尔街见闻",
-   "published_at": "2026-12-14 13:31"
+   "published_at": "2026-12-15 13:27"
   },
   {
    "category": "finance",
-   "title": "加拿大11月CPI环比 -0.6%，预期 -0.4%，前值 0.2%。",
-   "summary": "加拿大11月CPI环比 -0.6%，预期 -0.4%，前值 0.2%。",
-   "link": "https://wallstreetcn.com/news/global/3214974",
+   "title": "“抢矿”热潮褪去，铜加工费迎来边际改善？多家上市公司回应：属实",
+   "summary": "12月15日，有消息称，铜加工费迎来边际修复，主要原因是近期冶炼厂减产意愿增强，“抢矿”热度降温，此前“一矿难求”的紧张局面有所缓和。",
+   "link": "https://wallstreetcn.com/news/global/3215642",
    "source": "华尔街见闻",
-   "published_at": "2026-12-14 13:30"
+   "published_at": "2026-12-15 13:23"
   },
   {
    "category": "finance",
-   "title": "加拿大11月CPI同比 2.4%，预期 2.6%，前值 3.1%。",
-   "summary": "加拿大11月CPI同比 2.4%，预期 2.6%，前值 3.1%。",
-   "link": "https://wallstreetcn.com/news/global/3214973",
+   "title": "量子计算公司Quantinuum投资4000万美元，加码美国光子技术供应链",
+   "summary": "量子计算公司Quantinuum宣布向先进光子技术开发商及制造商Monarch Quantum战略投资4000万美元，资金以优先担保可转换票据形式提供，并可追加投资2000万美元。双方将扩大合作，为Quantinuum计划于2029年推出的全容错量子计算机Apollo，以及计划于2030年代初推出的实用级量子计算系统Lumos开发激光光源引擎及相关子系统。",
+   "link": "https://wallstreetcn.com/news/global/3215640",
    "source": "华尔街见闻",
-   "published_at": "2026-12-14 13:30"
+   "published_at": "2026-12-15 13:20"
   },
   {
    "category": "finance",
-   "title": "加拿大10月制造业装船环比 2%，预期 2.2%，前值 0%。",
-   "summary": "加拿大10月制造业装船环比 2%，预期 2.2%，前值 0%。",
-   "link": "https://wallstreetcn.com/news/global/3214972",
+   "title": "提醒：北京时间21:30，将公布美国11月PPI，美国12月纽约联储制造业指数。",
+   "summary": "提醒：北京时间21:30，将公布美国11月PPI，美国12月纽约联储制造业指数。",
+   "link": "https://wallstreetcn.com/news/global/3215639",
    "source": "华尔街见闻",
-   "published_at": "2026-12-14 13:30"
+   "published_at": "2026-12-15 13:20"
   },
   {
    "category": "finance",
-   "title": "Tims天好中国宣布启动战略评估，探索引入投资、资本重组或业务出售可能性",
-   "summary": "Tims天好中国宣布，公司已启动一项全面的战略选项评估。本次战略评估可能涉及引入对公司业务的投资、资本结构重组，或出售公司全部或部分业务。在战略评估推进期间，Tims天好中国管理团队将继续致力于维护公司业务的最佳利益，推进各项核心经营目标，并持续为消费者、合作伙伴及员工提供支持。目前尚无法保证本次战略评估最终将促成任何交易。（界面新闻）",
-   "link": "https://wallstreetcn.com/news/global/3214971",
+   "title": "现货白银日内涨幅达3.0%，报43.23美元/盎司。",
+   "summary": "现货白银日内涨幅达3.0%，报43.23美元/盎司。",
+   "link": "https://wallstreetcn.com/news/global/3215638",
    "source": "华尔街见闻",
-   "published_at": "2026-12-14 13:26"
+   "published_at": "2026-12-15 13:19"
   },
   {
    "category": "finance",
-   "title": "美国圣路易斯联储主席Musalem：经济强劲，劳动力市场处于平衡状态。 对经济最有利的做法是把通胀降",
-   "summary": "美国圣路易斯联储主席Musalem：经济强劲，劳动力市场处于平衡状态。 对经济最有利的做法是把通胀降下来。 我的感觉是，金融条件并不具有限制性。 9月和12月的加息是为了移除宽松举措。 调整通胀目标会削弱公信力。 点阵图是有价值的沟通工具。 要将通胀率降至2%，我们需要“几次”加息。 经济强劲，能够支撑更高的利率。 货币政策仍有一定程度的宽松。",
-   "link": "https://wallstreetcn.com/news/global/3214970",
+   "title": "巴西、加拿大和墨西哥据悉计划共同应对特朗普在美洲施加的影响力。（彭博）",
+   "summary": "巴西、加拿大和墨西哥据悉计划共同应对特朗普在美洲施加的影响力。（彭博）",
+   "link": "https://wallstreetcn.com/news/global/3215637",
    "source": "华尔街见闻",
-   "published_at": "2026-12-14 13:21"
+   "published_at": "2026-12-15 13:17"
   },
   {
    "category": "finance",
-   "title": "俄国防部宣布将在年末及年初传统节日及新年期间临时停火",
-   "summary": "当地时间12月14日，俄罗斯国防部发布消息称，根据俄罗斯联邦武装力量最高统帅的决定，俄军将在节日期间实施停火。",
-   "link": "https://wallstreetcn.com/news/global/3214969",
+   "title": "ADP：截至11月28日的四周，美国私营部门就业人数平均每周增加1,250人。",
+   "summary": "ADP：截至11月28日的四周，美国私营部门就业人数平均每周增加1,250人。",
+   "link": "https://wallstreetcn.com/news/global/3215636",
    "source": "华尔街见闻",
-   "published_at": "2026-12-14 13:18"
+   "published_at": "2026-12-15 13:16"
   },
   {
    "category": "finance",
-   "title": "应对超强厄尔尼诺 厄瓜多尔宣布进入卫生紧急状态",
-   "summary": "厄瓜多尔政府13日宣布，为应对超强厄尔尼诺现象带来的影响，全国全部24个省进入为期90天的卫生紧急状态。",
-   "link": "https://wallstreetcn.com/news/global/3214968",
+   "title": "加拿大11月新屋开工 25.84万户，预期 24.25万户，前值 24.46万户。",
+   "summary": "加拿大11月新屋开工 25.84万户，预期 24.25万户，前值 24.46万户。",
+   "link": "https://wallstreetcn.com/news/global/3215635",
    "source": "华尔街见闻",
-   "published_at": "2026-12-14 13:15"
+   "published_at": "2026-12-15 13:15"
   },
   {
    "category": "finance",
-   "title": "Strategy于12月7-13日期间买入500枚比特币",
-   "summary": "Strategy董事会批准将数字信贷证券回购授权额度从40亿美元提高至50亿美元。 12月7日至13日期间，斥资2380万美元买入500枚比特币。 截至12月13日，美元储备余额为36.8亿美元。 美元现金余额为8.474亿美元。",
-   "link": "https://wallstreetcn.com/news/global/3214967",
+   "title": "纳斯达克2026年新上市企业融资额创历史新高，达2640亿美元",
+   "summary": "纳斯达克宣布，2026年新上市企业融资总额达到2640亿美元，创历史新高，超过2021年创下的1990亿美元纪录。纳斯达克称，其在符合条件的美国新上市企业中获得76%的承销选择率，并迎来美国历史上融资规模最大的三宗上市交易，分别为Anthropic、SpaceX和SK海力士。",
+   "link": "https://wallstreetcn.com/news/global/3215634",
    "source": "华尔街见闻",
-   "published_at": "2026-12-14 13:09"
+   "published_at": "2026-12-15 13:12"
   },
   {
    "category": "finance",
-   "title": "OPEC月报：OPEC+原油产量（包括前成员国阿联酋）11月平均为4145万桶/日，较10月增加约1",
-   "summary": "OPEC月报：OPEC+原油产量（包括前成员国阿联酋）11月平均为4145万桶/日，较10月增加约11万桶/日。 将2026年全球石油需求增长预测下调至12万桶/日（此前预测为18万桶/日）。 维持2027年全球石油需求增长预测不变，为255万桶/日。",
-   "link": "https://wallstreetcn.com/news/global/3214966",
+   "title": "以色列航空与达美航空客机在纽约肯尼迪机场发生碰撞 三人受伤",
+   "summary": "周二凌晨，两架飞机在纽约约翰·肯尼迪国际机场发生碰撞，造成三人受伤。该机场是美国最繁忙的国际航空门户之一。港务局在声明中表示，“两架飞机的尾部在约翰·肯尼迪国际机场航站楼停机坪发生碰撞”，据报有三人受伤，均无生命危险。（彭博）",
+   "link": "https://wallstreetcn.com/news/global/3215633",
    "source": "华尔街见闻",
-   "published_at": "2026-12-14 13:07"
+   "published_at": "2026-12-15 13:07"
   },
   {
    "category": "finance",
-   "title": "OPEC月报：俄罗斯11月原油产量减少21.8万桶/日，至848.8万桶/日。",
-   "summary": "OPEC月报：俄罗斯11月原油产量减少21.8万桶/日，至848.8万桶/日。",
-   "link": "https://wallstreetcn.com/news/global/3214965",
+   "title": "纽约时报扩大与谷歌的内容协议，用于AI产品。纽约时报将根据新的AI协议向谷歌授权内容。（彭博）",
+   "summary": "纽约时报扩大与谷歌的内容协议，用于AI产品。纽约时报将根据新的AI协议向谷歌授权内容。（彭博）",
+   "link": "https://wallstreetcn.com/news/global/3215632",
    "source": "华尔街见闻",
-   "published_at": "2026-12-14 13:05"
+   "published_at": "2026-12-15 13:06"
   }
  ]
 }
