@@ -1,6 +1,70 @@
 {
- "updated_at": "2026-12-15 14:01",
+ "updated_at": "2026-12-16 08:38",
  "ai": [
+  {
+   "category": "ai",
+   "title": "让 AI 告别“看表头晕”：英伟达开源 Kumo 新模型，7.1 万行表格轻松拿捏",
+   "summary": "",
+   "link": "https://www.ithome.com/1/042/845.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "“全球最小英文文本转语音 AI 模型”：Phonon 4.5M 开源，iPhone 16 Pro 上实时系数可达 86.2x",
+   "summary": "",
+   "link": "https://www.ithome.com/1/042/823.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "特朗普力挺黄仁勋：其芯片研发领先对手 10 年，让他带领英伟达再造 5 万亿美元",
+   "summary": "",
+   "link": "https://www.ithome.com/1/042/675.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "英伟达股价 49 个交易日自历史高位腰斩，市值蒸发 2.9 万亿美元",
+   "summary": "",
+   "link": "https://www.ithome.com/1/042/615.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "微软高管：五年后，我们会嘲笑今天的 AI 提示词",
+   "summary": "",
+   "link": "https://www.ithome.com/1/042/614.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "17 倍能效：OpenAI 首款自研芯片 Jalapeño 交出 AI 推理答卷，硬刚英伟达 Vera Rubin NVL72",
+   "summary": "",
+   "link": "https://www.ithome.com/1/042/607.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "彭博社：微软 AI 助手 Copilot 周活用户突破 8000 万，较去年同期翻番",
+   "summary": "",
+   "link": "https://www.ithome.com/1/042/561.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "OpenAI 升级 dotmail：让 AI 智能体 ChatGPT dot 群发邮件问餐厅空位",
+   "summary": "",
+   "link": "https://www.ithome.com/1/042/545.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
   {
    "category": "ai",
    "title": "浙大博士生孙俊涵号称已“彻底解决 JEPA”引爆 AI 圈：豪言多模态时代正在到来，杨立昆也来围观",
@@ -88,280 +152,208 @@
    "link": "https://www.ithome.com/1/041/269.htm",
    "source": "IT之家",
    "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "金山办公 CEO 章庆元：员工用 AI 写 PPT 对企业的价值并不大",
-   "summary": "",
-   "link": "https://www.ithome.com/1/041/225.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲",
-   "summary": "",
-   "link": "https://www.ithome.com/1/041/182.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "OECD 报告：全球仅 6% 成年人每天在工作中使用生成式 AI",
-   "summary": "",
-   "link": "https://www.ithome.com/1/041/115.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "报告称 AI 导致入门级岗位流失，美国经济每年或损失 110 亿美元",
-   "summary": "",
-   "link": "https://www.ithome.com/1/041/091.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "Docker 首席产品官、纳德拉前顾问维洛索指责微软借 AI 安全计划打压开放权重模型",
-   "summary": "",
-   "link": "https://www.ithome.com/1/041/022.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "“不会打造成 10 亿级国民 AI 应用”：微软高管称不希望用户拿 Copilot 点外卖，要帮你管钱和报税",
-   "summary": "",
-   "link": "https://www.ithome.com/1/040/956.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "219 种情景推演全指向加速：Anthropic 称 2028 年底 AI 恐超越顶尖人类专家",
-   "summary": "",
-   "link": "https://www.ithome.com/1/040/951.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "Anthropic 披露新事件：记忆被改后，AI 内心疯狂刷屏“气炸了”",
-   "summary": "",
-   "link": "https://www.ithome.com/1/040/904.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "图灵奖得主赫尔曼等超 75 名专家联名呼吁：喊话 Anthropic 和 OpenAI 向研究人员开放前沿 AI 模型",
-   "summary": "",
-   "link": "https://www.ithome.com/1/040/900.htm",
-   "source": "IT之家",
-   "published_at": ""
   }
  ],
  "finance": [
   {
    "category": "finance",
-   "title": "德国新任极右翼州长公布设立移民“回迁”办公室计划",
-   "summary": "德国新任极右翼州长乌尔里希·西格蒙德（Ulrich Siegmund）在萨克森-安哈尔特州发表其首次议会施政演说，宣布计划设立一个“回迁”（remigration）办公室，以加速遣返无权留在该州的移民。根据一份十点施政纲领，西格蒙德承诺在其上任后的头100天内，将“从第一分钟起”遣返无权合法留在德国的人员，并对寻求庇护者强制推行工作要求。",
-   "link": "https://wallstreetcn.com/news/global/3215658",
+   "title": "Piper Sandler首次给予Anthropic“增持”评级，目标价170美元。",
+   "summary": "Piper Sandler首次给予Anthropic“增持”评级，目标价170美元。",
+   "link": "https://wallstreetcn.com/news/global/3216103",
    "source": "华尔街见闻",
-   "published_at": "2026-12-15 13:51"
+   "published_at": "2026-12-16 08:37"
   },
   {
    "category": "finance",
-   "title": "长鑫科技：拟以25亿元至50亿元回购公司股份",
-   "summary": "长鑫科技公告，公司拟以集中竞价交易方式回购股份，回购金额不低于25亿元且不超过50亿元，回购价格不超过63.78元/股。本次股份回购拟用于股权激励/员工持股计划、注销并减少注册资本及为维护公司价值及股东权益。其中，用于股权激励或员工持股计划的回购金额不低于人民币50,000万元（含），不超过人民币100,000万元（含）；用于注销并减少注册资本的回购金额不低于人民币50,000万元（含），不超过人",
-   "link": "https://wallstreetcn.com/news/global/3215657",
+   "title": "集邦咨询：EML、CW-DFB LD芯片成AI时代核心元件，预估2031年市场需求达49.5亿颗",
+   "summary": "根据TrendForce集邦咨询最新《2027红外线感测与光通信市场趋势》指出，随着全球AI算力基础设施建设持续推进，国际大厂英伟达、谷歌、Meta战略性绑定上游激光芯片产能，促使EML、CW-DFB LD芯片供应商积极扩产。该机构预估2031年EML与CW-DFB LD市场需求量将分别达到8.76亿、40.71亿颗，2025-2031年复合成长率各为42%、77%。",
+   "link": "https://wallstreetcn.com/news/global/3216102",
    "source": "华尔街见闻",
-   "published_at": "2026-12-15 13:48"
+   "published_at": "2026-12-16 08:37"
   },
   {
    "category": "finance",
-   "title": "美国披露针对墨西哥展开301条款调查的信息。",
-   "summary": "美国披露针对墨西哥展开301条款调查的信息。",
-   "link": "https://wallstreetcn.com/news/global/3215656",
+   "title": "得益于AI业大规模并购、投资 华尔街今年撮合的企业交易逼近历史纪录",
+   "summary": "AI迅猛且仍然基本未坠的扩张势头造就了又一个并购大年，使得华尔街2026年做的企业交易总额逼近历史纪录。从Marvell Technology Inc.与Lumentum Holdings Inc.、Dominion Energy Inc.与NextEra Energy Inc.的巨型并购，到进入OpenAI和Anthropic PBC的巨额投资，各方争相打造能够建设并支撑繁荣AI生态系统的企业，",
+   "link": "https://wallstreetcn.com/news/global/3216100",
    "source": "华尔街见闻",
-   "published_at": "2026-12-15 13:48"
+   "published_at": "2026-12-16 08:36"
   },
   {
    "category": "finance",
-   "title": "据美国纽约联储数据，上个交易日（12月14日）担保隔夜融资利率（SOFR）报4.14%，之前一天报4",
-   "summary": "据美国纽约联储数据，上个交易日（12月14日）担保隔夜融资利率（SOFR）报4.14%，之前一天报4.13%。 上个交易日有效的联邦基金利率报4.14%，之前一天报4.14%。",
-   "link": "https://wallstreetcn.com/news/global/3215654",
+   "title": "瑞典央行：目前经济状况评估为大致正常。",
+   "summary": "瑞典央行：目前经济状况评估为大致正常。",
+   "link": "https://wallstreetcn.com/news/global/3216099",
    "source": "华尔街见闻",
-   "published_at": "2026-12-15 13:46"
+   "published_at": "2026-12-16 08:34"
   },
   {
    "category": "finance",
-   "title": "周二美股盘前你需要了解的全球要闻",
-   "summary": "据新华社，《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》。 中美同意延长关税暂停措施的期限？外交部：关于中美元首互动会适时发布消息。 新一代全国产超节点发布，提升我国算力供给能力。 做多利率债已成“一致预期”！10年期国债收益率跌破1.5%。 美国11月PPI同比增速放缓至5.7%，但核心PPI增速加快至4.9%，显示通胀压力仍存。 韩国“AI for All”服务正式上线，全",
-   "link": "https://wallstreetcn.com/news/global/3215653",
+   "title": "瑞典央行年初加息的可能性较此前略有下降。",
+   "summary": "瑞典央行年初加息的可能性较此前略有下降。",
+   "link": "https://wallstreetcn.com/news/global/3216098",
    "source": "华尔街见闻",
-   "published_at": "2026-12-15 13:45"
+   "published_at": "2026-12-16 08:34"
   },
   {
    "category": "finance",
-   "title": "加拿大总理卡尼：在G20峰会上，美国贸易谈判既未向前推进，也未后退。",
-   "summary": "加拿大总理卡尼：在G20峰会上，美国贸易谈判既未向前推进，也未后退。",
-   "link": "https://wallstreetcn.com/news/global/3215652",
+   "title": "德国12月制造业PMI初值52.1，创6个月新低。 德国12月服务业PMI初值52.3，创4个月新低",
+   "summary": "德国12月制造业PMI初值52.1，创6个月新低。 德国12月服务业PMI初值52.3，创4个月新低。 德国12月综合PMI初值53.1，创4个月新低。",
+   "link": "https://wallstreetcn.com/news/global/3216097",
    "source": "华尔街见闻",
-   "published_at": "2026-12-15 13:42"
+   "published_at": "2026-12-16 08:31"
   },
   {
    "category": "finance",
-   "title": "美国11月PPI速评",
-   "summary": "美国11月PPI同比增长5.7%，预期增长5.9%，前值由增长6.5%修正为增长6.3%。美国11月核心PPI同比增长4.9%，预期增长5%，前值由增长5%修正为增长4.7%。美国11月PPI环比下降0.1%，符合预期，前值由增长0.3%修正为增长0.1%；核心PPI环比增长0.4%，增幅高于预期值0.2%，前值由增长0.3%修正为增长0%。该报告表明，尽管能源价格下降，通胀压力上月仍在持续发酵。",
-   "link": "https://wallstreetcn.com/news/global/3215651",
+   "title": "瑞典央行维持基准利率在2%不变，符合预期。",
+   "summary": "瑞典央行维持基准利率在2%不变，符合预期。",
+   "link": "https://wallstreetcn.com/news/global/3216095",
    "source": "华尔街见闻",
-   "published_at": "2026-12-15 13:39"
+   "published_at": "2026-12-16 08:30"
   },
   {
    "category": "finance",
-   "title": "美国11月PPI数据公布后，美元指数、美股期货、美债收益率短线波动不大",
-   "summary": "美元指数短线波动不大，现报106.03。美股期货短线波动不大，纳斯达克100指数期货维持约1%的涨幅。美国10年期国债收益率短线波动不大，现报4.870%。现货黄金短线走低约10美元，现报3701.57美元/盎司。",
-   "link": "https://wallstreetcn.com/news/global/3215650",
+   "title": "在岸人民币兑美元北京时间16:30官方收报6.7149，较上一交易日官方收盘价跌168点，较上日夜盘",
+   "summary": "在岸人民币兑美元北京时间16:30官方收报6.7149，较上一交易日官方收盘价跌168点，较上日夜盘收盘跌129点。",
+   "link": "https://wallstreetcn.com/news/global/3216094",
    "source": "华尔街见闻",
-   "published_at": "2026-12-15 13:32"
+   "published_at": "2026-12-16 08:30"
   },
   {
    "category": "finance",
-   "title": "美国11月核心PPI环比 0.4%，预期 0.2%，前值 0.3%。",
-   "summary": "美国11月核心PPI环比 0.4%，预期 0.2%，前值 0.3%。",
-   "link": "https://wallstreetcn.com/news/global/3215649",
+   "title": "德国12月服务业PMI初值 52.3，预期 54.5，前值 55.1。",
+   "summary": "德国12月服务业PMI初值 52.3，预期 54.5，前值 55.1。",
+   "link": "https://wallstreetcn.com/news/global/3216093",
    "source": "华尔街见闻",
-   "published_at": "2026-12-15 13:30"
+   "published_at": "2026-12-16 08:30"
   },
   {
    "category": "finance",
-   "title": "美国11月PPI环比 -0.1%，预期 -0.1%，前值 0.3%。",
-   "summary": "美国11月PPI环比 -0.1%，预期 -0.1%，前值 0.3%。",
-   "link": "https://wallstreetcn.com/news/global/3215648",
+   "title": "德国12月综合PMI初值 53.1，预期 55.4，前值 55.9。",
+   "summary": "德国12月综合PMI初值 53.1，预期 55.4，前值 55.9。",
+   "link": "https://wallstreetcn.com/news/global/3216092",
    "source": "华尔街见闻",
-   "published_at": "2026-12-15 13:30"
+   "published_at": "2026-12-16 08:30"
   },
   {
    "category": "finance",
-   "title": "美国11月核心PPI同比 4.9%，预期 5%，前值 5%。",
-   "summary": "美国11月核心PPI同比 4.9%，预期 5%，前值 5%。",
-   "link": "https://wallstreetcn.com/news/global/3215647",
+   "title": "德国12月制造业PMI初值 52.1，预期 54.8，前值 55.1。",
+   "summary": "德国12月制造业PMI初值 52.1，预期 54.8，前值 55.1。",
+   "link": "https://wallstreetcn.com/news/global/3216091",
    "source": "华尔街见闻",
-   "published_at": "2026-12-15 13:30"
+   "published_at": "2026-12-16 08:30"
   },
   {
    "category": "finance",
-   "title": "美国11月PPI同比 5.7%，预期 5.9%，前值 6.5%。",
-   "summary": "美国11月PPI同比 5.7%，预期 5.9%，前值 6.5%。",
-   "link": "https://wallstreetcn.com/news/global/3215646",
+   "title": "英国国债延续涨势，两年期收益率下跌5个基点至4.62%。",
+   "summary": "英国国债延续涨势，两年期收益率下跌5个基点至4.62%。",
+   "link": "https://wallstreetcn.com/news/global/3216090",
    "source": "华尔街见闻",
-   "published_at": "2026-12-15 13:30"
+   "published_at": "2026-12-16 08:29"
   },
   {
    "category": "finance",
-   "title": "加拿大10月批发销售环比 -0.8%，前值 0.7%。",
-   "summary": "加拿大10月批发销售环比 -0.8%，前值 0.7%。",
-   "link": "https://wallstreetcn.com/news/global/3215645",
+   "title": "光大证券获证监会批复发行短期公司债券面值余额不超过150亿元。",
+   "summary": "光大证券获证监会批复发行短期公司债券面值余额不超过150亿元。",
+   "link": "https://wallstreetcn.com/news/global/3216089",
    "source": "华尔街见闻",
-   "published_at": "2026-12-15 13:30"
+   "published_at": "2026-12-16 08:24"
   },
   {
    "category": "finance",
-   "title": "美国12月纽约联储制造业指数 15.9，预期 10，前值 7.8。",
-   "summary": "美国12月纽约联储制造业指数 15.9，预期 10，前值 7.8。",
-   "link": "https://wallstreetcn.com/news/global/3215644",
+   "title": "WorkBuddy 企业版上线 AICC（机密计算）模型",
+   "summary": "12月16日，WorkBuddy企业版上线 AICC（机密计算）系列模型，首批包括 GLM-5.3 AICC、GLM-5.2 AICC 与 DeepSeek-V4.1-Flash AICC。据悉，这批模型已内置于WorkBuddy的模型列表里，企业用户可以一键切换，也可由企业管理员在管理端为相应团队指定机密模型处理敏感数据。目前，WorkBuddy企业专享版（VPC）已上线该能力，旗舰版企业可按需",
+   "link": "https://wallstreetcn.com/news/global/3216085",
    "source": "华尔街见闻",
-   "published_at": "2026-12-15 13:30"
+   "published_at": "2026-12-16 08:21"
   },
   {
    "category": "finance",
-   "title": "美国贸易代表格里尔：美国将继续与墨西哥合作推进贸易协议。 将于周二与加拿大贸易代表通话。",
-   "summary": "美国贸易代表格里尔：美国将继续与墨西哥合作推进贸易协议。 将于周二与加拿大贸易代表通话。",
-   "link": "https://wallstreetcn.com/news/global/3215643",
+   "title": "法国12月制造业PMI初值48.7，创2个月新高。 法国12月服务业PMI初值45.9，创7个月新低",
+   "summary": "法国12月制造业PMI初值48.7，创2个月新高。 法国12月服务业PMI初值45.9，创7个月新低。 法国12月综合PMI初值46，创7个月新低。",
+   "link": "https://wallstreetcn.com/news/global/3216084",
    "source": "华尔街见闻",
-   "published_at": "2026-12-15 13:27"
+   "published_at": "2026-12-16 08:17"
   },
   {
    "category": "finance",
-   "title": "“抢矿”热潮褪去，铜加工费迎来边际改善？多家上市公司回应：属实",
-   "summary": "12月15日，有消息称，铜加工费迎来边际修复，主要原因是近期冶炼厂减产意愿增强，“抢矿”热度降温，此前“一矿难求”的紧张局面有所缓和。",
-   "link": "https://wallstreetcn.com/news/global/3215642",
+   "title": "法国12月制造业PMI初值 48.7，预期 48.4，前值 47.6。",
+   "summary": "法国12月制造业PMI初值 48.7，预期 48.4，前值 47.6。",
+   "link": "https://wallstreetcn.com/news/global/3216083",
    "source": "华尔街见闻",
-   "published_at": "2026-12-15 13:23"
+   "published_at": "2026-12-16 08:15"
   },
   {
    "category": "finance",
-   "title": "量子计算公司Quantinuum投资4000万美元，加码美国光子技术供应链",
-   "summary": "量子计算公司Quantinuum宣布向先进光子技术开发商及制造商Monarch Quantum战略投资4000万美元，资金以优先担保可转换票据形式提供，并可追加投资2000万美元。双方将扩大合作，为Quantinuum计划于2029年推出的全容错量子计算机Apollo，以及计划于2030年代初推出的实用级量子计算系统Lumos开发激光光源引擎及相关子系统。",
-   "link": "https://wallstreetcn.com/news/global/3215640",
+   "title": "法国12月服务业PMI初值 45.9，预期 48.2，前值 47.7。",
+   "summary": "法国12月服务业PMI初值 45.9，预期 48.2，前值 47.7。",
+   "link": "https://wallstreetcn.com/news/global/3216082",
    "source": "华尔街见闻",
-   "published_at": "2026-12-15 13:20"
+   "published_at": "2026-12-16 08:15"
   },
   {
    "category": "finance",
-   "title": "提醒：北京时间21:30，将公布美国11月PPI，美国12月纽约联储制造业指数。",
-   "summary": "提醒：北京时间21:30，将公布美国11月PPI，美国12月纽约联储制造业指数。",
-   "link": "https://wallstreetcn.com/news/global/3215639",
+   "title": "法国12月综合PMI初值 46，前值 47.1。",
+   "summary": "法国12月综合PMI初值 46，前值 47.1。",
+   "link": "https://wallstreetcn.com/news/global/3216081",
    "source": "华尔街见闻",
-   "published_at": "2026-12-15 13:20"
+   "published_at": "2026-12-16 08:15"
   },
   {
    "category": "finance",
-   "title": "现货白银日内涨幅达3.0%，报43.23美元/盎司。",
-   "summary": "现货白银日内涨幅达3.0%，报43.23美元/盎司。",
-   "link": "https://wallstreetcn.com/news/global/3215638",
+   "title": "豆包工作日活跃用户突破1200万",
+   "summary": "12月16日，字节跳动CEO梁汝波在2026火山引擎FORCE原动力大会上披露，豆包工作上线4个月，日活跃用户突破1200万，飞书与豆包工作的企业客户年度经常性收入（ARR）合计超过65亿元人民币。",
+   "link": "https://wallstreetcn.com/news/global/3216080",
    "source": "华尔街见闻",
-   "published_at": "2026-12-15 13:19"
+   "published_at": "2026-12-16 08:11"
   },
   {
    "category": "finance",
-   "title": "巴西、加拿大和墨西哥据悉计划共同应对特朗普在美洲施加的影响力。（彭博）",
-   "summary": "巴西、加拿大和墨西哥据悉计划共同应对特朗普在美洲施加的影响力。（彭博）",
-   "link": "https://wallstreetcn.com/news/global/3215637",
+   "title": "Inditex自2017年以来首次市值超越LVMH，成为欧洲市值最高的时尚类公司",
+   "summary": "Zara母公司Inditex SA的市值超越法国奢侈品巨头LVMH，为2017年以来首次。这家西班牙零售商的估值达到1801亿欧元，而LVMH为1796亿欧元。Inditex股价今年上涨2.6%，LVMH则下跌43%。",
+   "link": "https://wallstreetcn.com/news/global/3216079",
    "source": "华尔街见闻",
-   "published_at": "2026-12-15 13:17"
+   "published_at": "2026-12-16 08:11"
   },
   {
    "category": "finance",
-   "title": "ADP：截至11月28日的四周，美国私营部门就业人数平均每周增加1,250人。",
-   "summary": "ADP：截至11月28日的四周，美国私营部门就业人数平均每周增加1,250人。",
-   "link": "https://wallstreetcn.com/news/global/3215636",
+   "title": "人工智能交易潮水退去 MSCI全球指数今年涨幅将近归零",
+   "summary": "全球股市今年可能最终惨淡收官，此前一度势头强劲的涨势如今所剩无几，人工智能(AI)交易的退潮，将全球主要股市逼近惨痛的关口。MSCI全球指数8月份时年内涨幅一度超过14%，如今只需再跌不到1%，今年涨幅就将全部归零，标普500指数年内涨幅同样几乎回吐殆尽。亚洲股市的急剧逆转，拖累MSCI新兴市场指数跌入熊市，MSCI亚太指数也濒临熊市边缘。韩国Kospi指数自6月以来已跌去近一半。最初市场出于对A",
+   "link": "https://wallstreetcn.com/news/global/3216078",
    "source": "华尔街见闻",
-   "published_at": "2026-12-15 13:16"
+   "published_at": "2026-12-16 08:10"
   },
   {
    "category": "finance",
-   "title": "加拿大11月新屋开工 25.84万户，预期 24.25万户，前值 24.46万户。",
-   "summary": "加拿大11月新屋开工 25.84万户，预期 24.25万户，前值 24.46万户。",
-   "link": "https://wallstreetcn.com/news/global/3215635",
+   "title": "恒生指数收盘跌0.77%，恒生科技指数跌1.1%",
+   "summary": "地产股下跌，佳兆业集团跌约8%，远洋集团跌约7%。汽车股下跌，吉利汽车跌约4%，比亚迪股份跌约4%，蔚来跌约4%，理想汽车跌约4%。大模型股上涨，MINIMAX涨约6%，智谱涨约3%。",
+   "link": "https://wallstreetcn.com/news/global/3216076",
    "source": "华尔街见闻",
-   "published_at": "2026-12-15 13:15"
+   "published_at": "2026-12-16 08:09"
   },
   {
    "category": "finance",
-   "title": "纳斯达克2026年新上市企业融资额创历史新高，达2640亿美元",
-   "summary": "纳斯达克宣布，2026年新上市企业融资总额达到2640亿美元，创历史新高，超过2021年创下的1990亿美元纪录。纳斯达克称，其在符合条件的美国新上市企业中获得76%的承销选择率，并迎来美国历史上融资规模最大的三宗上市交易，分别为Anthropic、SpaceX和SK海力士。",
-   "link": "https://wallstreetcn.com/news/global/3215634",
+   "title": "英国国债开盘上涨，2年期国债收益率下跌2个基点至4.64%。",
+   "summary": "英国国债开盘上涨，2年期国债收益率下跌2个基点至4.64%。",
+   "link": "https://wallstreetcn.com/news/global/3216075",
    "source": "华尔街见闻",
-   "published_at": "2026-12-15 13:12"
+   "published_at": "2026-12-16 08:03"
   },
   {
    "category": "finance",
-   "title": "以色列航空与达美航空客机在纽约肯尼迪机场发生碰撞 三人受伤",
-   "summary": "周二凌晨，两架飞机在纽约约翰·肯尼迪国际机场发生碰撞，造成三人受伤。该机场是美国最繁忙的国际航空门户之一。港务局在声明中表示，“两架飞机的尾部在约翰·肯尼迪国际机场航站楼停机坪发生碰撞”，据报有三人受伤，均无生命危险。（彭博）",
-   "link": "https://wallstreetcn.com/news/global/3215633",
+   "title": "欧洲斯托克50指数开盘跌0.4%，德国DAX指数跌0.6%，英国富时100指数跌0.5%，法国CAC",
+   "summary": "欧洲斯托克50指数开盘跌0.4%，德国DAX指数跌0.6%，英国富时100指数跌0.5%，法国CAC 40指数跌0.8%。",
+   "link": "https://wallstreetcn.com/news/global/3216074",
    "source": "华尔街见闻",
-   "published_at": "2026-12-15 13:07"
+   "published_at": "2026-12-16 08:01"
   },
   {
    "category": "finance",
-   "title": "纽约时报扩大与谷歌的内容协议，用于AI产品。纽约时报将根据新的AI协议向谷歌授权内容。（彭博）",
-   "summary": "纽约时报扩大与谷歌的内容协议，用于AI产品。纽约时报将根据新的AI协议向谷歌授权内容。（彭博）",
-   "link": "https://wallstreetcn.com/news/global/3215632",
+   "title": "问界M8累计交付达20万台",
+   "summary": "12月16日，问界汽车宣布，问界M8上市20个月累计交付突破20万台。",
+   "link": "https://wallstreetcn.com/news/global/3216073",
    "source": "华尔街见闻",
-   "published_at": "2026-12-15 13:06"
+   "published_at": "2026-12-16 08:01"
   }
  ]
 }
