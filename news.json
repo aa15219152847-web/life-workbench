@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16 08:38",
+ "updated_at": "2026-12-16 21:08",
  "ai": [
   {
    "category": "ai",
@@ -157,203 +157,155 @@
  "finance": [
   {
    "category": "finance",
-   "title": "Piper Sandler首次给予Anthropic“增持”评级，目标价170美元。",
-   "summary": "Piper Sandler首次给予Anthropic“增持”评级，目标价170美元。",
-   "link": "https://wallstreetcn.com/news/global/3216103",
+   "title": "特朗普媒体与科技集团与TAE Technologies完成合并。",
+   "summary": "特朗普媒体与科技集团与TAE Technologies完成合并。",
+   "link": "https://wallstreetcn.com/news/global/3216457",
    "source": "华尔街见闻",
-   "published_at": "2026-12-16 08:37"
+   "published_at": "2026-12-16 21:06"
   },
   {
    "category": "finance",
-   "title": "集邦咨询：EML、CW-DFB LD芯片成AI时代核心元件，预估2031年市场需求达49.5亿颗",
-   "summary": "根据TrendForce集邦咨询最新《2027红外线感测与光通信市场趋势》指出，随着全球AI算力基础设施建设持续推进，国际大厂英伟达、谷歌、Meta战略性绑定上游激光芯片产能，促使EML、CW-DFB LD芯片供应商积极扩产。该机构预估2031年EML与CW-DFB LD市场需求量将分别达到8.76亿、40.71亿颗，2025-2031年复合成长率各为42%、77%。",
-   "link": "https://wallstreetcn.com/news/global/3216102",
+   "title": "债券基金经理采取行动，保护投资组合免受创纪录厄尔尼诺现象的冲击",
+   "summary": "自现代记录开始以来最强的厄尔尼诺现象，正迫使债券投资者采取行动，保护其投资组合免受这一天气现象对通胀、货币政策和信贷成本的影响。 Federated Hermes（一家管理着约8850亿美元资产的机构，其中约1000亿美元为固定收益产品）已开始对发行人进行厄尔尼诺风险筛查，以应对可能对利润率产生的广泛影响。该公司位于匹兹堡的固定收益可持续发展投资分析师William Deitch表示，此前的一项内",
+   "link": "https://wallstreetcn.com/news/global/3216456",
    "source": "华尔街见闻",
-   "published_at": "2026-12-16 08:37"
+   "published_at": "2026-12-16 21:06"
   },
   {
    "category": "finance",
-   "title": "得益于AI业大规模并购、投资 华尔街今年撮合的企业交易逼近历史纪录",
-   "summary": "AI迅猛且仍然基本未坠的扩张势头造就了又一个并购大年，使得华尔街2026年做的企业交易总额逼近历史纪录。从Marvell Technology Inc.与Lumentum Holdings Inc.、Dominion Energy Inc.与NextEra Energy Inc.的巨型并购，到进入OpenAI和Anthropic PBC的巨额投资，各方争相打造能够建设并支撑繁荣AI生态系统的企业，",
-   "link": "https://wallstreetcn.com/news/global/3216100",
+   "title": "周三（12月16日），彭博电动汽车价格回报指数跌0.02%，报2654.48点。 成分股中，文远知行",
+   "summary": "周三（12月16日），彭博电动汽车价格回报指数跌0.02%，报2654.48点。 成分股中，文远知行ADR领跌，沃尔沃欧股收跌4.56%紧随其后，宝马收跌2.4%，保时捷P911收跌1.81%，高通领跑。",
+   "link": "https://wallstreetcn.com/news/global/3216455",
    "source": "华尔街见闻",
-   "published_at": "2026-12-16 08:36"
+   "published_at": "2026-12-16 21:03"
   },
   {
    "category": "finance",
-   "title": "瑞典央行：目前经济状况评估为大致正常。",
-   "summary": "瑞典央行：目前经济状况评估为大致正常。",
-   "link": "https://wallstreetcn.com/news/global/3216099",
+   "title": "“元宇宙公司”Meta Platforms将于1月份推出AI Token预算。 该公司将根据角色设定",
+   "summary": "“元宇宙公司”Meta Platforms将于1月份推出AI Token预算。 该公司将根据角色设定预算。（The Information）",
+   "link": "https://wallstreetcn.com/news/global/3216454",
    "source": "华尔街见闻",
-   "published_at": "2026-12-16 08:34"
+   "published_at": "2026-12-16 21:02"
   },
   {
    "category": "finance",
-   "title": "瑞典央行年初加息的可能性较此前略有下降。",
-   "summary": "瑞典央行年初加息的可能性较此前略有下降。",
-   "link": "https://wallstreetcn.com/news/global/3216098",
+   "title": "纳斯达克金龙中国指数初步收跌0.4%。 热门中概股里，理想初步收跌4%，小鹏、比亚迪跌超3%，网易、",
+   "summary": "纳斯达克金龙中国指数初步收跌0.4%。 热门中概股里，理想初步收跌4%，小鹏、比亚迪跌超3%，网易、百度、美团、拼多多至少跌1%，阿里涨0.2%，联想涨6.7%，日月光半导体涨8.3%。 ETF中，KWEB跌0.4%，CQQQ涨0.4%，ASHR涨0.9%。",
+   "link": "https://wallstreetcn.com/news/global/3216453",
    "source": "华尔街见闻",
-   "published_at": "2026-12-16 08:34"
+   "published_at": "2026-12-16 21:00"
   },
   {
    "category": "finance",
-   "title": "德国12月制造业PMI初值52.1，创6个月新低。 德国12月服务业PMI初值52.3，创4个月新低",
-   "summary": "德国12月制造业PMI初值52.1，创6个月新低。 德国12月服务业PMI初值52.3，创4个月新低。 德国12月综合PMI初值53.1，创4个月新低。",
-   "link": "https://wallstreetcn.com/news/global/3216097",
+   "title": "美股费城半导体指数涨6.1%，存储芯片指数涨9.9%，光通信网络指数涨8%，半导体设备指数涨5.9%",
+   "summary": "美股费城半导体指数涨6.1%，存储芯片指数涨9.9%，光通信网络指数涨8%，半导体设备指数涨5.9%，科技股七巨头指数涨0.9%、超大市值科技股指数涨2.3%。 标普500指数初步收涨1.1%，科技板块涨2.7%，电信板块涨1.5%。 纳斯达克100指数初步收涨2%，成分股中，CoreWeave初步收涨14.8%，闪迪涨12%，ALAB涨11.7%，希捷科技涨11%，汤森路透、T-Mobile、S",
+   "link": "https://wallstreetcn.com/news/global/3216451",
    "source": "华尔街见闻",
-   "published_at": "2026-12-16 08:31"
+   "published_at": "2026-12-16 21:00"
   },
   {
    "category": "finance",
-   "title": "瑞典央行维持基准利率在2%不变，符合预期。",
-   "summary": "瑞典央行维持基准利率在2%不变，符合预期。",
-   "link": "https://wallstreetcn.com/news/global/3216095",
+   "title": "报道：SpaceX正与博通自研芯片，计划2028年年初完成设计。",
+   "summary": "报道：SpaceX正与博通自研芯片，计划2028年年初完成设计。",
+   "link": "https://wallstreetcn.com/news/global/3216449",
    "source": "华尔街见闻",
-   "published_at": "2026-12-16 08:30"
+   "published_at": "2026-12-16 20:56"
   },
   {
    "category": "finance",
-   "title": "在岸人民币兑美元北京时间16:30官方收报6.7149，较上一交易日官方收盘价跌168点，较上日夜盘",
-   "summary": "在岸人民币兑美元北京时间16:30官方收报6.7149，较上一交易日官方收盘价跌168点，较上日夜盘收盘跌129点。",
-   "link": "https://wallstreetcn.com/news/global/3216094",
+   "title": "周三（12月16日）纽约尾盘，欧元兑美元跌0.89%，报1.0668，北京时间10:00以来持续下跌",
+   "summary": "周三（12月16日）纽约尾盘，欧元兑美元跌0.89%，报1.0668，北京时间10:00以来持续下跌，不断逼近2025年3月4日盘中最低位1.0471、当年2月3日底部1.01141、以及2022年9月28日底部0.9536。 英镑兑美元跌0.65%，报1.2760，逼近2025年4月7日底部1.2709。 美元兑瑞郎涨0.61%，报0.8731。 商品货币对中，澳元兑美元跌0.7%，纽元兑美元跌",
+   "link": "https://wallstreetcn.com/news/global/3216448",
    "source": "华尔街见闻",
-   "published_at": "2026-12-16 08:30"
+   "published_at": "2026-12-16 20:52"
   },
   {
    "category": "finance",
-   "title": "德国12月服务业PMI初值 52.3，预期 54.5，前值 55.1。",
-   "summary": "德国12月服务业PMI初值 52.3，预期 54.5，前值 55.1。",
-   "link": "https://wallstreetcn.com/news/global/3216093",
+   "title": "周三（12月16日）纽约尾盘，美元兑日元涨0.2%，报162.18日元，日内交投区间为161.69-",
+   "summary": "周三（12月16日）纽约尾盘，美元兑日元涨0.2%，报162.18日元，日内交投区间为161.69-162.26日元。 欧元兑日元跌0.7%，报173.03日元；英镑兑日元跌0.49%，报206.931日元；日元兑离岸人民币跌0.06%，报4.1422元。",
+   "link": "https://wallstreetcn.com/news/global/3216445",
    "source": "华尔街见闻",
-   "published_at": "2026-12-16 08:30"
+   "published_at": "2026-12-16 20:37"
   },
   {
    "category": "finance",
-   "title": "德国12月综合PMI初值 53.1，预期 55.4，前值 55.9。",
-   "summary": "德国12月综合PMI初值 53.1，预期 55.4，前值 55.9。",
-   "link": "https://wallstreetcn.com/news/global/3216092",
+   "title": "美国参议院Warner：计划开展为期60天的冲刺，以制定实际的AI护栏。",
+   "summary": "美国参议院Warner：计划开展为期60天的冲刺，以制定实际的AI护栏。",
+   "link": "https://wallstreetcn.com/news/global/3216444",
    "source": "华尔街见闻",
-   "published_at": "2026-12-16 08:30"
+   "published_at": "2026-12-16 20:34"
   },
   {
    "category": "finance",
-   "title": "德国12月制造业PMI初值 52.1，预期 54.8，前值 55.1。",
-   "summary": "德国12月制造业PMI初值 52.1，预期 54.8，前值 55.1。",
-   "link": "https://wallstreetcn.com/news/global/3216091",
+   "title": "美元指数涨超0.8%，逼近107",
+   "summary": "周三（12月16日）纽约尾盘，ICE美元指数涨0.85%，报106.650点，亚太盘初以来高开高走（北京时间09:12曾经回撤至105.797点刷新日低），继续逼近2025年3月4日顶部106.652点、当年2月28日顶部107.661点、当年1月13日盘中最高位110.176点、2022年9月28日顶部114.778点。 彭博美元指数涨0.55%，报1271.84点，日内交投区间为1264.76",
+   "link": "https://wallstreetcn.com/news/global/3216442",
    "source": "华尔街见闻",
-   "published_at": "2026-12-16 08:30"
+   "published_at": "2026-12-16 20:31"
   },
   {
    "category": "finance",
-   "title": "英国国债延续涨势，两年期收益率下跌5个基点至4.62%。",
-   "summary": "英国国债延续涨势，两年期收益率下跌5个基点至4.62%。",
-   "link": "https://wallstreetcn.com/news/global/3216090",
+   "title": "贝森特称美联储在“看后视镜”，暗示其正在冲击股市",
+   "summary": "美国财政部长斯科特·贝森特表示，美联储在设定利率时没有采取前瞻性的方法，并且对过度加息的担忧加剧了近期的股市抛售。 贝森特周三在迈阿密举行的一场活动上表示：“我希望美联储不要过度收紧政策，因为我们现在看到的是，经济的某些部门——汽车、房地产，这些对利率敏感的行业——开始显现出一些放缓的迹象。”“市场一直在做出反应。”贝森特表示，他认为股市暴跌有两个原因。",
+   "link": "https://wallstreetcn.com/news/global/3216437",
    "source": "华尔街见闻",
-   "published_at": "2026-12-16 08:29"
+   "published_at": "2026-12-16 20:19"
   },
   {
    "category": "finance",
-   "title": "光大证券获证监会批复发行短期公司债券面值余额不超过150亿元。",
-   "summary": "光大证券获证监会批复发行短期公司债券面值余额不超过150亿元。",
-   "link": "https://wallstreetcn.com/news/global/3216089",
+   "title": "塔斯尼姆：伊朗革命卫队宣布霍尔木兹海峡新管理方案，称四艘油轮起火",
+   "summary": "伊朗半官方媒体塔斯尼姆通讯社援引伊朗伊斯兰革命卫队海军的声明报道，革命卫队海军表示，已在霍尔木兹海峡启动“新一阶段的海上交通管理、智能监测和管控”。 革命卫队海军表示，船东和船长有责任遵守相关规定及安全要求。 即使船只已经驶离海峡，海上违规行为仍将受到调查、起诉及相应处置。",
+   "link": "https://wallstreetcn.com/news/global/3216436",
    "source": "华尔街见闻",
-   "published_at": "2026-12-16 08:24"
+   "published_at": "2026-12-16 20:08"
   },
   {
    "category": "finance",
-   "title": "WorkBuddy 企业版上线 AICC（机密计算）模型",
-   "summary": "12月16日，WorkBuddy企业版上线 AICC（机密计算）系列模型，首批包括 GLM-5.3 AICC、GLM-5.2 AICC 与 DeepSeek-V4.1-Flash AICC。据悉，这批模型已内置于WorkBuddy的模型列表里，企业用户可以一键切换，也可由企业管理员在管理端为相应团队指定机密模型处理敏感数据。目前，WorkBuddy企业专享版（VPC）已上线该能力，旗舰版企业可按需",
-   "link": "https://wallstreetcn.com/news/global/3216085",
+   "title": "美股费城半导体指数大涨超6%，AMD涨超9%，高通涨超6%，台积电涨超5%，英伟达涨超3%。",
+   "summary": "美股费城半导体指数大涨超6%，AMD涨超9%，高通涨超6%，台积电涨超5%，英伟达涨超3%。",
+   "link": "https://wallstreetcn.com/news/global/3216435",
    "source": "华尔街见闻",
-   "published_at": "2026-12-16 08:21"
+   "published_at": "2026-12-16 20:07"
   },
   {
    "category": "finance",
-   "title": "法国12月制造业PMI初值48.7，创2个月新高。 法国12月服务业PMI初值45.9，创7个月新低",
-   "summary": "法国12月制造业PMI初值48.7，创2个月新高。 法国12月服务业PMI初值45.9，创7个月新低。 法国12月综合PMI初值46，创7个月新低。",
-   "link": "https://wallstreetcn.com/news/global/3216084",
+   "title": "中长期美债收益率涨超6个基点",
+   "summary": "周三（12月16日）纽约尾盘，美国10年期国债收益率涨6.17个基点，报4.8950%，整体震荡上行、北京时间01:47达到4.9110%。 两年期美债收益率涨3.60个基点，报4.7127%；30年期美债收益率涨6.49个基点，报5.2982%。 2/10年期美债收益率利差涨2.724个基点，报+18.020个基点。 10年期通胀保值国债（TIPS）收益率涨3.34个基点，至2.7948%；两年",
+   "link": "https://wallstreetcn.com/news/global/3216434",
    "source": "华尔街见闻",
-   "published_at": "2026-12-16 08:17"
+   "published_at": "2026-12-16 20:06"
   },
   {
    "category": "finance",
-   "title": "法国12月制造业PMI初值 48.7，预期 48.4，前值 47.6。",
-   "summary": "法国12月制造业PMI初值 48.7，预期 48.4，前值 47.6。",
-   "link": "https://wallstreetcn.com/news/global/3216083",
+   "title": "谷歌公司发布Gemini Live1和Gemini Live Duplex 1。",
+   "summary": "谷歌公司发布Gemini Live1和Gemini Live Duplex 1。",
+   "link": "https://wallstreetcn.com/news/global/3216433",
    "source": "华尔街见闻",
-   "published_at": "2026-12-16 08:15"
+   "published_at": "2026-12-16 20:02"
   },
   {
    "category": "finance",
-   "title": "法国12月服务业PMI初值 45.9，预期 48.2，前值 47.7。",
-   "summary": "法国12月服务业PMI初值 45.9，预期 48.2，前值 47.7。",
-   "link": "https://wallstreetcn.com/news/global/3216082",
+   "title": "芝加哥小麦期货跌约2.9%，大豆油涨2.8%",
+   "summary": "周三（12月16日）纽约尾盘，彭博谷物分类指数跌1.3%，报28.5655点。 CBOT玉米期货跌1.41%，报4.3750美元/蒲式耳。 CBOT小麦期货跌2.89%，报5.4625美元/蒲式耳。 CBOT大豆期货跌0.1%，报12.3450美元/蒲式耳，豆粕期货跌2.08%，豆油期货涨2.8%。",
+   "link": "https://wallstreetcn.com/news/global/3216432",
    "source": "华尔街见闻",
-   "published_at": "2026-12-16 08:15"
+   "published_at": "2026-12-16 20:01"
   },
   {
    "category": "finance",
-   "title": "法国12月综合PMI初值 46，前值 47.1。",
-   "summary": "法国12月综合PMI初值 46，前值 47.1。",
-   "link": "https://wallstreetcn.com/news/global/3216081",
+   "title": "美国财长贝森特：我们必须把制药业迁回国内。",
+   "summary": "美国财长贝森特：我们必须把制药业迁回国内。",
+   "link": "https://wallstreetcn.com/news/global/3216430",
    "source": "华尔街见闻",
-   "published_at": "2026-12-16 08:15"
+   "published_at": "2026-12-16 19:54"
   },
   {
    "category": "finance",
-   "title": "豆包工作日活跃用户突破1200万",
-   "summary": "12月16日，字节跳动CEO梁汝波在2026火山引擎FORCE原动力大会上披露，豆包工作上线4个月，日活跃用户突破1200万，飞书与豆包工作的企业客户年度经常性收入（ARR）合计超过65亿元人民币。",
-   "link": "https://wallstreetcn.com/news/global/3216080",
+   "title": "美国财长贝森特：绝对相信25年后美元仍将是全球货币。",
+   "summary": "美国财长贝森特：绝对相信25年后美元仍将是全球货币。",
+   "link": "https://wallstreetcn.com/news/global/3216429",
    "source": "华尔街见闻",
-   "published_at": "2026-12-16 08:11"
-  },
-  {
-   "category": "finance",
-   "title": "Inditex自2017年以来首次市值超越LVMH，成为欧洲市值最高的时尚类公司",
-   "summary": "Zara母公司Inditex SA的市值超越法国奢侈品巨头LVMH，为2017年以来首次。这家西班牙零售商的估值达到1801亿欧元，而LVMH为1796亿欧元。Inditex股价今年上涨2.6%，LVMH则下跌43%。",
-   "link": "https://wallstreetcn.com/news/global/3216079",
-   "source": "华尔街见闻",
-   "published_at": "2026-12-16 08:11"
-  },
-  {
-   "category": "finance",
-   "title": "人工智能交易潮水退去 MSCI全球指数今年涨幅将近归零",
-   "summary": "全球股市今年可能最终惨淡收官，此前一度势头强劲的涨势如今所剩无几，人工智能(AI)交易的退潮，将全球主要股市逼近惨痛的关口。MSCI全球指数8月份时年内涨幅一度超过14%，如今只需再跌不到1%，今年涨幅就将全部归零，标普500指数年内涨幅同样几乎回吐殆尽。亚洲股市的急剧逆转，拖累MSCI新兴市场指数跌入熊市，MSCI亚太指数也濒临熊市边缘。韩国Kospi指数自6月以来已跌去近一半。最初市场出于对A",
-   "link": "https://wallstreetcn.com/news/global/3216078",
-   "source": "华尔街见闻",
-   "published_at": "2026-12-16 08:10"
-  },
-  {
-   "category": "finance",
-   "title": "恒生指数收盘跌0.77%，恒生科技指数跌1.1%",
-   "summary": "地产股下跌，佳兆业集团跌约8%，远洋集团跌约7%。汽车股下跌，吉利汽车跌约4%，比亚迪股份跌约4%，蔚来跌约4%，理想汽车跌约4%。大模型股上涨，MINIMAX涨约6%，智谱涨约3%。",
-   "link": "https://wallstreetcn.com/news/global/3216076",
-   "source": "华尔街见闻",
-   "published_at": "2026-12-16 08:09"
-  },
-  {
-   "category": "finance",
-   "title": "英国国债开盘上涨，2年期国债收益率下跌2个基点至4.64%。",
-   "summary": "英国国债开盘上涨，2年期国债收益率下跌2个基点至4.64%。",
-   "link": "https://wallstreetcn.com/news/global/3216075",
-   "source": "华尔街见闻",
-   "published_at": "2026-12-16 08:03"
-  },
-  {
-   "category": "finance",
-   "title": "欧洲斯托克50指数开盘跌0.4%，德国DAX指数跌0.6%，英国富时100指数跌0.5%，法国CAC",
-   "summary": "欧洲斯托克50指数开盘跌0.4%，德国DAX指数跌0.6%，英国富时100指数跌0.5%，法国CAC 40指数跌0.8%。",
-   "link": "https://wallstreetcn.com/news/global/3216074",
-   "source": "华尔街见闻",
-   "published_at": "2026-12-16 08:01"
-  },
-  {
-   "category": "finance",
-   "title": "问界M8累计交付达20万台",
-   "summary": "12月16日，问界汽车宣布，问界M8上市20个月累计交付突破20万台。",
-   "link": "https://wallstreetcn.com/news/global/3216073",
-   "source": "华尔街见闻",
-   "published_at": "2026-12-16 08:01"
+   "published_at": "2026-12-16 19:54"
   }
  ]
 }
