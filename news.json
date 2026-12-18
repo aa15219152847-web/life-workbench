@@ -1,6 +1,46 @@
 {
- "updated_at": "2026-12-17 22:10",
+ "updated_at": "2026-12-18 05:30",
  "ai": [
+  {
+   "category": "ai",
+   "title": "Grok AI 迎来“下饺子”式更新：马斯克剧透三连发，4.8 下周登场",
+   "summary": "",
+   "link": "https://www.ithome.com/1/043/981.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "动嘴不动手：iPhone Duo 版 Skydive 上线，让 AI 听话自动加购星巴克",
+   "summary": "",
+   "link": "https://www.ithome.com/1/043/927.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "日均惠及 5700 万车次：谷歌“绿灯计划”覆盖百城，路口停车次数暴降 30%",
+   "summary": "",
+   "link": "https://www.ithome.com/1/043/892.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "调查显示：AI 用得越顺手，打工人越怕被觉得“没本事”",
+   "summary": "",
+   "link": "https://www.ithome.com/1/043/867.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "“性价比最高语音对语音模型”：Meta 发布 Muse Realtime Voice，支持中文、每小时 1.41 美元",
+   "summary": "",
+   "link": "https://www.ithome.com/1/043/840.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
   {
    "category": "ai",
    "title": "约 1.1 亿美元买下 17 人团队：独角兽 Replit 发起史上最大规模收购，拿下 AI 开源工具 Cline",
@@ -112,240 +152,208 @@
    "link": "https://www.ithome.com/1/042/545.htm",
    "source": "IT之家",
    "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "浙大博士生孙俊涵号称已“彻底解决 JEPA”引爆 AI 圈：豪言多模态时代正在到来，杨立昆也来围观",
-   "summary": "",
-   "link": "https://www.ithome.com/1/042/206.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "Unsloth 成功量化 DeepSeek V4.1-Flash-1214 模型：64GB 内存以上配置可部署",
-   "summary": "",
-   "link": "https://www.ithome.com/1/042/195.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "日本企业票选 2026 年度汉字：变、耐、高、忍，凸显 AI 改变工作方式、经营环境严峻",
-   "summary": "",
-   "link": "https://www.ithome.com/1/042/118.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "欧盟拟立法禁止 AI 解雇员工，要求重大雇佣决策必须由人类做出",
-   "summary": "",
-   "link": "https://www.ithome.com/1/041/956.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "国产 AI 算力新引擎：DeepSeek 携手华为开发评测集，昇腾效率暴涨 3.57 倍",
-   "summary": "",
-   "link": "https://www.ithome.com/1/041/933.htm",
-   "source": "IT之家",
-   "published_at": ""
   }
  ],
  "finance": [
   {
    "category": "finance",
-   "title": "周四（12月17日）纽约尾盘（周四北京时间05:59），离岸人民币（CNH）兑美元报6.7134元，",
-   "summary": "周四（12月17日）纽约尾盘（周四北京时间05:59），离岸人民币（CNH）兑美元报6.7134元，较周三纽约尾盘涨54点，日内整体交投于6.7228-6.7101元区间，亚太午盘一度逼近9月28日盘中最低位6.7263元、8月28日底部6.7328元、8月7日底部6.75元。",
-   "link": "https://wallstreetcn.com/news/global/3217136",
+   "title": "创业板指跌逾1%，全市场超4000只个股下跌。",
+   "summary": "创业板指跌逾1%，全市场超4000只个股下跌。",
+   "link": "https://wallstreetcn.com/news/global/3217299",
    "source": "华尔街见闻",
-   "published_at": "2026-12-17 22:10"
+   "published_at": "2026-12-18 05:30"
   },
   {
    "category": "finance",
-   "title": "美光科技：预计上半年资本开支大约240亿美元。",
-   "summary": "美光科技：预计上半年资本开支大约240亿美元。",
-   "link": "https://wallstreetcn.com/news/global/3217135",
+   "title": "今年前三季度总需求3.2亿吨 冷链行业发展规模稳中有进",
+   "summary": "中国物流与采购联合会相关负责人今天（18日）在2026冷链产业发展年会上介绍说，今年冷链行业发展规模稳中有进，基础设施“骨架成型”，物流网建设加快推进、食品安全刚性要求等，共同推动冷链行业进入高质量发展新阶段。",
+   "link": "https://wallstreetcn.com/news/global/3217296",
    "source": "华尔街见闻",
-   "published_at": "2026-12-17 22:06"
+   "published_at": "2026-12-18 05:19"
   },
   {
    "category": "finance",
-   "title": "澳大利亚审慎监管局（APRA）发布2026年银行业压力测试报告：澳大利亚银行业系统仍然具有韧性。",
-   "summary": "澳大利亚审慎监管局（APRA）发布2026年银行业压力测试报告：澳大利亚银行业系统仍然具有韧性。",
-   "link": "https://wallstreetcn.com/news/global/3217134",
+   "title": "恒生科技指数午后转跌，早盘一度涨逾1%。",
+   "summary": "恒生科技指数午后转跌，早盘一度涨逾1%。",
+   "link": "https://wallstreetcn.com/news/global/3217294",
    "source": "华尔街见闻",
-   "published_at": "2026-12-17 22:01"
+   "published_at": "2026-12-18 05:10"
   },
   {
    "category": "finance",
-   "title": "周四（12月17日）纽约尾盘，现货黄金涨1.04%，报3694.69美元/盎司。 现货白银涨2.31",
-   "summary": "周四（12月17日）纽约尾盘，现货黄金涨1.04%，报3694.69美元/盎司。 现货白银涨2.31%，报43.4150美元/盎司。 COMEX铜期货涨3.6%，报5.4835美元/磅。",
-   "link": "https://wallstreetcn.com/news/global/3217133",
+   "title": "男子造谣中际旭创被拘",
+   "summary": "苏州市公安局苏州工业园区分局12月18日发布警情通报：近日，我局接中际旭创股份有限公司报警称，有网民在网上发布针对该公司管理层的不实信息。接报后，我局迅速开展调查，查获违法行为人黄某某（男，33岁）。经查，黄某某为博取眼球，在微信群内编造并发布针对中际旭创股份有限公司管理层的虚假信息，相关信息被转发扩散，造成不良影响。",
+   "link": "https://wallstreetcn.com/news/global/3217293",
    "source": "华尔街见闻",
-   "published_at": "2026-12-17 21:58"
+   "published_at": "2026-12-18 05:10"
   },
   {
    "category": "finance",
-   "title": "ERCOT确认嘉楠科技美国得州杜瓦尔县1吉瓦电力项目纳入“第零批次”",
-   "summary": "嘉楠科技（Canaan Inc.）宣布，ERCOT（得州电力可靠性委员会）已完成其资格复核，将嘉楠在美国得克萨斯州的杜瓦尔县（Duval County）电力项目纳入“第零批次”（Batch Zero）的“受研究负荷 - firm（Studied Load – Firm）”资格路径。 杜瓦尔项目代表了嘉楠申请的1吉瓦（GW）负荷，在ERCOT完成资格核查后，仍保留在第零批次中。这一里程碑标志着该项目",
-   "link": "https://wallstreetcn.com/news/global/3217132",
+   "title": "A股三大指数全部转跌，创业板指跌0.5%，深证成指跌0.45%，沪指跌0.01%。AI PC、元件、",
+   "summary": "A股三大指数全部转跌，创业板指跌0.5%，深证成指跌0.45%，沪指跌0.01%。AI PC、元件、房地产板块跌幅居前。",
+   "link": "https://wallstreetcn.com/news/global/3217291",
    "source": "华尔街见闻",
-   "published_at": "2026-12-17 21:52"
+   "published_at": "2026-12-18 05:07"
   },
   {
    "category": "finance",
-   "title": "周四（12月17日），彭博电动汽车价格回报指数涨1.22%，报2687.41点。",
-   "summary": "周四（12月17日），彭博电动汽车价格回报指数涨1.22%，报2687.41点。",
-   "link": "https://wallstreetcn.com/news/global/3217131",
+   "title": "Anthropic辩论AI聊天机器人是否应享有权利。（英国金融时报）",
+   "summary": "Anthropic辩论AI聊天机器人是否应享有权利。（英国金融时报）",
+   "link": "https://wallstreetcn.com/news/global/3217295",
    "source": "华尔街见闻",
-   "published_at": "2026-12-17 21:49"
+   "published_at": "2026-12-18 05:05"
   },
   {
    "category": "finance",
-   "title": "新西兰11月出口 73.6亿纽元，前值 69.5亿纽元。",
-   "summary": "新西兰11月出口 73.6亿纽元，前值 69.5亿纽元。",
-   "link": "https://wallstreetcn.com/news/global/3217130",
+   "title": "泰铢兑美元跌至2025年4月以来的最低水平。",
+   "summary": "泰铢兑美元跌至2025年4月以来的最低水平。",
+   "link": "https://wallstreetcn.com/news/global/3217290",
    "source": "华尔街见闻",
-   "published_at": "2026-12-17 21:45"
+   "published_at": "2026-12-18 05:05"
   },
   {
    "category": "finance",
-   "title": "新西兰11月贸易帐 -13.41亿纽元，前值 -27.72亿纽元。",
-   "summary": "新西兰11月贸易帐 -13.41亿纽元，前值 -27.72亿纽元。",
-   "link": "https://wallstreetcn.com/news/global/3217129",
+   "title": "A股养殖业板块短线走低，京基智农跌停，生物股份、中牧股份、獐子岛、绿康生化、东瑞股份等跟跌。",
+   "summary": "A股养殖业板块短线走低，京基智农跌停，生物股份、中牧股份、獐子岛、绿康生化、东瑞股份等跟跌。",
+   "link": "https://wallstreetcn.com/news/global/3217288",
    "source": "华尔街见闻",
-   "published_at": "2026-12-17 21:45"
+   "published_at": "2026-12-18 05:03"
   },
   {
    "category": "finance",
-   "title": "新西兰11月进口 87亿纽元，前值 97.2亿纽元。",
-   "summary": "新西兰11月进口 87亿纽元，前值 97.2亿纽元。",
-   "link": "https://wallstreetcn.com/news/global/3217128",
+   "title": "铠侠将收购东芝（Toshiba）的菲律宾工厂，预计收购金额将超过300亿日元。（日经新闻）",
+   "summary": "铠侠将收购东芝（Toshiba）的菲律宾工厂，预计收购金额将超过300亿日元。（日经新闻）",
+   "link": "https://wallstreetcn.com/news/global/3217287",
    "source": "华尔街见闻",
-   "published_at": "2026-12-17 21:45"
+   "published_at": "2026-12-18 04:47"
   },
   {
    "category": "finance",
-   "title": "新西兰11月12个月贸易帐 -85.61亿纽元，前值 -75.19亿纽元。",
-   "summary": "新西兰11月12个月贸易帐 -85.61亿纽元，前值 -75.19亿纽元。",
-   "link": "https://wallstreetcn.com/news/global/3217127",
+   "title": "越秀地产19.05亿元底价竞得广州1宗涉宅用地",
+   "summary": "12月18日，广州黄埔区1宗地块出让，用地性质为二类居住用地兼容商业商务用地兼容文化设施用地，土地出让面积21095.4㎡（合31.64亩），规划建筑面积60498㎡（其中住宅54798㎡，商业商办5700㎡），容积率2.87，起始价19.05亿元，起始楼面价31493元/㎡。最终越秀地产以底价19.05亿元竞得该地块，成交楼面价31493元/㎡。",
+   "link": "https://wallstreetcn.com/news/global/3217286",
    "source": "华尔街见闻",
-   "published_at": "2026-12-17 21:45"
+   "published_at": "2026-12-18 04:40"
   },
   {
    "category": "finance",
-   "title": "纳斯达克100 ETF盘后跌0.5%。美光跌5%，闪迪跌3.5%，SK海力士ADR跌3%，Cereb",
-   "summary": "纳斯达克100 ETF盘后跌0.5%。美光跌5%，闪迪跌3.5%，SK海力士ADR跌3%，Cerebras系统、Lumentum、Nebius集团跌1.8%。",
-   "link": "https://wallstreetcn.com/news/global/3217126",
+   "title": "南昌1宗宅地2.41亿元溢价成交",
+   "summary": "12月18日，南昌1宗宅地出让，土地出让面积59.54亩（合39695.33㎡），规划建筑面积47634.4㎡，容积率1.2，起始地价396万元/亩。最终南昌联辉置业有限公司以地价404万元/亩竞得该地块，成交总价2.41亿元，成交楼面价5050元/㎡，溢价率2.02%。",
+   "link": "https://wallstreetcn.com/news/global/3217285",
    "source": "华尔街见闻",
-   "published_at": "2026-12-17 21:34"
+   "published_at": "2026-12-18 04:40"
   },
   {
    "category": "finance",
-   "title": "大摩：AI繁荣可能会在明年见顶",
-   "summary": "据摩根士丹利预计，AI领域的借贷热潮将在2027年达到新的高峰，但此后这一融资狂潮可能逐渐降温。摩根士丹利全球债务资本市场主管阿尼什·沙阿表示：“我确实认为，2027年可能非常接近本轮投资周期的峰值。未来仍将有大量投资和融资活动，但到了2028年及以后，我认为市场将不会再以同样的速度增长。”沙阿表示：“债券发行规模自然会逐渐回落。”他进一步指出：“到了2028年，这些投资将开始产生现金流，因此，企",
-   "link": "https://wallstreetcn.com/news/global/3217125",
+   "title": "长沙1宗宅地溢价11.99%成交",
+   "summary": "12月18日，长沙1宗宅地出让，土地出让面积50949.57㎡（合76.42亩），规划建筑面积101899.14㎡，容积率2，起始价7.42亿元，起始楼面价7280元/㎡。经13轮竞价，最终嘉信地产联合体以总价8.31亿元竞得该地块，成交楼面价8153元/㎡，溢价率11.99%。",
+   "link": "https://wallstreetcn.com/news/global/3217284",
    "source": "华尔街见闻",
-   "published_at": "2026-12-17 21:33"
+   "published_at": "2026-12-18 04:39"
   },
   {
    "category": "finance",
-   "title": "明晟公司MSCI新兴市场股票指数涨1.6%，发展中国家外汇指数涨0.2%。",
-   "summary": "明晟公司MSCI新兴市场股票指数涨1.6%，发展中国家外汇指数涨0.2%。",
-   "link": "https://wallstreetcn.com/news/global/3217124",
+   "title": "新易盛：1.6T光模块已进入大规模放量阶段",
+   "summary": "新易盛在互动平台表示，800G和1.6T光模块为公司今年的主力产品，其中1.6T光模块已进入大规模放量阶段。公司下一代产品商业化稳步推进：NPO产品开发进展顺利，预计2027年批量出货，2028年大规模交付；CPO、OCS等技术领域也已进行了充分的技术和产品布局。",
+   "link": "https://wallstreetcn.com/news/global/3217283",
    "source": "华尔街见闻",
-   "published_at": "2026-12-17 21:33"
+   "published_at": "2026-12-18 04:39"
   },
   {
    "category": "finance",
-   "title": "美光科技：业绩展望受到出口管制及数据中心需求的影响。 短期内受到影响的是NAND闪存，而非DRAM。",
-   "summary": "美光科技：业绩展望受到出口管制及数据中心需求的影响。 短期内受到影响的是NAND闪存，而非DRAM。",
-   "link": "https://wallstreetcn.com/news/global/3217122",
+   "title": "Omdia：2026年第三季度全球LED视频显示屏出货量同比增长2%，收入增长4.4%",
+   "summary": "根据Omdia的最新研究，2026年第三季度全球LED视频显示屏出货量同比增长2%，收入重回增长，同比增长4.4%。高端小像素间距品类的出货量增长依然疲软，而场馆及户外显示屏的需求则在一定程度上缓解了价格压力。各区域市场表现持续呈现显著分化。",
+   "link": "https://wallstreetcn.com/news/global/3217282",
    "source": "华尔街见闻",
-   "published_at": "2026-12-17 21:25"
+   "published_at": "2026-12-18 04:38"
   },
   {
    "category": "finance",
-   "title": "纳指ETF收涨超4.4%，与标普ETF领跑美股大类资产类ETF",
-   "summary": "周四（12月17日），纳斯达克100 ETF收涨4.45%，标普500 ETF涨3.3%，美国布伦特油价基金涨3.05%，新兴市场ETF涨3.01%，罗素2000指数ETF涨2.47%，道指ETF、巴克莱美国可转债ETF涨2.25%，大豆基金涨1.85%，黄金ETF涨1.22%，美国房地产ETF、农产品基金至少涨1.05%，欧元做多、日元做多至多涨0.55%。 做多美元指数收跌0.52%，美国国债",
-   "link": "https://wallstreetcn.com/news/global/3217121",
+   "title": "早间要闻汇总",
+   "summary": "中央农村工作会议在京召开，习近平对做好“三农”工作作出重要指示。 投票比例为7-2！日本央行加息25个基点至1.5%，创1989年泡沫经济时期以来最快的货币收紧步伐。 人形机器人国家标准体系建设指南发布，到2028年至少完成100项关键标准。 中国3年期、10年期国债加权平均中标利率均创新低。 沪指半日涨0.28%，海南板块集体走强。 恒指半日涨0.8%，恒生科技指数基本持平，禾赛涨超10%。",
+   "link": "https://wallstreetcn.com/news/global/3217281",
    "source": "华尔街见闻",
-   "published_at": "2026-12-17 21:24"
+   "published_at": "2026-12-18 04:30"
   },
   {
    "category": "finance",
-   "title": "标普500指数的11个板块中，信息技术/科技板块收涨5.5%，电信板块涨3.81%，能源、可选消费、",
-   "summary": "标普500指数的11个板块中，信息技术/科技板块收涨5.5%，电信板块涨3.81%，能源、可选消费、工业、金融板块至少涨约2.0%。 在科技板块的成分股中，网红券商Robinhood、英伟达、AMD、MPWR、希捷科技、迈威尔科技、高意公司Coherent、Lumentum、SkyDance、Bloom能源、超微电脑等领跑。",
-   "link": "https://wallstreetcn.com/news/global/3217120",
+   "title": "提醒：日内请重点关注（以下均为北京时间）",
+   "summary": "① 14:30 日本央行行长植田和男召开货币政策新闻发布会； ② 15:00 英国11月零售销售； ③ 16:30 欧洲央行管委Kocher在维也纳新闻发布会上介绍（12月17日的）利率决定； ④ 18:00 德国央行发布最新经济预期，欧洲央行管委Ante Zigman在克罗地亚央行举办年度新闻发布会； ⑤ 18:30 俄罗斯央行公布利利率决定； ⑥ 19:00 欧洲央行管委Moulin、Simk",
+   "link": "https://wallstreetcn.com/news/global/3217280",
    "source": "华尔街见闻",
-   "published_at": "2026-12-17 21:20"
+   "published_at": "2026-12-18 04:30"
   },
   {
    "category": "finance",
-   "title": "耐克连续两个季度业绩疲软，销售继续下滑",
-   "summary": "耐克第二财季营收110.2亿美元，分析师分析师预期111.1亿美元。 第二财季总体耐克品牌营收108.2亿美元，分析师预期108.5亿美元。 第二财季库存75亿美元，分析师预期74.3亿美元。 第二财季每股收益（EPS）为0.37美元，上年同期0.53%。 第二财季毛利润率40.8%，上年同期40.6%。 耐克美股盘后跌2.5%。",
-   "link": "https://wallstreetcn.com/news/global/3217119",
+   "title": "高盛预计英国央行将在2027年2月加息25个基点，而此前预测为维持利率不变。",
+   "summary": "高盛预计英国央行将在2027年2月加息25个基点，而此前预测为维持利率不变。",
+   "link": "https://wallstreetcn.com/news/global/3217274",
    "source": "华尔街见闻",
-   "published_at": "2026-12-17 21:15"
+   "published_at": "2026-12-18 03:57"
   },
   {
    "category": "finance",
-   "title": "富时A50期指连续夜盘收涨0.57%，报12761点。",
-   "summary": "富时A50期指连续夜盘收涨0.57%，报12761点。",
-   "link": "https://wallstreetcn.com/news/global/3217117",
+   "title": "港元1个月期银行同业拆息升至2025年5月以来最高水平。",
+   "summary": "港元1个月期银行同业拆息升至2025年5月以来最高水平。",
+   "link": "https://wallstreetcn.com/news/global/3217273",
    "source": "华尔街见闻",
-   "published_at": "2026-12-17 21:15"
+   "published_at": "2026-12-18 03:56"
   },
   {
    "category": "finance",
-   "title": "美光科技：预计第二财季资本支出将与第一财季持平。 持续监测出口管制许可、数据中心法规及融资情况，以及",
-   "summary": "美光科技：预计第二财季资本支出将与第一财季持平。 持续监测出口管制许可、数据中心法规及融资情况，以及影响需求前景的消费市场疲软状况。 仍预计2027年和2028年供需条件将保持紧张，其中DRAM供应比2026年更紧，NAND供应与2026年相当。 预计上半年资本支出约为240亿美元。 预计2027财年下半年的资本支出将高于上半年。 预计在2026及2027自然年，服务器产品出货量同比将实现高双位数",
-   "link": "https://wallstreetcn.com/news/global/3217116",
+   "title": "中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示",
+   "summary": "据新华社，中央农村工作会议17日至18日在北京召开。会议以习近平新时代中国特色社会主义思想为指导，深入贯彻党的二十大和二十届历次全会精神，全面贯彻习近平总书记关于“三农”工作的重要论述和重要指示精神，落实中央经济工作会议精神，分析当前“三农”工作面临的形势，部署2027年“三农”工作。",
+   "link": "https://wallstreetcn.com/news/global/3217272",
    "source": "华尔街见闻",
-   "published_at": "2026-12-17 21:12"
+   "published_at": "2026-12-18 03:45"
   },
   {
    "category": "finance",
-   "title": "周四（12月17日），美股行业ETF普遍上涨，半导体ETF收涨8.33%，科技行业ETF、全球科技股",
-   "summary": "周四（12月17日），美股行业ETF普遍上涨，半导体ETF收涨8.33%，科技行业ETF、全球科技股指数ETF、网络股指数ETF至多涨5.71%，能源业ETF涨2.65%。",
-   "link": "https://wallstreetcn.com/news/global/3217115",
+   "title": "湖北发布暴雪黄色省级预警 注意防范",
+   "summary": "湖北省气象台2026年12月18日10时50分发布暴雪黄色省级预警：17日晚开始，鄂西地区已经出现雨夹雪或小到中雪。预计18日白天，湖北省中西部地区有雨夹雪或小到中雪；18日晚至19日上午降雪加强，荆州、天门、潜江、仙桃、孝感南部、武汉、鄂州、咸宁、黄石、黄冈雨夹雪转大雪到暴雪，其中荆州东部、咸宁、黄石局地大暴雪，新增积雪深度5～15厘米、局地20厘米以上；恩施、宜昌、荆门、孝感北部中雪到大雪、局",
+   "link": "https://wallstreetcn.com/news/global/3217270",
    "source": "华尔街见闻",
-   "published_at": "2026-12-17 21:10"
+   "published_at": "2026-12-18 03:44"
   },
   {
    "category": "finance",
-   "title": "美光科技第一财季调整后营收636.1亿美元，分析师预期621.6亿美元。 第一财季核心数据中心营收2",
-   "summary": "美光科技第一财季调整后营收636.1亿美元，分析师预期621.6亿美元。 第一财季核心数据中心营收208.9亿美元，分析师预期169.6亿美元。 第一财季云存储芯片营收209.1亿美元，分析师预期175.2亿美元。 第一财季调整后利润率87%，分析师预期86.4%。 第一财季调整后每股收益（EPS）为39.93美元，分析师预期38.38美元。 第一财季运营现金流482.5亿美元，分析师预期409.",
-   "link": "https://wallstreetcn.com/news/global/3217113",
+   "title": "中国3年期、10年期国债加权平均中标利率均创新低",
+   "summary": "中国财政部发行3年期债券，规模1100亿元，发行利率1.0289%，边际利率1.0686%，预期1.0600%，投标倍数2.64倍，边际倍数5.43倍； 中国财政部发行10年期债券，规模800亿元，发行利率1.4488%，边际利率1.4647%，预期1.4900%，投标倍数4.04倍，边际倍数1.03倍。",
+   "link": "https://wallstreetcn.com/news/global/3217269",
    "source": "华尔街见闻",
-   "published_at": "2026-12-17 21:01"
+   "published_at": "2026-12-18 03:42"
   },
   {
    "category": "finance",
-   "title": "美国两年期国债收益率涨幅扩大至10个基点。",
-   "summary": "美国两年期国债收益率涨幅扩大至10个基点。",
-   "link": "https://wallstreetcn.com/news/global/3217112",
+   "title": "上证指数早盘收报3626.22点，涨0.28%。 深证成指早盘收报10801.29点，跌0.11%。",
+   "summary": "上证指数早盘收报3626.22点，涨0.28%。 深证成指早盘收报10801.29点，跌0.11%。 创业板指早盘收报2364.06点，跌0.10%。 沪深300早盘收报3997.33点，涨0.12%。 科创50早盘收报1350.16点，涨0.75%。 中证500早盘收报6527.59点，跌0.13%。 中证1000早盘收报6188.98点，跌0.23%。",
+   "link": "https://wallstreetcn.com/news/global/3217265",
    "source": "华尔街见闻",
-   "published_at": "2026-12-17 21:00"
+   "published_at": "2026-12-18 03:31"
   },
   {
    "category": "finance",
-   "title": "纳斯达克金龙中国指数收涨0.34%，报5398.17点。 ETF中，中国科技指数ETF（CQQQ）收",
-   "summary": "纳斯达克金龙中国指数收涨0.34%，报5398.17点。 ETF中，中国科技指数ETF（CQQQ）收涨1.24%，中概互联网指数ETF（KWEB）收涨0.65%。德银嘉实沪深300指数ETF（ASHR）收涨0.63%，XtrackersHarvest中证50（ASHS）收涨0.2%。MSCI新兴市场ex中国ETF（EMXC）收涨3.59%。",
-   "link": "https://wallstreetcn.com/news/global/3217110",
+   "title": "12月18日午间收评：沪指半日涨0.28%，海南板块集体走强",
+   "summary": "1、沪指早间红盘震荡，深成指、创业板指高开回落翻绿。海南板块集体走强，海峡股份、海马汽车、海汽集团、海南海药等多股涨停。旅游、零售等消费股活跃，西安饮食、峨眉山A、新华百货、国光连锁等涨停。电力股临近午盘异动，梅雁吉祥、大连热电、华电辽能涨停。下跌方面，地产股集体下挫，金科股份、绿地控股、荣盛发展等跌停。个股涨多跌少，沪深京三市超2800股飘红，上午半天成交8401亿。午间收盘沪指涨0.28%，深",
+   "link": "https://wallstreetcn.com/news/global/3217264",
    "source": "华尔街见闻",
-   "published_at": "2026-12-17 21:00"
+   "published_at": "2026-12-18 03:30"
   },
   {
    "category": "finance",
-   "title": "标普500指数收涨222.52点，涨幅3.19%，报7196.60点，整体高开高走。标普500相等权",
-   "summary": "标普500指数收涨222.52点，涨幅3.19%，报7196.60点，整体高开高走。标普500相等权重指数涨0.77%，报8443.19点。 道琼斯工业平均指数收涨1057.37点，涨幅2.21%，报48973.79点。 纳斯达克综合指数（纳指）收涨971.677点，涨幅4.14%，报24420.175点。 纳斯达克100指数收涨1153.613点，涨幅4.39%，报27406.295点，跳空高开",
-   "link": "https://wallstreetcn.com/news/global/3217109",
+   "title": "但斌透露最新持仓动向：硬件仅留英伟达和英特尔 已重点转向重仓AI应用",
+   "summary": "12月18日，知名私募投资人但斌在社交平台回应网友关于“昨晚是否减持美光”的提问时表示：“硬件部分，除了英伟达和英特尔，我们目前已经重点转向重仓AI应用方向，我认为2027年大概率是人工智能应用大年，个人看法不一定正确。”",
+   "link": "https://wallstreetcn.com/news/global/3217262",
    "source": "华尔街见闻",
-   "published_at": "2026-12-17 21:00"
+   "published_at": "2026-12-18 03:30"
+  },
+  {
+   "category": "finance",
+   "title": "国债期货早盘收盘，30年期主力合约跌0.38%，10年期主力合约跌0.16%，5年期主力合约跌0.1",
+   "summary": "国债期货早盘收盘，30年期主力合约跌0.38%，10年期主力合约跌0.16%，5年期主力合约跌0.12%，2年期主力合约跌0.05%。",
+   "link": "https://wallstreetcn.com/news/global/3217261",
+   "source": "华尔街见闻",
+   "published_at": "2026-12-18 03:30"
   }
  ]
 }
