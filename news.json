@@ -1,6 +1,94 @@
 {
- "updated_at": "2026-12-18 22:05",
+ "updated_at": "2026-12-19 05:21",
  "ai": [
+  {
+   "category": "ai",
+   "title": "人均年薪 120 万英镑：Anthropic 英国 2025 年 103 个人干出 1.2 亿英镑薪酬，同比增 114.29%",
+   "summary": "",
+   "link": "https://www.ithome.com/1/044/448.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "早上喂鸡、跟马聊大事：Anthropic CEO 阿莫迪称 Claude AI 像金毛犬",
+   "summary": "",
+   "link": "https://www.ithome.com/1/044/437.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "107 万篇新闻洞察：AI 让出稿提速 7.6%、信源减少 6%、评论区冷清 23%",
+   "summary": "",
+   "link": "https://www.ithome.com/1/044/412.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "拒绝让 AI 造出“脱缰野马”：Claude 下一代 Opus 不再帮你研究大模型预训练",
+   "summary": "",
+   "link": "https://www.ithome.com/1/044/408.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "内存占用仅约 30MB：开源版 Skydive 项目 Dive Makeup 登场，能当桌面 AI 导师",
+   "summary": "",
+   "link": "https://www.ithome.com/1/044/405.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "“天书代码”甩给学术界后 Anthropic 数学家低头致歉：一半怪我，一半怪 Claude AI",
+   "summary": "",
+   "link": "https://www.ithome.com/1/044/403.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "11 个程序员撑起微软 AI 王牌？前顾问拆台微软 CEO 纳德拉，他们只是做了面子工程",
+   "summary": "",
+   "link": "https://www.ithome.com/1/044/400.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "谷歌 Gemini Helium 跑分出炉：AI 性能追平 Claude Opus 5.5、成本只要 1/3 左右",
+   "summary": "",
+   "link": "https://www.ithome.com/1/044/395.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "影响约 19 分钟：Claude Mythos 5.2 AI 模型昨日报告错误率上升问题",
+   "summary": "",
+   "link": "https://www.ithome.com/1/044/394.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "近 40 个州政府网站瘫痪：美国多地失业系统陆续遭黑客攻击，临近圣诞假期恐影响民众领救济金",
+   "summary": "",
+   "link": "https://www.ithome.com/1/044/380.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "股价暴涨 12% 创新高：Anthropic 市值冲破 2 万亿美元，跻身全球第七大上市公司",
+   "summary": "",
+   "link": "https://www.ithome.com/1/044/349.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
   {
    "category": "ai",
    "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
@@ -64,208 +152,184 @@
    "link": "https://www.ithome.com/1/043/988.htm",
    "source": "IT之家",
    "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "Grok AI 迎来“下饺子”式更新：马斯克剧透三连发，4.8 下周登场",
-   "summary": "",
-   "link": "https://www.ithome.com/1/043/981.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "动嘴不动手：iPhone Duo 版 Skydive 上线，让 AI 听话自动加购星巴克",
-   "summary": "",
-   "link": "https://www.ithome.com/1/043/927.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "日均惠及 5700 万车次：谷歌“绿灯计划”覆盖百城，路口停车次数暴降 30%",
-   "summary": "",
-   "link": "https://www.ithome.com/1/043/892.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "调查显示：AI 用得越顺手，打工人越怕被觉得“没本事”",
-   "summary": "",
-   "link": "https://www.ithome.com/1/043/867.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "“性价比最高语音对语音模型”：Meta 发布 Muse Realtime Voice，支持中文、每小时 1.41 美元",
-   "summary": "",
-   "link": "https://www.ithome.com/1/043/840.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "约 1.1 亿美元买下 17 人团队：独角兽 Replit 发起史上最大规模收购，拿下 AI 开源工具 Cline",
-   "summary": "",
-   "link": "https://www.ithome.com/1/043/340.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "影响 31 个品牌、303 款显示器！研究员借助 AI 撕开 HDMI 保护，成功录制 4K Netflix 视频",
-   "summary": "",
-   "link": "https://www.ithome.com/1/043/329.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "OpenAI 电脑操作 AI 工具 Skydive 破圈控制宇树机器人，37 秒把可乐放进抽屉",
-   "summary": "",
-   "link": "https://www.ithome.com/1/043/240.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "AI 接管电脑遇“硬茬”：多名网友实测 OpenAI Skydive，微信 Mac 版会强制登出",
-   "summary": "",
-   "link": "https://www.ithome.com/1/043/221.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "OpenAI Skydive 被爆“趁人不在”开挂，AI 绕开规则速通《我的世界》游戏",
-   "summary": "",
-   "link": "https://www.ithome.com/1/043/215.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "无需买 100+ 美元订阅会员：OpenAI 高价控电脑 AI Skydive 刚出，至少 6 款开源平替项目涌现",
-   "summary": "",
-   "link": "https://www.ithome.com/1/043/212.htm",
-   "source": "IT之家",
-   "published_at": ""
   }
  ],
  "finance": [
   {
    "category": "finance",
-   "title": "国际金价周五跌约1%，本周累跌约2%",
-   "summary": "周五（12月18日）纽约尾盘，现货黄金跌0.97%，报3657.35美元/盎司，本周累计下跌1.99%，12月14日亚太盘初转跌，之后维持下跌状态，12月17日北京时间00:30曾跌至3613.67美元。 COMEX黄金期货累跌1.89%，报3673.10美元/盎司，12月14-17日呈现出W形走势，18日回撤。 现货白银跌1.23%，报42.8820美元/盎司，本周累跌2.14%。 COMEX白",
-   "link": "https://wallstreetcn.com/news/global/3217863",
+   "title": "赤兔研究创始人刘迪凡：组合管理能力比深度研究更稀缺，“长期主义”本质是严控回撤并留在牌桌",
+   "summary": "12月19日，在华尔街见闻和中欧国际工商学院联合主办的「Alpha峰会」上，赤兔研究创始人刘迪凡表示，尽调中发现稀缺的不是深度研究，而是组合管理。如果回撤太大引发赎回和团队散伙，基本面正确也救不了组合。真正的长期主义不是永远拿着不动，而是保证明年在熊市里也不亏钱、把自己留在牌桌上。",
+   "link": "https://wallstreetcn.com/news/global/3217937",
    "source": "华尔街见闻",
-   "published_at": "2026-12-18 22:00"
+   "published_at": "2026-12-19 05:19"
   },
   {
    "category": "finance",
-   "title": "斯泰兰蒂斯Stellantis NV打算1月份对美国汽车涨价至少2%，本次涨价与AI驱动的芯片成本上",
-   "summary": "斯泰兰蒂斯Stellantis NV打算1月份对美国汽车涨价至少2%，本次涨价与AI驱动的芯片成本上涨有关。",
-   "link": "https://wallstreetcn.com/news/global/3217862",
+   "title": "国产大飞机新开沪澳航线 首航由全球首架空地互联版C919执飞",
+   "summary": "12月19日，中国东航新开国产大飞机C919“上海浦东—澳门”定期航线。首航航班MU2007由全球首架空地互联版C919客机执飞，这也标志着C919飞向澳门的第一条定期客运航线正式开通，国产大飞机C919实现港澳航点全覆盖。根据计划，未来每天都将有1架C919客机执飞沪澳航线，去程航班计划于12:50从上海浦东国际机场起飞，15:30抵达澳门；回程航班16:30从澳门起飞，18:55抵达上海（具体",
+   "link": "https://wallstreetcn.com/news/global/3217936",
    "source": "华尔街见闻",
-   "published_at": "2026-12-18 21:59"
+   "published_at": "2026-12-19 05:18"
   },
   {
    "category": "finance",
-   "title": "沙特能源大臣：吉赞（Jazan）发电站在周五遭到打击，造成一部分人停电。 之后已经恢复供电。",
-   "summary": "沙特能源大臣：吉赞（Jazan）发电站在周五遭到打击，造成一部分人停电。 之后已经恢复供电。",
-   "link": "https://wallstreetcn.com/news/global/3217859",
+   "title": "追觅确认退出2027 CES展",
+   "summary": "追觅方面确认退出2027 CES，并称公司原计划做主营业务参展，但临时协调困难，因此选择退出。“现阶段公司也希望把更多资源投入到产品、交付和用户服务上。” (一财)",
+   "link": "https://wallstreetcn.com/news/global/3217934",
    "source": "华尔街见闻",
-   "published_at": "2026-12-18 21:44"
+   "published_at": "2026-12-19 05:14"
   },
   {
    "category": "finance",
-   "title": "报道：OpenAI调整架构，首席研究官重新直接管理安全团队",
-   "summary": "OpenAI研究负责人重新直接主管公司安全团队。这家ChatGPT开发商正面临外界对其如何应对强人工智能系统带来新型风险越来越多的审查，这是其最新一轮高管调整。近几周，公司安排安全负责人萨奇·贾恩向首席研究官马克·陈汇报，推翻了今年夏天早些时候的安排。此前公司将研究与安全部门交由米娅·格莱斯主管，这位资历相对浅的高管在公司内部晋升速度很快。 格莱斯将继续负责其他研究部门，包括对齐研究（确保模型按照",
-   "link": "https://wallstreetcn.com/news/global/3217853",
+   "title": "中钢协姜维：未来十年国内用钢需求波动下降，2035年大概率降至8亿吨以下",
+   "summary": "12月19日，在2027钢铁市场展望暨“我的钢铁”年会上，中国钢铁工业协会党委书记、副会长兼秘书长姜维表示，未来十年国内用钢需求总体呈波动下降趋势。其中，“十五五”时期年用钢需求仍将保持在8亿吨以上，到2035年则大概率降至8亿吨以下。",
+   "link": "https://wallstreetcn.com/news/global/3217933",
    "source": "华尔街见闻",
-   "published_at": "2026-12-18 21:31"
+   "published_at": "2026-12-19 05:02"
   },
   {
    "category": "finance",
-   "title": "曼吉奥内因枪杀联合健康的医保高管而获刑逾35年",
-   "summary": "曼吉奥内（Luigi Mangione）因跟踪并在美国曼哈顿人行道上开枪打死联合健康（UNH）一名健康保险业高管，于周五被判处35年以上联邦监禁。这起引发严重对立的案件凸显了美国人对健康保险行业做法的不满。 美国联邦地区法官玛格丽特·加内特在座无虚席的曼哈顿法庭上宣布了这一判决。检方曾建议判处终身监禁，而曼吉奥内的辩护律师则请求判处不超过25年监禁。 曼吉奥内于8月承认，2024年布莱恩·汤普森赴",
-   "link": "https://wallstreetcn.com/news/global/3217851",
+   "title": "河南：加快能源绿色低碳发展 目标到2030年全省新增用电量由新增清洁能源电量覆盖",
+   "summary": "河南省人民政府印发美丽河南建设“十五五”规划，规划提出，加快能源绿色低碳发展。推进化石能源清洁高效利用和安全可靠有序替代，落实国家煤炭消费总量控制要求，合理控制煤电装机规模和发电量，重点削减非电行业用煤，基本完成平原地区农村居民清洁取暖改造、农用散煤清洁能源替代，实现平原地区散煤基本清零。",
+   "link": "https://wallstreetcn.com/news/global/3217932",
    "source": "华尔街见闻",
-   "published_at": "2026-12-18 21:27"
+   "published_at": "2026-12-19 04:59"
   },
   {
    "category": "finance",
-   "title": "【OpenAI：我们的研究人员往往无法判断其AI工具做出了什么决定】OpenAI表示，其研究人员往往",
-   "summary": "【OpenAI：我们的研究人员往往无法判断其AI工具做出了什么决定】OpenAI表示，其研究人员往往无法判断自己的AI工具在代表他们运行实验时做出了什么决定，即使是在研究人员认为最重要的选择上。在针对他们认为最重要的决策问题时，研究人员在尝试作答的情况下，回答准确率为51%，而随机猜测的准确率仅为33%。OpenAI指出，重要的结果会经过额外的检查。事后，研究人员对Codex约6%的决定提出了异议",
-   "link": "https://wallstreetcn.com/news/global/3217850",
+   "title": "赤兔研究创始人刘迪凡：脱离负债和资产结构只喊“拿住”，容易把没有风险意识包装成有信仰",
+   "summary": "12月19日，在华尔街见闻和中欧国际工商学院联合主办的「Alpha峰会」上，赤兔研究创始人刘迪凡表示，大家学巴菲特总爱喊长期持有，但巴菲特的组合里只有30%是个股，其余是保险浮存金、铁路、能源和电力，本质上更像PE，是用极低成本的钱去拿高确定性现金流的资产。全球配置不是空间上“撒胡椒面”，也不是时间上盲目长持，要在原有框架之外看见黑天鹅变量。",
+   "link": "https://wallstreetcn.com/news/global/3217931",
    "source": "华尔街见闻",
-   "published_at": "2026-12-18 21:23"
+   "published_at": "2026-12-19 04:47"
   },
   {
    "category": "finance",
-   "title": "LifeMD扩大与诺和诺德的合作，提供新获批的Glemway®。",
-   "summary": "LifeMD扩大与诺和诺德的合作，提供新获批的Glemway®。",
-   "link": "https://wallstreetcn.com/news/global/3217848",
+   "title": "华发集团完成34.8亿元本息兑付 广东省委金融办发声",
+   "summary": "中共广东省委金融委员会办公室18日晚间发布信息称，今年12月以来，广东债券市场呈现出一组值得关注的双向积极信号。一边是华发集团在评级调整与市场情绪波动的压力下，如期完成四笔公开债本息兑付，合计34.8亿元；另一边是粤海集团、环保集团、河源市国有资产经营有限公司等主体接连成功发行，低利率、高认购成为常态。从“守约兑付”到“逆势发行”，广东融资环境持续向好的底层逻辑正在显现。信用修复不是一句口号，而是",
+   "link": "https://wallstreetcn.com/news/global/3217930",
    "source": "华尔街见闻",
-   "published_at": "2026-12-18 21:18"
+   "published_at": "2026-12-19 04:41"
   },
   {
    "category": "finance",
-   "title": "Anthropic在纳入纳斯达克100指数前一交易日大涨",
-   "summary": "人工智能企业Anthropic PBC股价周五上扬，在即将纳入重要指数之前延续近期上涨行情。该股收盘上涨13%，连续第六个交易日收涨。ANT在这六轮上涨中累计涨幅超30%，自上月上市以来涨幅接近90%。Anthropic将在纳斯达克100指数年度调编中被纳入该指数，调整于12月21日开盘前生效。 在其他AI个股剧烈波动、遭遇抛售压力的市场环境中，该股走势格外亮眼。除指数纳入利好之外，市场对其下一代",
-   "link": "https://wallstreetcn.com/news/global/3217847",
+   "title": "深圳召开全市金融系统工作会议",
+   "summary": "会议指出，全市金融系统紧扣“防风险、强监管、促高质量发展”工作主线，各项工作取得积极成效。严厉打击非法金融活动，稳妥化解中小金融机构风险，坚决守牢金融风险防线。筑牢强监管、严监管氛围，持续提升金融治理效能。深入做好“五篇大文章”，前三季度社融增量同比增长85%，科技、制造、跨境等重点领域贷款保持两位数增长；新增上市公司数量和募资额均实现领跑。推动金融系统党建从“有形覆盖”转向“有效运转”，全面夯实",
+   "link": "https://wallstreetcn.com/news/global/3217929",
    "source": "华尔街见闻",
-   "published_at": "2026-12-18 21:17"
+   "published_at": "2026-12-19 04:26"
   },
   {
    "category": "finance",
-   "title": "富时A50期指连续夜盘收涨0.21%，报12803点。",
-   "summary": "富时A50期指连续夜盘收涨0.21%，报12803点。",
-   "link": "https://wallstreetcn.com/news/global/3217844",
+   "title": "中核三门核电3号机组开始首次装料",
+   "summary": "从中核集团了解到，12月18日15时10分，中核集团旗下中国核电投资控股的三门核电3号机组首次核燃料装载工作正式开始，三门核电二期工程向建成投产发电的目标迈出关键一步。（央视新闻）",
+   "link": "https://wallstreetcn.com/news/global/3217928",
    "source": "华尔街见闻",
-   "published_at": "2026-12-18 21:15"
+   "published_at": "2026-12-19 04:18"
   },
   {
    "category": "finance",
-   "title": "周五（12月18日），美股行业ETF普遍收涨，能源业ETF涨2.32%，网络股指数ETF、可选消费E",
-   "summary": "周五（12月18日），美股行业ETF普遍收涨，能源业ETF涨2.32%，网络股指数ETF、可选消费ETF涨2%，科技行业ETF涨1.69%，半导体ETF涨0.5%表现靠后。 标普500指数的11个板块中，能源板块涨2.37%，可选消费板块涨2.1%，信息技术/科技板块涨1.78%，电信板块涨1.63%。",
-   "link": "https://wallstreetcn.com/news/global/3217843",
+   "title": "江飚获批担任建信投资总裁",
+   "summary": "12月18日，北京金融监管局网站发布批复，核准江飚建信金融资产投资有限公司董事、总裁的任职资格。公司应要求上述核准任职资格人员严格遵守金融监管总局有关监管规定，自本行政许可决定作出之日起3个月内到任，并按要求及时报告到任情况。未在上述规定期限内到任的，本批复文件失效，由决定机关办理行政许可注销手续。",
+   "link": "https://wallstreetcn.com/news/global/3217927",
    "source": "华尔街见闻",
-   "published_at": "2026-12-18 21:13"
+   "published_at": "2026-12-19 04:13"
   },
   {
    "category": "finance",
-   "title": "法拉第未来（FFAI）旗下机器人子公司FF Robotics (FFR) 因股价连续30个交易日低于",
-   "summary": "法拉第未来（FFAI）旗下机器人子公司FF Robotics (FFR) 因股价连续30个交易日低于1美元，收到纳斯达克最低买盘价不合规通知。 与常规情况不同，由于FFR在今年7月刚完成150合1的反向拆股，根据纳斯达克新规，其不再享有常规的180天合规宽限期，面临直接退市风险。 公司表示将继续推进业务执行以恢复合规。",
-   "link": "https://wallstreetcn.com/news/global/3217841",
+   "title": "广发证券刘晨明：打破2027年一致预期需盯紧财政纪律、外需拐点与AI突变三大变数",
+   "summary": "12月19日，在华尔街见闻和中欧国际商学院联合主办的「Alpha峰会」上，广发证券首席策略分析师刘晨明表示，一致预期往往用来被打破，2027年需按时间轴跟踪三大核心变数：一是财政纪律，若打破偏稳格局转向全面扩张，将对白酒与港股互联网产生实质提振，但目前官方定调偏稳，属概率最低、影响最大的右侧变量；",
+   "link": "https://wallstreetcn.com/news/global/3217924",
    "source": "华尔街见闻",
-   "published_at": "2026-12-18 21:12"
+   "published_at": "2026-12-19 03:52"
   },
   {
    "category": "finance",
-   "title": "周五（12月18日），彭博电动汽车价格回报指数涨0.41%，报2695.80点，本周累计上涨2.82",
-   "summary": "周五（12月18日），彭博电动汽车价格回报指数涨0.41%，报2695.80点，本周累计上涨2.82%，期内维持上涨状态，12月14日美股盘初显著上涨，17日再次扩大涨幅。",
-   "link": "https://wallstreetcn.com/news/global/3217838",
+   "title": "启境汽车累计交付量破万",
+   "summary": "12月19日，广汽和华为联合打造的启境品牌第10000台汽车在漠河正式交付，交付车型为启境GX7，车主为短道速滑世界冠军韩天宇。启境汽车累计交付量正式迈过万台关口。（证券时报）",
+   "link": "https://wallstreetcn.com/news/global/3217923",
    "source": "华尔街见闻",
-   "published_at": "2026-12-18 21:09"
+   "published_at": "2026-12-19 03:52"
   },
   {
    "category": "finance",
-   "title": "Quest Diagnostics：约245万名患者受到数据泄露影响。 此次数据泄露未对运营造成实质",
-   "summary": "Quest Diagnostics：约245万名患者受到数据泄露影响。 此次数据泄露未对运营造成实质性影响。 保险覆盖了部分数据泄露相关费用。",
-   "link": "https://wallstreetcn.com/news/global/3217837",
+   "title": "香港特区行政长官李家超将于12月20日至12月22日赴北京述职",
+   "summary": "香港特区行政长官办公室公布，行政长官李家超将于明日（20日）至12月22日到北京述职，向国家领导人汇报香港各方面的最新情况。行政长官办公室主任叶文娟将会随行。在李家超离港期间，由政务司司长陈国基署理行政长官职务。（大湾区之声）",
+   "link": "https://wallstreetcn.com/news/global/3217922",
    "source": "华尔街见闻",
-   "published_at": "2026-12-18 21:03"
+   "published_at": "2026-12-19 03:45"
   },
   {
    "category": "finance",
-   "title": "耐克股价收跌6.7%，创2013年8月以来最低水平。",
-   "summary": "耐克股价收跌6.7%，创2013年8月以来最低水平。",
-   "link": "https://wallstreetcn.com/news/global/3217836",
+   "title": "北京人形计划五年投入30亿布局人形机器人生态",
+   "summary": "北京人形创新中心在其2026年全球生态伙伴大会上透露，未来五年将投入30亿生态资源，覆盖产业、学术、开发者、标准四大圈层，配套举措包括千台本体学术共创、十万GPU小时算力扶持、千万元级场景悬赏与课题奖励、亿元标杆项目扶持以及系统化开发者课程。（蓝鲸新闻）",
+   "link": "https://wallstreetcn.com/news/global/3217921",
    "source": "华尔街见闻",
-   "published_at": "2026-12-18 21:01"
+   "published_at": "2026-12-19 03:37"
+  },
+  {
+   "category": "finance",
+   "title": "国务院食安办等四部门约谈哈尔滨市人民政府主要负责人",
+   "summary": "12月19日，针对哈尔滨市濒死病猪非法屠宰销售事件，国务院食安办、公安部、农业农村部、市场监管总局约谈哈尔滨市人民政府主要负责人。约谈要求，哈尔滨市人民政府要严格落实“四个最严”要求，切实扛起属地责任，深挖彻查事件来龙去脉，及时回应社会关切，严惩重处违法犯罪行为，依法依规依纪对所有涉及人员严肃追责问责。并举一反三，深挖问题根源，堵塞监管漏洞，切实保障肉品质量安全。国务院食安办将会同相关部门对哈尔滨",
+   "link": "https://wallstreetcn.com/news/global/3217920",
+   "source": "华尔街见闻",
+   "published_at": "2026-12-19 03:37"
+  },
+  {
+   "category": "finance",
+   "title": "广发证券刘晨明：2027年一致预期指向盈利降速，配置聚焦红利并可借通道择时",
+   "summary": "12月19日，在华尔街见闻和中欧国际商学院联合主办的「Alpha峰会」上，广发证券首席策略分析师刘晨明表示，境内外机构对2027年最主要的一致预期是盈利增速降速、缺乏明确的基本面投资主线。他拆解称，AI相关样本盈利增速预计回落至30%–40%且市场担忧2028年转负，剔除AI和金融的传统实体经济受价格及PPI同比走弱拖累亦面临压力，叠加后整体增速或从今年的13%–14%降至3%–4%甚至更低。",
+   "link": "https://wallstreetcn.com/news/global/3217919",
+   "source": "华尔街见闻",
+   "published_at": "2026-12-19 03:23"
+  },
+  {
+   "category": "finance",
+   "title": "腾讯WorkBuddy内置模型已接入Qwen4-Max",
+   "summary": "12月19日，腾讯WorkBuddy内置模型宣布已接入Qwen4-Max。该模型是最新一代千问大模型，拥有2.4万亿参数，具备原生视觉能力，支持百万token上下文窗口。腾讯WorkBuddy方面表示，因资源紧张，订阅用户优先调用，未来有资源会逐步面向所有用户开放。",
+   "link": "https://wallstreetcn.com/news/global/3217918",
+   "source": "华尔街见闻",
+   "published_at": "2026-12-19 03:23"
+  },
+  {
+   "category": "finance",
+   "title": "广发证券刘晨明：本轮调整主因微观资金面结构剧变，负向循环已接近尾声",
+   "summary": "12月19日，在华尔街见闻和中欧国际商学院联合主办的「Alpha峰会」上，广发证券首席策略分析师刘晨明表示，本轮光模块与半导体的调整速率和幅度远超常规，甚至超过2007—2008年金融危机时期的有色板块。在缺乏高杠杆配资与全球流动性危机的背景下，核心原因在于微观资金面结构剧变——主动权益公募规模降至2万多亿元，机构排位大幅后移，而绝对收益资金受平仓、风控及负债端约束，在下跌中形成“越跌越减”的负向",
+   "link": "https://wallstreetcn.com/news/global/3217917",
+   "source": "华尔街见闻",
+   "published_at": "2026-12-19 03:04"
+  },
+  {
+   "category": "finance",
+   "title": "广发证券刘晨明：未来一个季度出现像样超跌反弹概率较大，1月下旬至两会是较佳窗口",
+   "summary": "12月19日，在华尔街见闻和中欧国际商学院联合主办的「Alpha峰会」上，广发证券首席策略分析师刘晨明表示，尽管市场已下跌五六个月，但他对未来一个季度内的短期行情偏乐观，认为出现一次像样超跌反弹的概率较大。从历史规律看，2010年以来的17年间，春节前后至两会是A股胜率最高的窗口，中证500、中证1000、中证2000上涨概率达88%，中小盘指数达94%，宽基平均涨幅约6个百分点。节奏上，随着1月",
+   "link": "https://wallstreetcn.com/news/global/3217916",
+   "source": "华尔街见闻",
+   "published_at": "2026-12-19 03:00"
+  },
+  {
+   "category": "finance",
+   "title": "江淮汽车：经初步评估，召回车辆对公司当期经营业绩不产生重大影响",
+   "summary": "江淮汽车12月19日公告，12月19日，工业和信息化部、中央网信办、市场监管总局发布了《关于尊界V800汽车制动踏板总成支架断裂问题调查情况的通报》，针对该调查结果，公司将认真抓好落实，立即启动召回工作。公司就本次事件对相关方造成的影响深表歉意。公司今后将以更严格的要求，持续为用户提供更加安全优质的产品和服务。经公司初步评估，召回车辆对公司当期经营业绩不产生重大影响。相关事项对公司部分车型销售产生",
+   "link": "https://wallstreetcn.com/news/global/3217915",
+   "source": "华尔街见闻",
+   "published_at": "2026-12-19 03:00"
+  },
+  {
+   "category": "finance",
+   "title": "国际问题评论员杨希雨：2027年最容易忽视的“黑天鹅”事件可能是中低收入发展中国家的债务危机，系统性支付危机正在慢慢酝酿",
+   "summary": "12月18日，在华尔街见闻和中欧国际工商学院联合主办的「Alpha峰会」上，对于明年全球市场最可能发生的黑天鹅事件的提问，国际问题评论员、国务院特殊津贴专家杨希雨对华尔街见闻表示，明年的黑天鹅里最不容易预测的，是华尔街机构们没讲到的中低收入发展中国家。他称，人们注意到了美国政府的债务危机，还有以法国为代表的欧洲主权债务危机，这些都是人们已经隐约看到、正朝我们飞来的黑天鹅，但实际上中低收入发展中国家",
+   "link": "https://wallstreetcn.com/news/global/3217914",
+   "source": "华尔街见闻",
+   "published_at": "2026-12-19 02:40"
+  },
+  {
+   "category": "finance",
+   "title": "12月份沪牌拍牌下周六举行 警示价92900元",
+   "summary": "上海国拍公司发布，12月份个人车牌拍卖将于12月26日（10:30-11:30）举行，本月个人客车额度合计拍卖总数5198个。警示价为92900元。",
+   "link": "https://wallstreetcn.com/news/global/3217913",
+   "source": "华尔街见闻",
+   "published_at": "2026-12-19 02:40"
   }
  ]
 }
