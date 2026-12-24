@@ -1,6 +1,78 @@
 {
- "updated_at": "2026-12-23 23:05",
+ "updated_at": "2026-12-24 06:15",
  "ai": [
+  {
+   "category": "ai",
+   "title": "Epoch AI：笔记本能跑的开放权重 AI 模型，平均落后最前沿模型 11 个月",
+   "summary": "",
+   "link": "https://www.ithome.com/1/046/801.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "美国警方试用 AI 转录工具，查错花的时间比省下的还多",
+   "summary": "",
+   "link": "https://www.ithome.com/1/046/798.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "OpenAI 拟推“积分返利”计划，AI 权益换取企业数据",
+   "summary": "",
+   "link": "https://www.ithome.com/1/046/692.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "OneLittleWeb 报告 DeepSeek 官网 2026 访问量同比增 40.6% 创新高，中国市场居首",
+   "summary": "",
+   "link": "https://www.ithome.com/1/046/673.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "Anthropic 惹毛 AI 研究者：杨立昆带头、马斯克力挺，Claude 退订潮已超 30 万美元",
+   "summary": "",
+   "link": "https://www.ithome.com/1/046/671.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "GPT-6.3 Astra 学会听声辨字：仅靠手机录下的写字声，AI 就能猜出你写了什么",
+   "summary": "",
+   "link": "https://www.ithome.com/1/046/663.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "AI 掀起华尔街“冰火两重天”：顶尖交易员狂涨薪，初级分析师饭碗难保",
+   "summary": "",
+   "link": "https://www.ithome.com/1/046/660.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "“我们的老板是 ChatGPT”：当领导用 AI 管人，打工人快被逼疯了",
+   "summary": "",
+   "link": "https://www.ithome.com/1/046/656.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "Claude Code 之父切尔尼公开最新工作流，亲授 12 项 AI 使用心得",
+   "summary": "",
+   "link": "https://www.ithome.com/1/046/621.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
   {
    "category": "ai",
    "title": "OpenAI 奥尔特曼：某些方面 AI 已经比人聪明了，呼吁给 AI 智商“戴上紧箍咒”",
@@ -88,200 +160,192 @@
    "link": "https://www.ithome.com/1/046/017.htm",
    "source": "IT之家",
    "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "24.36MB 装下一座城：Epic 高管用 GPT-Ada 打造“马尔代夫”，88 万个物体、1.1 万栋大楼",
-   "summary": "",
-   "link": "https://www.ithome.com/1/045/760.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "只用 2 周：OpenAI 新 AI 模型 GPT-Ada 手搓约 1.8GB 虚幻引擎 3D 游戏",
-   "summary": "",
-   "link": "https://www.ithome.com/1/045/716.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "纽约州签署两项 AI 新法，生成图片必须“亮明身份”",
-   "summary": "",
-   "link": "https://www.ithome.com/1/045/566.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "纽约时报：英伟达黄仁勋被迫低调，其一手扶植的“开源 AI 军团”遭遇监管逆风",
-   "summary": "",
-   "link": "https://www.ithome.com/1/045/529.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "不到一杯咖啡钱：模拟网络战 DeepSeek 拿下 AI 攻击榜第一，单次约 1.5 元击穿企业内网",
-   "summary": "",
-   "link": "https://www.ithome.com/1/045/449.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "AI 取代打工人，英国研究对人工智能征税",
-   "summary": "",
-   "link": "https://www.ithome.com/1/045/447.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "科技巨头争相招聘能源专家，应对 AI 数据中心庞大电力需求",
-   "summary": "",
-   "link": "https://www.ithome.com/1/045/400.htm",
-   "source": "IT之家",
-   "published_at": ""
   }
  ],
  "finance": [
   {
    "category": "finance",
-   "title": "报道：香港金管局要求银行增派人手应对假期网络安全风险",
-   "summary": "据《香港经济日报》报道，针对日益增长的与人工智能相关的网络安全风险及潜在诈骗，香港金融管理局（HKMA）要求银行在圣诞和新年假期期间确保配备充足的人员。 香港金管局已致函要求银行董事会和管理层确保在IT、网络安全和客户服务运营方面配备充足的人手。",
-   "link": "https://wallstreetcn.com/news/global/3220041",
+   "title": "沪深京三市成交额突破1万亿，较上日此时缩量超400亿。",
+   "summary": "沪深京三市成交额突破1万亿，较上日此时缩量超400亿。",
+   "link": "https://wallstreetcn.com/news/global/3220182",
    "source": "华尔街见闻",
-   "published_at": "2026-12-23 22:55"
+   "published_at": "2026-12-24 06:13"
   },
   {
    "category": "finance",
-   "title": "Citadel Securities就美国SEC废除交易穿透规则提出挑战",
-   "summary": "Citadel Securities正在挑战华尔街监管机构废除一项旨在保证股票交易以最佳公开报价执行的规则的决定。 这家做市商周三向美国联邦上诉法院提交请愿书，要求审查证券交易委员会（SEC）12月18日废除所谓“交易穿透规则（trade-through rule）”的决定。SEC的两名委员表示，该要求导致了过度复杂且碎片化的交易执行市场。",
-   "link": "https://wallstreetcn.com/news/global/3220039",
+   "title": "现货白银日内涨幅达1%，报42.49美元/盎司。",
+   "summary": "现货白银日内涨幅达1%，报42.49美元/盎司。",
+   "link": "https://wallstreetcn.com/news/global/3220180",
    "source": "华尔街见闻",
-   "published_at": "2026-12-23 22:48"
+   "published_at": "2026-12-24 06:13"
   },
   {
    "category": "finance",
-   "title": "SK海力士将向新成立的AI及半导体投资基金出资100亿美元",
-   "summary": "SK海力士发布公告称，将向一只AI及半导体投资基金投入13.4万亿韩元（100亿美元），以分享AI行业的长期增长红利并提高投资回报。 这项投资将通过设立外部基金的方式间接进行。 基金成立后，SK海力士计划于2027年1-12月期间按季度以现金缴付出资款。",
-   "link": "https://wallstreetcn.com/news/global/3220038",
+   "title": "布伦特原油日内跌幅达1.0%，报87.55美元/桶。",
+   "summary": "布伦特原油日内跌幅达1.0%，报87.55美元/桶。",
+   "link": "https://wallstreetcn.com/news/global/3220177",
    "source": "华尔街见闻",
-   "published_at": "2026-12-23 22:39"
+   "published_at": "2026-12-24 06:09"
   },
   {
    "category": "finance",
-   "title": "美国财政部为州特许稳定币发行方设立安全港",
-   "summary": "美国财政部周三宣布最终规则，为现有经州级批准的稳定币发行方设立“过渡期安全港”。在稳定币认证审查委员会评估各州监管框架是否与联邦标准“实质相似”期间，州特许发行方可继续运营，最长可达一年。该宽限政策自2027年1月18日起生效，适用于12月1日前已发行稳定币且获州监管机构批准的合格发行方。此外，针对州监管机构要求制定比联邦规则更严格法规的诉求，财政部最终规则允许各州在“特定边界内”实行高于联邦标准",
-   "link": "https://wallstreetcn.com/news/global/3220037",
+   "title": "苏度科技推进新一轮融资，估值超35亿美元，宁德时代溥泉资本持续加码",
+   "summary": "苏度科技近日持续推进新一轮融资，估值超过35亿美元，宁德时代溥泉资本持续加码，多家机构跟进。宁德时代将进一步深化与苏度的产业合作。本轮融资将主要用于具身智能基础模型的持续研发与迭代、建设基于国产算力的具身训练管线，并加快在高端装备、算力基础设施等领域的规模化落地。（硬AI）",
+   "link": "https://wallstreetcn.com/news/global/3220175",
    "source": "华尔街见闻",
-   "published_at": "2026-12-23 22:39"
+   "published_at": "2026-12-24 06:01"
   },
   {
    "category": "finance",
-   "title": "英伟达在投资者寻求特朗普交易信息的官司中胜诉。（彭博法律）",
-   "summary": "英伟达在投资者寻求特朗普交易信息的官司中胜诉。（彭博法律）",
-   "link": "https://wallstreetcn.com/news/global/3220036",
+   "title": "中央企业资产总额首次突破百万亿元",
+   "summary": "在12月23日至24日举行的中央企业负责人会议上，国务院国资委主任程福波介绍，今年1至11月，中央企业实现增加值9.9万亿元，利润总额2.4万亿元。中央企业资产总额首次突破百万亿元。国民经济压舱石作用充分彰显。 “十五五”开局之年，中央企业在推动科技自立自强、现代化产业体系建设等方面发挥重要作用。其中，组建中央企业科技成果产业化联合体，开放中试服务近2000项。深入实施科技成果应用拓展工程，促进2",
+   "link": "https://wallstreetcn.com/news/global/3220174",
    "source": "华尔街见闻",
-   "published_at": "2026-12-23 22:32"
+   "published_at": "2026-12-24 06:01"
   },
   {
    "category": "finance",
-   "title": "提醒：日内请重点关注（以下均为北京时间）",
-   "summary": "① 时间待定 日本央行行长植田和男加息会议后首次讲话； ② 全天 澳大利亚、德国、法国、英国、美国、加拿大等多国将提前结束股市交易，印尼、菲律宾、丹麦、希腊、意大利、挪威、瑞士、波兰、巴西、委内瑞拉等国休市； ③ 21:30 美国12月19日当周首次申请失业救济人数； 微信小程序搜索“见闻历”，了解更多。",
-   "link": "https://wallstreetcn.com/news/global/3220035",
+   "title": "机构：原厂扩大供应、加速产品迭代，三星明年有望重返HBM营收第一",
+   "summary": "12月24日，根据TrendForce集邦咨询最新存储器产业研究，三大DRAM原厂持续推进HBM产能扩张、产品代际转换，然而因不同供货商的客户组成、合约定价策略各异，将牵动2027年HBM营收市占变化。Samsung（三星）凭借量价齐扬的优势，有望超越SK hynix（SK海力士），重回市占率第一。",
+   "link": "https://wallstreetcn.com/news/global/3220170",
    "source": "华尔街见闻",
-   "published_at": "2026-12-23 22:29"
+   "published_at": "2026-12-24 05:55"
   },
   {
    "category": "finance",
-   "title": "标普道琼斯指数公司正就道琼斯伊斯兰债券投资级精选10%上限指数总回报指数的潜在调整与市场参与者进行咨",
-   "summary": "标普道琼斯指数公司正就道琼斯伊斯兰债券投资级精选10%上限指数总回报指数的潜在调整与市场参与者进行咨询。",
-   "link": "https://wallstreetcn.com/news/global/3220034",
+   "title": "氢离子APP2.0发布，推出医学写作、PPT创作、发现等循证AI功能",
+   "summary": "12月24日消息，氢离子APP升级2.0，医学写作、PPT创作和发现三项功能面向医生全面开放，将氢离子的循证能力从医学问答延伸至科研写作、学术交流、文献追踪等医生工作流中。",
+   "link": "https://wallstreetcn.com/news/global/3220169",
    "source": "华尔街见闻",
-   "published_at": "2026-12-23 22:23"
+   "published_at": "2026-12-24 05:55"
   },
   {
    "category": "finance",
-   "title": "美国参议院Gallego喊话马斯克：多张传票来了。",
-   "summary": "美国参议院Gallego喊话马斯克：多张传票来了。",
-   "link": "https://wallstreetcn.com/news/global/3220032",
+   "title": "广东：强化有组织科研攻关，最高给予5000万元财政支持",
+   "summary": "《关于加快推进传统制造业优化升级的意见》新闻发布会12月24日在广州召开。会上，广东省科技厅副厅长张展生介绍，省科技厅将按照《意见》部署要求，在继续推进各项工作和政策落地见效的基础上，重点抓好以下两方面工作。",
+   "link": "https://wallstreetcn.com/news/global/3220168",
    "source": "华尔街见闻",
-   "published_at": "2026-12-23 22:12"
+   "published_at": "2026-12-24 05:54"
   },
   {
    "category": "finance",
-   "title": "周三（12月23日）纽约尾盘，现货黄金涨涨0.72%，报2625.58美元/盎司，全天呈现出W形反转",
-   "summary": "周三（12月23日）纽约尾盘，现货黄金涨涨0.72%，报2625.58美元/盎司，全天呈现出W形反转行情，北京时间21:30发布美国PCE通胀指标时微幅上扬至2608.55美元，随后走低、23:18刷新日低至3568.30美元，之后持续走高。 现货白银涨1.27%，报42.0620美元/盎司。 COMEX铜期货涨1%，报5.5085美元/磅，也呈现出长尾W形反转。",
-   "link": "https://wallstreetcn.com/news/global/3220031",
+   "title": "我国今年实施城市更新项目近4.8万个",
+   "summary": "从住房城乡建设部获悉，随着全国设市城市实现体检全覆盖，全年预计实施城市更新项目近4.8万个，明年各地将围绕民生实事，全面落实各项城市更新任务。最新数据显示，今年全国城市更新步伐稳步推进，全年预计实施城市更新项目近4.8万个。",
+   "link": "https://wallstreetcn.com/news/global/3220167",
    "source": "华尔街见闻",
-   "published_at": "2026-12-23 22:12"
+   "published_at": "2026-12-24 05:53"
   },
   {
    "category": "finance",
-   "title": "周三（12月23日）纽约尾盘，标普500股指期货最终涨0.94%，道指期货涨0.77%，纳斯达克10",
-   "summary": "周三（12月23日）纽约尾盘，标普500股指期货最终涨0.94%，道指期货涨0.77%，纳斯达克100股指期货涨1.41%。 罗素2000股指期货涨0.62%。",
-   "link": "https://wallstreetcn.com/news/global/3220030",
+   "title": "两只热门宽基ETF放量，科创50ETF易方达（588080）、中证1000ETF华夏（159845）",
+   "summary": "两只热门宽基ETF放量，科创50ETF易方达（588080）、中证1000ETF华夏（159845） 近5分钟成交额分别为14.89亿、11.3亿元，当前成交额分别为55亿、26亿元。",
+   "link": "https://wallstreetcn.com/news/global/3220165",
    "source": "华尔街见闻",
-   "published_at": "2026-12-23 22:06"
+   "published_at": "2026-12-24 05:52"
   },
   {
    "category": "finance",
-   "title": "周三（12月23日）纽约尾盘（周四北京时间05:59），离岸人民币（CNH）兑美元报6.7089元，",
-   "summary": "周三（12月23日）纽约尾盘（周四北京时间05:59），离岸人民币（CNH）兑美元报6.7089元，较周二纽约尾盘涨16点，日内整体交投于6.7140-6.7060元区间。",
-   "link": "https://wallstreetcn.com/news/global/3220029",
+   "title": "全链条打击跨境电商平台走私犯罪 四部门联合发布典型案例",
+   "summary": "近年来，我国跨境电商新业态蓬勃发展，同时，一些不法分子利用跨境电商监管与税收优惠政策，通过伪造交易、支付、物流“三单”信息、“刷单”造假、伪报瞒报等手段实施走私违法活动，偷逃国家税款，破坏海关监管秩序和市场公平竞争环境。最高人民法院、最高人民检察院、公安部、海关总署12月22日下午联合发布典型案例，为有力惩治跨境电商领域走私违法犯罪，统一执法司法尺度。（央视新闻）",
+   "link": "https://wallstreetcn.com/news/global/3220159",
    "source": "华尔街见闻",
-   "published_at": "2026-12-23 22:05"
+   "published_at": "2026-12-24 05:45"
   },
   {
    "category": "finance",
-   "title": "明晟公司MSCI新兴市场股票指数跌0.5%，发展中国家外汇指数涨0.1%。",
-   "summary": "明晟公司MSCI新兴市场股票指数跌0.5%，发展中国家外汇指数涨0.1%。",
-   "link": "https://wallstreetcn.com/news/global/3220026",
+   "title": "中国台湾证交所加权股价指数收高2.1%报38,040.02点。",
+   "summary": "中国台湾证交所加权股价指数收高2.1%报38,040.02点。",
+   "link": "https://wallstreetcn.com/news/global/3220158",
    "source": "华尔街见闻",
-   "published_at": "2026-12-23 22:01"
+   "published_at": "2026-12-24 05:36"
   },
   {
    "category": "finance",
-   "title": "Neuralink完成Link关键研究的第一例手术。",
-   "summary": "Neuralink完成Link关键研究的第一例手术。",
-   "link": "https://wallstreetcn.com/news/global/3220024",
+   "title": "日本首相高市早苗：预计2027财年税收收入为99.8万亿日元。",
+   "summary": "日本首相高市早苗：预计2027财年税收收入为99.8万亿日元。",
+   "link": "https://wallstreetcn.com/news/global/3220157",
    "source": "华尔街见闻",
-   "published_at": "2026-12-23 21:53"
+   "published_at": "2026-12-24 05:35"
   },
   {
    "category": "finance",
-   "title": "美国拟建立针对外国制造电网设备的审查机制",
-   "summary": "根据美国能源部通过电子邮件发布的声明，该部门提议制定一项规则，旨在“保护美国电力基础设施免受外国威胁及供应链薄弱环节带来的风险”。 美国能源部表示，拟议规则旨在建立一套机制，以识别和审查涉及由对美国国家安全构成风险的外国实体生产的大容量电力系统（bulk-power system）电气设备的交易。（彭博）",
-   "link": "https://wallstreetcn.com/news/global/3220018",
+   "title": "华为DriveONE创吉尼斯世界纪录，百公里电耗低至7.62度",
+   "summary": "华为智擎宣布，华为数字能源技术有限公司于11月12日获得吉尼斯世界纪录官方认证，创下“驾驶量产纯电轿车行驶珠三角城市群能耗最低”纪录。",
+   "link": "https://wallstreetcn.com/news/global/3220156",
    "source": "华尔街见闻",
-   "published_at": "2026-12-23 21:37"
+   "published_at": "2026-12-24 05:35"
   },
   {
    "category": "finance",
-   "title": "大豆基金收涨1.5%，与纳指ETF领跑美股大类资产类ETF，布油基金跌3%",
-   "summary": "周三（12月23日），大豆基金收涨1.51%，纳斯达克100 ETF涨1.21%，农产品基金涨0.94%，美国房地产ETF涨0.91%，标普500 ETF、道指ETF至多涨0.79%，黄金ETF涨0.49%，罗素2000 ETF涨0.45%，新兴市场ETF涨0.44%，巴克莱美国可转债ETF、做多美元指数、美国国债20+年ETF至多涨0.43%。 日元做多收跌0.12%，欧元做多跌0.28%，恐慌",
-   "link": "https://wallstreetcn.com/news/global/3220015",
+   "title": "2026电影贺岁档票房已超15亿元",
+   "summary": "截至目前，2026年电影贺岁档票房已超15亿元，2026年度电影总票房已超337亿元。",
+   "link": "https://wallstreetcn.com/news/global/3220154",
    "source": "华尔街见闻",
-   "published_at": "2026-12-23 21:33"
+   "published_at": "2026-12-24 05:27"
   },
   {
    "category": "finance",
-   "title": "巴西国家石油公司与EDF Power Solutions将在巴西开发2.12亿美元风电场",
-   "summary": "巴西国有石油公司巴西国家石油公司（Petrobras）表示，已与法国EDF Power Solutions签署协议，将在巴西巴伊亚州建设一座风电场，预计投资额为12亿雷亚尔（约合2.12亿美元）。 巴西国家石油公司在一份证券文件中表示，该风电场预计将于2029年投入运营，装机容量为167.4兆瓦。 巴西国家石油公司与EDF Power Solutions将各持有该项目50%的股权，并等额出资开发。",
-   "link": "https://wallstreetcn.com/news/global/3220013",
+   "title": "河南：构建多场景人工智能气象预报模型",
+   "summary": "河南省人民政府办公厅印发《河南省气象发展“十五五”规划》，其中提到，构建多场景人工智能气象预报模型。融合卫星、雷达、探空和智能网格实况等数据，建设用于预报预测、决策服务、行业服务等不同领域的人工智能应用训练数据集。基于人工智能研发面向短临和中短期预报要素的预报预测算法，实现温度、降水、风、湿度等要素快速滚动更新和精细化预报。",
+   "link": "https://wallstreetcn.com/news/global/3220152",
    "source": "华尔街见闻",
-   "published_at": "2026-12-23 21:29"
+   "published_at": "2026-12-24 05:24"
   },
   {
    "category": "finance",
-   "title": "拉美货币上涨，投资者评估墨西哥和巴西通胀情况",
-   "summary": "拉美货币上涨，投资者正在评估墨西哥和巴西发布的最新通胀数据，这些数据凸显出该地区顽固的价格压力。 官方数据显示，墨西哥12月上半月年化整体通胀率升至两年来的最高水平，超出央行目标区间。年化通胀率升至4.68%，高于路透社调查经济学家的预期，此前他们预测为4.04%。 墨西哥比索上涨0.4%，当地股指上涨0.2%。 巴西基准Ibovespa股指上涨0.4%，雷亚尔微涨0.3%。 MSCI拉美货币指数",
-   "link": "https://wallstreetcn.com/news/global/3220010",
+   "title": "A股钢铁板块午后异动拉升，重庆钢铁上演“地天板”，股价重回1元上方，山东钢铁、酒钢宏兴、鞍钢股份、安",
+   "summary": "A股钢铁板块午后异动拉升，重庆钢铁上演“地天板”，股价重回1元上方，山东钢铁、酒钢宏兴、鞍钢股份、安阳钢铁、新钢股份等跟涨。",
+   "link": "https://wallstreetcn.com/news/global/3220151",
    "source": "华尔街见闻",
-   "published_at": "2026-12-23 21:17"
+   "published_at": "2026-12-24 05:20"
+  },
+  {
+   "category": "finance",
+   "title": "日本计划大幅提高海上安保相关预算",
+   "summary": "日本政府今天（12月24日）敲定强化海上保安能力的新方针，包括增加高性能巡逻船、扩大无人机等无人装备的使用、强化网络安全以及改善海上保安人员待遇等。日本首相高市早苗当天在相关阁僚会议上表示，计划到2031财年，将海上保安厅初始预算从目前的约3000亿日元增加至约5000亿日元，增幅约为67%。 (CCTV国际时讯)",
+   "link": "https://wallstreetcn.com/news/global/3220148",
+   "source": "华尔街见闻",
+   "published_at": "2026-12-24 05:11"
+  },
+  {
+   "category": "finance",
+   "title": "美国计划向欧洲销售450亿美元液化天然气。（英国金融时报）",
+   "summary": "美国计划向欧洲销售450亿美元液化天然气。（英国金融时报）",
+   "link": "https://wallstreetcn.com/news/global/3220144",
+   "source": "华尔街见闻",
+   "published_at": "2026-12-24 05:06"
+  },
+  {
+   "category": "finance",
+   "title": "日本10月同步指标终值 118.8，初值 119.2。",
+   "summary": "日本10月同步指标终值 118.8，初值 119.2。",
+   "link": "https://wallstreetcn.com/news/global/3220141",
+   "source": "华尔街见闻",
+   "published_at": "2026-12-24 05:00"
+  },
+  {
+   "category": "finance",
+   "title": "日本10月领先指标终值 117.1，初值 117.3。",
+   "summary": "日本10月领先指标终值 117.1，初值 117.3。",
+   "link": "https://wallstreetcn.com/news/global/3220140",
+   "source": "华尔街见闻",
+   "published_at": "2026-12-24 05:00"
+  },
+  {
+   "category": "finance",
+   "title": "魔法原子回应被“变卖”传闻：相关报道不实，正按规划推进融资",
+   "summary": "近日，有消息称，追觅考虑将旗下孵化的人形机器人公司魔法原子（MagicLab）进行变卖，其中包括但不限于打包出售、降低估值进行融资。魔法原子方面回应，相关报道信息不实。魔法原子目前业务营和团队运转正常，按既定规划推进融资工作，目前没有“打包出售”或“变卖”公司。（蓝鲸财经）",
+   "link": "https://wallstreetcn.com/news/global/3220139",
+   "source": "华尔街见闻",
+   "published_at": "2026-12-24 04:59"
+  },
+  {
+   "category": "finance",
+   "title": "腾讯混元模型上新",
+   "summary": "12 月 24 日，腾讯混元发布并开源全新flash 模型 Hy4.1 flash。Hy4.1 flash 进一步扩大了后训练规模，在日常工作、前端、电脑操作（Computer Use）上较 Hy4 flash 进步显著，尤其适用于高频生产力任务。",
+   "link": "https://wallstreetcn.com/news/global/3220135",
+   "source": "华尔街见闻",
+   "published_at": "2026-12-24 04:48"
   }
  ]
 }
