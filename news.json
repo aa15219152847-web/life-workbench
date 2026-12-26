@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26 13:17",
+ "updated_at": "2026-12-26 21:57",
  "ai": [
   {
    "category": "ai",
@@ -27,7 +27,7 @@
   },
   {
    "category": "ai",
-   "title": "OPPO 刘作虎：小布今年回答 150 亿次提问，几乎等于每天回答全世界人 2 个问题",
+   "title": "OPPO 刘作虎：小布今年回答 150 亿次提问",
    "summary": "",
    "link": "https://www.ithome.com/1/047/868.htm",
    "source": "IT之家",
@@ -157,6 +157,54 @@
  "finance": [
   {
    "category": "finance",
+   "title": "土耳其释放了在基金调查中被拘的前Takasbank首席执行官。",
+   "summary": "土耳其释放了在基金调查中被拘的前Takasbank首席执行官。",
+   "link": "https://wallstreetcn.com/news/global/3221272",
+   "source": "华尔街见闻",
+   "published_at": "2026-12-26 14:04"
+  },
+  {
+   "category": "finance",
+   "title": "俄罗斯液化天然气（LNG）争分夺秒赶在迫在眉睫的进口禁令前运抵欧盟。",
+   "summary": "俄罗斯液化天然气（LNG）争分夺秒赶在迫在眉睫的进口禁令前运抵欧盟。",
+   "link": "https://wallstreetcn.com/news/global/3221271",
+   "source": "华尔街见闻",
+   "published_at": "2026-12-26 13:50"
+  },
+  {
+   "category": "finance",
+   "title": "伊通社（IRNA）：伊朗外长阿拉格齐表达了伊朗政府对伊拉克近期局势的关切，并强调了在伊拉克国内保持平",
+   "summary": "伊通社（IRNA）：伊朗外长阿拉格齐表达了伊朗政府对伊拉克近期局势的关切，并强调了在伊拉克国内保持平静、稳定及国家凝聚力的必要性。",
+   "link": "https://wallstreetcn.com/news/global/3221270",
+   "source": "华尔街见闻",
+   "published_at": "2026-12-26 13:42"
+  },
+  {
+   "category": "finance",
+   "title": "俄媒称约20架美国军机向佛罗里达州集结",
+   "summary": "今日俄罗斯通讯社26日援引公开飞行数据报道称，当天，大约20架美国空军飞机从美国多座基地抵达佛罗里达州。该州与古巴的最近距离约150公里。 报道称，约20架不同型号军机于25日夜间开始飞往佛罗里达州，包括KC-135“同温层”加油机、KC-46A“飞马”加油机和C-17“环球霸王”III运输机等。",
+   "link": "https://wallstreetcn.com/news/global/3221269",
+   "source": "华尔街见闻",
+   "published_at": "2026-12-26 13:42"
+  },
+  {
+   "category": "finance",
+   "title": "雷诺因发动机起火风险对Alpine车型发布紧急召回。",
+   "summary": "雷诺因发动机起火风险对Alpine车型发布紧急召回。",
+   "link": "https://wallstreetcn.com/news/global/3221268",
+   "source": "华尔街见闻",
+   "published_at": "2026-12-26 13:29"
+  },
+  {
+   "category": "finance",
+   "title": "福建首座超大容积LNG储罐气压顶升作业完成",
+   "summary": "记者从中核集团获悉，12月26日，国内单罐容量最大的液化天然气（LNG）储罐之一、福建省首座27万立方米超大容积LNG储罐——福建LNG接收站7号储罐气压顶升作业圆满完成。 福建LNG接收站位于莆田秀屿港区，是福建推进生态省建设和中印尼能源合作背景下实施的重大能源与生态工程。接收站已建成6座16万立方米全容储罐，年LNG接卸能力达630万吨，承担福建省70%以上天然气供应。 作为国家储气能力建设重",
+   "link": "https://wallstreetcn.com/news/global/3221266",
+   "source": "华尔街见闻",
+   "published_at": "2026-12-26 13:28"
+  },
+  {
+   "category": "finance",
    "title": "平陆运河新建江海联运码头开工",
    "summary": "据平陆运河集团有限公司消息，12月26日上午，位于广西钦州港果子山作业区的平陆运河新建江海联运码头开工建设。项目整体规划建设10个专业化生产泊位，设计年货物吞吐量1690万吨、年综合通过能力1747万吨，总投资约33.2亿元，建设总工期30个月。（新华社）",
    "link": "https://wallstreetcn.com/news/global/3221265",
@@ -258,62 +306,6 @@
    "link": "https://wallstreetcn.com/news/global/3221243",
    "source": "华尔街见闻",
    "published_at": "2026-12-26 11:56"
-  },
-  {
-   "category": "finance",
-   "title": "伊拉克“真主旅”称，巴格达美国大使馆周边居民必须从当地时间18时起，与大使馆保持至少250米的距离。",
-   "summary": "伊拉克“真主旅”称，巴格达美国大使馆周边居民必须从当地时间18时起，与大使馆保持至少250米的距离。 隶属于“扎伊迪”（al-Zaidi）旗下的“南方银行”（Bank al-Janoub），其所有储户必须在3天内取出各自的资金；逾期之后，再后悔也无济于事。 所有在扎伊迪旗下知名企业工作的员工，必须最迟在3天内彻底离职。",
-   "link": "https://wallstreetcn.com/news/global/3221241",
-   "source": "华尔街见闻",
-   "published_at": "2026-12-26 11:53"
-  },
-  {
-   "category": "finance",
-   "title": "伊拉克媒体称，原定于今日进行的2027年预算表决已推迟。",
-   "summary": "伊拉克媒体称，原定于今日进行的2027年预算表决已推迟。",
-   "link": "https://wallstreetcn.com/news/global/3221240",
-   "source": "华尔街见闻",
-   "published_at": "2026-12-26 11:51"
-  },
-  {
-   "category": "finance",
-   "title": "2026年12月票房破15亿",
-   "summary": "据灯塔专业版，截至12月26日，2026年12月票房（含预售）突破15亿，《复仇者联盟5》《王俊凯“当·潮汐漫溢”演唱会》《悲惨世界》暂列票房前三。",
-   "link": "https://wallstreetcn.com/news/global/3221237",
-   "source": "华尔街见闻",
-   "published_at": "2026-12-26 11:39"
-  },
-  {
-   "category": "finance",
-   "title": "美国得克萨斯州参议院席位被民主党人Talarico翻转拿下，终结民主党在该州长达38年的空白。（Ax",
-   "summary": "美国得克萨斯州参议院席位被民主党人Talarico翻转拿下，终结民主党在该州长达38年的空白。（Axios）",
-   "link": "https://wallstreetcn.com/news/global/3221236",
-   "source": "华尔街见闻",
-   "published_at": "2026-12-26 11:38"
-  },
-  {
-   "category": "finance",
-   "title": "茅台集团王莉：把消费者服务升级为“有温度、可感知”作为主要目标",
-   "summary": "12月26日，在“以消费者为中心，全面推动渠道转型、服务跃升”2027年贵州茅台酒全国渠道商会上，茅台集团党委副书记、总经理王莉表示，茅台连续两年提出以消费者为中心的主线，就是要围绕“平等尊重、情感交互、价值共享”三个关键词，重塑与消费者的关系。",
-   "link": "https://wallstreetcn.com/news/global/3221235",
-   "source": "华尔街见闻",
-   "published_at": "2026-12-26 11:38"
-  },
-  {
-   "category": "finance",
-   "title": "山西省政府与沃尔玛中国举行工作会谈",
-   "summary": "12月25日，山西省委副书记、省长卢东亮与沃尔玛中国高级副总裁及沃尔玛商店业态总裁祝骏一行举行工作会谈。卢东亮指出，沃尔玛是全球最大的零售连锁企业，希望共同顺应消费升级趋势，进一步加大在晋投资布局力度，积极拓展零售新业态、服务新模式、消费新场景，在采购供应、仓储物流、跨境电商等领域深化务实合作，推动更多三晋优品、山西好货进入沃尔玛供应链体系，走向更加广阔的海内外市场。（山西日报）",
-   "link": "https://wallstreetcn.com/news/global/3221231",
-   "source": "华尔街见闻",
-   "published_at": "2026-12-26 11:29"
-  },
-  {
-   "category": "finance",
-   "title": "日本多地大雪致大量航班取消和列车停运",
-   "summary": "据日本媒体26日报道，日本北部和西部地区当天遭遇大雪天气，已导致117个航班取消，400多趟列车停运，位于日本北海道的新千岁机场暂时停止航班进港。",
-   "link": "https://wallstreetcn.com/news/global/3221230",
-   "source": "华尔街见闻",
-   "published_at": "2026-12-26 11:28"
   }
  ]
 }
