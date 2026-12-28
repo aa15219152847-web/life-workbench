@@ -1,6 +1,22 @@
 {
- "updated_at": "2026-12-28 06:48",
+ "updated_at": "2026-12-28 22:34",
  "ai": [
+  {
+   "category": "ai",
+   "title": "调查：2027 年韩国大企业研发招聘将收缩，IT 行业受 AI 影响最为明显",
+   "summary": "",
+   "link": "https://www.ithome.com/1/048/722.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "数学家陶哲轩警告：过度依赖 AI 可能导致“认知肥胖”",
+   "summary": "",
+   "link": "https://www.ithome.com/1/048/510.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
   {
    "category": "ai",
    "title": "AI 当阅卷老师：韩国首尔拟于 2030 年在全市学校普及 AI 主观题评阅系统",
@@ -144,216 +160,168 @@
    "link": "https://www.ithome.com/1/047/794.htm",
    "source": "IT之家",
    "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "“全球最大、最快商用 AI 芯片”陷入寿命争议，Cerebras 遭投资者集体诉讼",
-   "summary": "",
-   "link": "https://www.ithome.com/1/047/776.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "细节拉满：英伟达开源新 AI 智能体，可用代码生成可编辑的 3D 场景",
-   "summary": "",
-   "link": "https://www.ithome.com/1/047/775.htm",
-   "source": "IT之家",
-   "published_at": ""
   }
  ],
  "finance": [
   {
    "category": "finance",
-   "title": "通用物理基础模型公司MirroS获超亿美元投资",
-   "summary": "近日，通用物理基础模型公司“MirroS”（无限镜元）完成天使+轮融资，新增股东包括禾赛科技、达晨财智、国开金融、理想汽车、中关村科学城基金等。MirroS今年已连续完成三轮融资，累计融资获超亿美元，历史投资方包括红杉中国、蓝驰创投、星连资本、SEE Fund 无限基金、云九资本等。公司主张“Coding Reformulates Everthing”，通过Coding重新定义Physical A",
-   "link": "https://wallstreetcn.com/news/global/3221545",
+   "title": "Strategy暂停买入比特币，回购优先股",
+   "summary": "Michael Saylor旗下Strategy Inc.在连续八周买入后暂停了比特币增持，已经回购2.43亿美元的优先股，与此同时这家全球最大的加密货币企业持有者未实现亏损已扩大至约230亿美元。Strategy持有约420亿美元的比特币，平均成本约为每枚75,300美元，该公司利用出售普通股所得资金用于回购并补充现金储备。 Strategy股价周一在纽约下跌3.56%，收于63.60美元，年内",
+   "link": "https://wallstreetcn.com/news/global/3222071",
    "source": "华尔街见闻",
-   "published_at": "2026-12-28 06:47"
+   "published_at": "2026-12-28 22:33"
   },
   {
    "category": "finance",
-   "title": "日本央行据悉敦促地区银行加强应对网络安全风险。（彭博）",
-   "summary": "日本央行据悉敦促地区银行加强应对网络安全风险。（彭博）",
-   "link": "https://wallstreetcn.com/news/global/3221544",
+   "title": "消费级现货跌价，存储市场呈现结构性分化",
+   "summary": "进入12月，存储市场呈现“冰火两重天”态势。一方面，现货市场明显降温。另一方面，原厂的长约价仍在上涨。与此同时，下游客户也在寻求更长期限的供货协议。行业消息显示，多家AI科技公司正在寻求与芯片原厂签订长达7年的供货协议，甚至个别公司提出签订10年期协议，以尽力确保持续、稳定的产能供给。",
+   "link": "https://wallstreetcn.com/news/global/3222070",
    "source": "华尔街见闻",
-   "published_at": "2026-12-28 06:47"
+   "published_at": "2026-12-28 22:33"
   },
   {
    "category": "finance",
-   "title": "中国人民银行法修改拟明确宏观审慎管理目标",
-   "summary": "从十四届全国人大常委会第二十六次会议获悉，中国人民银行法修改拟增加宏观审慎管理目标的内容、完善中国人民银行的职责等。",
-   "link": "https://wallstreetcn.com/news/global/3221543",
+   "title": "提醒：日内请重点关注（以下均为北京时间）",
+   "summary": "① 09:00 摩尔线程MUSA开发者大会（MDC 2026）在北京举行； ② 时间待定 商务部对部分腿式机器人相关物项实施出口管制； ③ 22:00 美国10月FHFA房价指数，S&amp;P/CS20座大城市房价指数； 微信小程序搜索“见闻历”，了解更多。",
+   "link": "https://wallstreetcn.com/news/global/3222066",
    "source": "华尔街见闻",
-   "published_at": "2026-12-28 06:44"
+   "published_at": "2026-12-28 22:30"
   },
   {
    "category": "finance",
-   "title": "两只宽基ETF持续放量，创业板ETF易方达（159915）目前成交100亿，已超昨日全天，中证500",
-   "summary": "两只宽基ETF持续放量，创业板ETF易方达（159915）目前成交100亿，已超昨日全天，中证500ETF嘉实(159922)成交超49亿，较昨日增近20倍。",
-   "link": "https://wallstreetcn.com/news/global/3221541",
+   "title": "2026年上市公司对私募证券投资基金认购金额同比翻倍",
+   "summary": "据私募排排网不完全统计，截至12月27日，今年以来，上市公司认购私募证券投资基金的合计金额近20亿元，相较于去年同期增长超过100%。具体来看，今年以来上市公司对于百亿级私募旗下“含权”产品较为青睐。",
+   "link": "https://wallstreetcn.com/news/global/3222069",
    "source": "华尔街见闻",
-   "published_at": "2026-12-28 06:41"
+   "published_at": "2026-12-28 22:29"
   },
   {
    "category": "finance",
-   "title": "日经225指数收盘下跌0.5%，报59,947.27点。 日本东证指数收盘上涨0.1%，报3,916",
-   "summary": "日经225指数收盘下跌0.5%，报59,947.27点。 日本东证指数收盘上涨0.1%，报3,916.57点。 韩国首尔综指收跌2.05%，报5139.10点。",
-   "link": "https://wallstreetcn.com/news/global/3221538",
+   "title": "A股稳市机制持续发力，本轮借道ETF入市资金已逾万亿",
+   "summary": "过去3个月来，借道股票型ETF入市的资金已超过万亿元。从此轮资金入场节奏与流入方向看，早期尾盘集中放量拉升较多，此后逐步转向盘中大单承接托底，最近资金则更多关注科创成长方向。在部分业内人士看来，大量资金持续涌入股票型ETF，有助于提振市场信心，为后续行情积蓄动能。（上证报）",
+   "link": "https://wallstreetcn.com/news/global/3222068",
    "source": "华尔街见闻",
-   "published_at": "2026-12-28 06:32"
+   "published_at": "2026-12-28 22:28"
   },
   {
    "category": "finance",
-   "title": "厘清智能将逐步开源机器人多尺度物理仿真平台Litchi World",
-   "summary": "厘清智能日前发布Litchi World白皮书，披露其面向机器人训练与评估的多尺度物理仿真平台及开源计划。该平台覆盖城市导航、空间协作与精细操作三类场景，支持声、光、热、力的物理仿真。白皮书显示，已接入的75项任务中，44项实现物理机制复用。后续，厘清智能将从LitchiCore开始逐步开源该平台。（界面）",
-   "link": "https://wallstreetcn.com/news/global/3221536",
+   "title": "理财公司四强投资“图谱”：同守固收底盘，各寻增长新路径",
+   "summary": "32家银行系理财公司中，今年有4家理财公司管理规模超过2万亿元，合计规模占据近三分之一的市场份额。这4家理财公司分别是招银理财、信银理财、兴银理财、光大理财，其中招银理财规模在10月末曾超过3万亿元。近期从业内多方采访了解到，4家理财公司均以固收资产为基本盘，但配置路径各有侧重：招银理财重视量化策略和另类资产；信银理财发挥非标配置优势、加快含权产品扩容；兴银理财深耕固收和中长期产品；光大理财则在混",
+   "link": "https://wallstreetcn.com/news/global/3222065",
    "source": "华尔街见闻",
-   "published_at": "2026-12-28 06:28"
+   "published_at": "2026-12-28 22:21"
   },
   {
    "category": "finance",
-   "title": "沪深京三市成交额突破1万亿，较上日此时缩量超600亿。",
-   "summary": "沪深京三市成交额突破1万亿，较上日此时缩量超600亿。",
-   "link": "https://wallstreetcn.com/news/global/3221535",
+   "title": "标普道琼斯指数公司：将Axiom Solutions、Flex纳入标普500指数，现有成分股Apti",
+   "summary": "标普道琼斯指数公司：将Axiom Solutions、Flex纳入标普500指数，现有成分股Aptiv将被移出。 Ionq将被纳入标普中盘股400指数。",
+   "link": "https://wallstreetcn.com/news/global/3222064",
    "source": "华尔街见闻",
-   "published_at": "2026-12-28 06:27"
+   "published_at": "2026-12-28 22:15"
   },
   {
    "category": "finance",
-   "title": "2026年跨年档预售票房超5000万",
-   "summary": "据猫眼专业版数据，2026年跨年档预售票房超5000万，《五月天5525大电影：昨日重现》领跑跨年档预售票房榜。",
-   "link": "https://wallstreetcn.com/news/global/3221533",
+   "title": "最近24小时，现货比特币跌2%，暂报48660美元，亚太时段持续下跌、北京时间15:45跌至4767",
+   "summary": "最近24小时，现货比特币跌2%，暂报48660美元，亚太时段持续下跌、北京时间15:45跌至47678.38美元，50日均线已经下挫至54636美元，100日均线（暂报68118.70美元）跌穿200日均线（暂报68202.70美元）。 以太坊跌1.63%，暂报1558美元，50日均线跌至1618.231美元，100日均线（暂报2044.303美元）即将跌穿200日均线（暂报2034.943美元）",
+   "link": "https://wallstreetcn.com/news/global/3222062",
    "source": "华尔街见闻",
-   "published_at": "2026-12-28 06:27"
+   "published_at": "2026-12-28 22:12"
   },
   {
    "category": "finance",
-   "title": "港股大模型股持续下挫，智谱港股跌超15%，MINIMAX跌超7%。",
-   "summary": "港股大模型股持续下挫，智谱港股跌超15%，MINIMAX跌超7%。",
-   "link": "https://wallstreetcn.com/news/global/3221532",
+   "title": "周一（12月28日）纽约尾盘，标普500股指期货最终跌0.17%，道指期货跌0.1%，纳斯达克100",
+   "summary": "周一（12月28日）纽约尾盘，标普500股指期货最终跌0.17%，道指期货跌0.1%，纳斯达克100股指期货跌0.28%。 罗素2000股指期货跌0.23%。",
+   "link": "https://wallstreetcn.com/news/global/3222061",
    "source": "华尔街见闻",
-   "published_at": "2026-12-28 06:23"
+   "published_at": "2026-12-28 22:08"
   },
   {
    "category": "finance",
-   "title": "澜沧江－湄公河合作第五次领导人会议桂林宣言——“共启金色新十年，共绘合作新图景”",
-   "summary": "据央视，一、我们，柬埔寨王国、中华人民共和国、老挝人民民主共和国、缅甸联邦共和国、泰王国、越南社会主义共和国六国政府首脑，于2026年12月27日至29日在中国广西桂林举行澜沧江－湄公河合作（简称“澜湄合作”）第五次领导人会议，会议主题为“共启金色新十年，共绘合作新图景”。",
-   "link": "https://wallstreetcn.com/news/global/3221531",
+   "title": "周一（12月28日）纽约尾盘（周二北京时间05:59），离岸人民币（CNH）兑美元报6.6824元，",
+   "summary": "周一（12月28日）纽约尾盘（周二北京时间05:59），离岸人民币（CNH）兑美元报6.6824元，较上周五纽约尾盘涨25点，日内整体交投于6.6897-6.6790元区间。",
+   "link": "https://wallstreetcn.com/news/global/3222060",
    "source": "华尔街见闻",
-   "published_at": "2026-12-28 06:22"
+   "published_at": "2026-12-28 22:08"
   },
   {
    "category": "finance",
-   "title": "高阶惠美子接替关芳弘出任日本文部科学大臣",
-   "summary": "据日本共同社28日报道，日本前厚生劳动副大臣高阶惠美子当天下午在皇居完成任命认证仪式，接替关芳弘出任文部科学大臣。",
-   "link": "https://wallstreetcn.com/news/global/3221530",
+   "title": "周一（12月28日），美股存储芯片与硬件供应链指数涨0.23%，报133.70点，盘初呈现出V形低开",
+   "summary": "周一（12月28日），美股存储芯片与硬件供应链指数涨0.23%，报133.70点，盘初呈现出V形低开高走行情、一度就要收复全部失地，尾盘“显著”反弹。 光通信与网络指数跌0.49%，报79.71点，成分股Adtran、Atx、POET、和康电讯（MSTI）、Lightwave Logic、Semtech、高意公司Coherent领跌，AsteraLabs与博通领涨。 超大规模云服务商（Hypers",
+   "link": "https://wallstreetcn.com/news/global/3222059",
    "source": "华尔街见闻",
-   "published_at": "2026-12-28 06:15"
+   "published_at": "2026-12-28 22:05"
   },
   {
    "category": "finance",
-   "title": "创业板ETF易方达（159915）、中证500ETF嘉实(159922)午后成交再度放量。",
-   "summary": "创业板ETF易方达（159915）、中证500ETF嘉实(159922)午后成交再度放量。",
-   "link": "https://wallstreetcn.com/news/global/3221529",
+   "title": "标普500半导体及其设备指数收涨0.55%，报8859.80点，整体低开高走，尾盘曾涨至8888.5",
+   "summary": "标普500半导体及其设备指数收涨0.55%，报8859.80点，整体低开高走，尾盘曾涨至8888.52点刷新日高。 成分股中，拉姆研究收涨3.84%，泰瑞达涨3.5%，英特尔涨2.4%表现第三，英伟达涨0.01%涨幅最小，在收跌的两只成分股中，高通跌0.27%、美光科技跌1.81%。",
+   "link": "https://wallstreetcn.com/news/global/3222057",
    "source": "华尔街见闻",
-   "published_at": "2026-12-28 06:15"
+   "published_at": "2026-12-28 21:59"
   },
   {
    "category": "finance",
-   "title": "印度卢比兑美元下跌0.5%，至93.3525。",
-   "summary": "印度卢比兑美元下跌0.5%，至93.3525。",
-   "link": "https://wallstreetcn.com/news/global/3221523",
+   "title": "美股七巨头收盘播报｜周一（12月28日），美国科技股七巨头（Magnificent 7）指数跌0.5",
+   "summary": "美股七巨头收盘播报｜周一（12月28日），美国科技股七巨头（Magnificent 7）指数跌0.58%，报207.38点。 “超大”市值科技股指数跌0.49%，报430.11点。",
+   "link": "https://wallstreetcn.com/news/global/3222056",
    "source": "华尔街见闻",
-   "published_at": "2026-12-28 06:06"
+   "published_at": "2026-12-28 21:56"
   },
   {
    "category": "finance",
-   "title": "50余家支付机构遭AI攻击，金蝶、用友紧急发出风险提示",
-   "summary": "12月28日早盘，网络安全、量子科技概念股再度走强。个股方面，天融信、麒麟信安、永信至诚、纬德信息涨幅居前。 消息面上，国内50余家第三方支付机构的银企直连业务端口及相关结算账户遭到黑客借助AI工具发起的入侵。涉事企业多使用金蝶、用友等主流ERP系统，个别企业账户资金被盗划数百万元，部分攻击链条还涉及第四方接口。",
-   "link": "https://wallstreetcn.com/news/global/3221522",
+   "title": "国际金价跌超1.2%，测试3600美元关口",
+   "summary": "周一（12月28日）纽约尾盘，现货黄金跌1.24%，报3594.12美元/盎司，亚太早盘显著下跌，北京时间10:30以来持续震荡于3600美元整数位心理关口附近，50日均线已下移至3814.80美元。 现货白银跌1.76%，报41.8776美元/盎司，整体也呈现出长尾L形走势，50日均线已下移至47.2373美元。 COMEX铜期货跌0.72%，报5.4740美元/磅，07:00曾高开至5.592",
+   "link": "https://wallstreetcn.com/news/global/3222055",
    "source": "华尔街见闻",
-   "published_at": "2026-12-28 06:02"
+   "published_at": "2026-12-28 21:53"
   },
   {
    "category": "finance",
-   "title": "李强出席澜沧江－湄公河合作第五次领导人会议",
-   "summary": "12月28日，国务院总理李强在广西桂林出席澜沧江－湄公河合作第五次领导人会议。李强表示，中方愿同各方一道，启动制定澜湄合作第三个五年行动计划，加快打造“澜湄合作2.0”。",
-   "link": "https://wallstreetcn.com/news/global/3221519",
+   "title": "英伟达CEO黄仁勋在12月22日将93.3万股股票作为礼物，赠送给他和自己妻子的基金会。",
+   "summary": "英伟达CEO黄仁勋在12月22日将93.3万股股票作为礼物，赠送给他和自己妻子的基金会。",
+   "link": "https://wallstreetcn.com/news/global/3222054",
    "source": "华尔街见闻",
-   "published_at": "2026-12-28 05:53"
+   "published_at": "2026-12-28 21:49"
   },
   {
    "category": "finance",
-   "title": "伊朗称三艘油轮在霍尔木兹海峡以东海域触雷起火",
-   "summary": "当地时间28日，伊朗海军表示，27日21时至28日黎明，有3艘油轮在霍尔木兹海峡以东海域的限制区域触雷后起火，目前油轮无法继续航行。（央视新闻）",
-   "link": "https://wallstreetcn.com/news/global/3221518",
+   "title": "明晟公司MSCI新兴市场股票指数跌0.9%，发展中国家外汇指数跌0.1%——结束之前连续三个交易日上",
+   "summary": "明晟公司MSCI新兴市场股票指数跌0.9%，发展中国家外汇指数跌0.1%——结束之前连续三个交易日上涨的趋势。",
+   "link": "https://wallstreetcn.com/news/global/3222051",
    "source": "华尔街见闻",
-   "published_at": "2026-12-28 05:52"
+   "published_at": "2026-12-28 21:37"
   },
   {
    "category": "finance",
-   "title": "SK海力士生产基地发生存储卡盗窃案，总价值超85万元",
-   "summary": "据韩国媒体ChosunBiz报道，SK海力士一处生产基地发生存储卡盗窃案。调查显示，一名合作企业员工把存储卡藏在线缆盒、劳保鞋等物品中，三个多月里多次躲过出入安检，被盗存储卡价值约1.7亿韩元（约合人民币85万元）。",
-   "link": "https://wallstreetcn.com/news/global/3221517",
+   "title": "安理会应中俄要求将召开紧急会议",
+   "summary": "应中国和俄罗斯的要求，联合国安理会将于当地时间今天（12月29日）上午、北京时间今晚召开紧急会议，讨论美国对古巴动武问题。（CCTV国际时讯）",
+   "link": "https://wallstreetcn.com/news/global/3222050",
    "source": "华尔街见闻",
-   "published_at": "2026-12-28 05:46"
+   "published_at": "2026-12-28 21:21"
   },
   {
    "category": "finance",
-   "title": "美元兑日元升至7月30日以来最高水平，最新上涨0.18%，报162.39。",
-   "summary": "美元兑日元升至7月30日以来最高水平，最新上涨0.18%，报162.39。",
-   "link": "https://wallstreetcn.com/news/global/3221516",
+   "title": "富时A50期指连续夜盘收涨0.48%，报12696点。",
+   "summary": "富时A50期指连续夜盘收涨0.48%，报12696点。",
+   "link": "https://wallstreetcn.com/news/global/3222047",
    "source": "华尔街见闻",
-   "published_at": "2026-12-28 05:45"
+   "published_at": "2026-12-28 21:15"
   },
   {
    "category": "finance",
-   "title": "恒生科技指数午后跌幅扩大至3%。迅策跌近13%，智谱跌逾11%，壁仞科技、天数智芯跌超9%。",
-   "summary": "恒生科技指数午后跌幅扩大至3%。迅策跌近13%，智谱跌逾11%，壁仞科技、天数智芯跌超9%。",
-   "link": "https://wallstreetcn.com/news/global/3221514",
+   "title": "美股大类资产类ETF多数收跌，大豆基金跌超1.6%，黄金ETF跌1%",
+   "summary": "周一（12月28日），恐慌指数做多收跌3.38%，大豆基金跌1.64%，农产品基金跌1.12%，黄金ETF跌1.03%，新兴市场ETF跌0.6%，日元做多跌0.52%，欧元做多跌0.38%，纳斯达克100 ETF、罗素2000指数ETF跌0.32%，巴克莱美国可转债ETF跌0.22%，道指ETF跌0.09%。 美国国债20+年ETF涨0.03%，美国房地产ETF涨0.04%，做多美元指数涨0.34",
+   "link": "https://wallstreetcn.com/news/global/3222046",
    "source": "华尔街见闻",
-   "published_at": "2026-12-28 05:35"
+   "published_at": "2026-12-28 21:13"
   },
   {
    "category": "finance",
-   "title": "奇安信上线“AI攻击风险雷达” 已监测到超40个AI攻击框架",
-   "summary": "近日，奇安信威胁情报中心正式上线“AI攻击风险雷达”，对外提供专项AI攻击情报，应对AI攻击从工具辅助向智能体自动化演进带来的安全挑战。奇安信监测数据显示，12月中旬以来，公开披露的AI攻击事件密集增加，近两个月收到的安全事件应急请求已远超今年上半年总和。",
-   "link": "https://wallstreetcn.com/news/global/3221512",
+   "title": "标普500指数的11个板块中，电信板块收跌0.96%，可选消费板块跌0.41%，信息技术/科技板块跌",
+   "summary": "标普500指数的11个板块中，电信板块收跌0.96%，可选消费板块跌0.41%，信息技术/科技板块跌0.11%，原材料板块收涨0.24%，能源板块涨0.5%。 在电信板块，回声星通信、Reddit股份、奈飞、Meta、Applovin领跌，谷歌A跌0.94%。 在可选消费板块，挪威游轮、皇家加勒比邮轮、嘉年华领跌，特斯拉跌1.95%跌幅居前。 雪佛龙收涨1.66%，领跑能源股。 所有成分股中，Vi",
+   "link": "https://wallstreetcn.com/news/global/3222045",
    "source": "华尔街见闻",
-   "published_at": "2026-12-28 05:35"
-  },
-  {
-   "category": "finance",
-   "title": "台交所加权股价指数收低0.4%报37,870.34。",
-   "summary": "台交所加权股价指数收低0.4%报37,870.34。",
-   "link": "https://wallstreetcn.com/news/global/3221515",
-   "source": "华尔街见闻",
-   "published_at": "2026-12-28 05:35"
-  },
-  {
-   "category": "finance",
-   "title": "港股智谱午后跌幅扩大至10%。",
-   "summary": "港股智谱午后跌幅扩大至10%。",
-   "link": "https://wallstreetcn.com/news/global/3221509",
-   "source": "华尔街见闻",
-   "published_at": "2026-12-28 05:22"
-  },
-  {
-   "category": "finance",
-   "title": "A股风电设备板块短线拉升，大金重工涨停，振宏股份、天顺风能、锡华科技、吉鑫科技、通裕重工等纷纷走高。",
-   "summary": "A股风电设备板块短线拉升，大金重工涨停，振宏股份、天顺风能、锡华科技、吉鑫科技、通裕重工等纷纷走高。",
-   "link": "https://wallstreetcn.com/news/global/3221508",
-   "source": "华尔街见闻",
-   "published_at": "2026-12-28 05:19"
-  },
-  {
-   "category": "finance",
-   "title": "风电板块异动拉升，大金重工午后涨停，天顺风能、海力风电、振宏股份、新强联、金雷股份跟涨。",
-   "summary": "风电板块异动拉升，大金重工午后涨停，天顺风能、海力风电、振宏股份、新强联、金雷股份跟涨。",
-   "link": "https://wallstreetcn.com/news/global/3221507",
-   "source": "华尔街见闻",
-   "published_at": "2026-12-28 05:17"
+   "published_at": "2026-12-28 21:11"
   }
  ]
 }
