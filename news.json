@@ -1,6 +1,94 @@
 {
- "updated_at": "2026-12-29 20:02",
+ "updated_at": "2026-12-30 06:40",
  "ai": [
+  {
+   "category": "ai",
+   "title": "历时 40 天接力：openPangu 打通昇腾 950 与 A3 训推全流程，6 大代码仓开源",
+   "summary": "",
+   "link": "https://www.ithome.com/1/049/681.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "16GB 内存就能跑：Unsloth 量化阿里 Qwen4 AI 大模型，单张 RTX 5090 每秒狂飙 450 词元",
+   "summary": "",
+   "link": "https://www.ithome.com/1/049/661.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "用自研真武 810 练出世界最强音：阿里 Qwen-Audio-4-TTS 模型登顶权威 AI 榜单双第一",
+   "summary": "",
+   "link": "https://www.ithome.com/1/049/656.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "实验室排错能力反超 Claude Opus 5.5：月之暗面发布 Kimi 生命科学套件，用 AI 帮科学家破局研发",
+   "summary": "",
+   "link": "https://www.ithome.com/1/049/575.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "Gemini 代码被盗和 AI 监管加码致美股科技股承压，标普 500 现“死亡交叉”",
+   "summary": "",
+   "link": "https://www.ithome.com/1/049/568.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "25 年苹果资深开发者哀叹：GPT-6 等 AI 正瓦解传统软件护城河，明年恐不再手敲代码",
+   "summary": "",
+   "link": "https://www.ithome.com/1/049/498.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "微软新研究让 AI 学会自己“招兵买马”，147 个智能体狂肝 3 小时写赢世界冠军方案",
+   "summary": "",
+   "link": "https://www.ithome.com/1/049/480.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "Claude 陷“间谍软件”风波，OpenAI 顺势补刀并连送两天 AI 额度重置",
+   "summary": "",
+   "link": "https://www.ithome.com/1/049/476.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "AI 魔法对轰：企业用 AI 折磨消费者，人类客服被用户 AI 逼疯",
+   "summary": "",
+   "link": "https://www.ithome.com/1/049/472.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "AI 降本增效已烧到最高管理层：澳洲一公司宣布 CEO 离职，AI 顶上",
+   "summary": "",
+   "link": "https://www.ithome.com/1/049/468.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
+  {
+   "category": "ai",
+   "title": "Meta 首席 AI 官汪滔被曝私下称“人类太蠢了”，本人回应称部分言论遭断章取义",
+   "summary": "",
+   "link": "https://www.ithome.com/1/049/445.htm",
+   "source": "IT之家",
+   "published_at": ""
+  },
   {
    "category": "ai",
    "title": "韩国警方破获利用 AI 参与美国大学入学考试作弊案，30 人被移送检方",
@@ -64,240 +152,208 @@
    "link": "https://www.ithome.com/1/049/087.htm",
    "source": "IT之家",
    "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "AI 时代越努力越吃亏？360 周鸿祎谈“大睡理论”",
-   "summary": "",
-   "link": "https://www.ithome.com/1/049/071.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "“最不对齐模型”：7 名 AI 研究员宣誓作证曝光 OpenAI、Anthropic 安全问题",
-   "summary": "",
-   "link": "https://www.ithome.com/1/049/045.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "曝马斯克的 Grok 4.8 智能指数将超越 Gemini 4 Neon，有望跻身全球第四 AI",
-   "summary": "",
-   "link": "https://www.ithome.com/1/048/890.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "马斯克反驳“赢家通吃”论，称光速限制将催生海量 AI 超级智能",
-   "summary": "",
-   "link": "https://www.ithome.com/1/048/873.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "一段手机视频，GPT-6.3 Astra AI 还原出可漫步的 3D 卧室",
-   "summary": "",
-   "link": "https://www.ithome.com/1/048/865.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "调查：2027 年韩国大企业研发招聘将收缩，IT 行业受 AI 影响最为明显",
-   "summary": "",
-   "link": "https://www.ithome.com/1/048/722.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "数学家陶哲轩警告：过度依赖 AI 可能导致“认知肥胖”",
-   "summary": "",
-   "link": "https://www.ithome.com/1/048/510.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "AI 当阅卷老师：韩国首尔拟于 2030 年在全市学校普及 AI 主观题评阅系统",
-   "summary": "",
-   "link": "https://www.ithome.com/1/048/427.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "IT 打工人破防：日本 2026 年度词汇揭晓，意为“被 AI 淘汰抢饭碗”的「ギュられる」登顶",
-   "summary": "",
-   "link": "https://www.ithome.com/1/048/296.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "AI 能否让人们过上更好的生活？微软 CEO 纳德拉：我也说不准",
-   "summary": "",
-   "link": "https://www.ithome.com/1/048/274.htm",
-   "source": "IT之家",
-   "published_at": ""
-  },
-  {
-   "category": "ai",
-   "title": "9.11 比 9.9 大、洗车建议走过去，韩国“全民 AI”上线 12 天频出常识错误",
-   "summary": "",
-   "link": "https://www.ithome.com/1/048/223.htm",
-   "source": "IT之家",
-   "published_at": ""
   }
  ],
  "finance": [
   {
    "category": "finance",
-   "title": "美国国务卿鲁比奥昨日与古巴劳尔·吉列尔莫·罗德里格斯·卡斯特罗交谈。（纽约时报）",
-   "summary": "美国国务卿鲁比奥昨日与古巴劳尔·吉列尔莫·罗德里格斯·卡斯特罗交谈。（纽约时报）",
-   "link": "https://wallstreetcn.com/news/global/3222809",
+   "title": "【国家中小企业发展基金二期成立】国家中小企业发展基金二期成立大会在北京举行。工业和信息化部总经济师高",
+   "summary": "【国家中小企业发展基金二期成立】国家中小企业发展基金二期成立大会在北京举行。工业和信息化部总经济师高东升出席大会并致辞。国家中小企业发展基金是依据《中小企业促进法》，由国务院批准设立的国家级母基金，旨在发挥财政资金引导带动作用，吸引社会资本扩大中小企业股权投资规模。自2020年6月设立以来，基金聚焦服务国家战略，坚持专业化管理、市场化运营，引领示范带动社会资本“投早、投小、投长期、投硬科技”，投资",
+   "link": "https://wallstreetcn.com/news/global/3223083",
    "source": "华尔街见闻",
-   "published_at": "2026-12-29 20:02"
+   "published_at": "2026-12-30 06:40"
   },
   {
    "category": "finance",
-   "title": "芝加哥小麦期货涨1.9%，玉米涨约1.8%",
-   "summary": "周二（12月29日）纽约尾盘，彭博谷物分类指数涨1.35%，报28.9611点，亚太时段以来持续上涨，美股开盘后加速走高、北京时间22:56刷新日高至29.1346点。 CBOT玉米期货涨1.77%，报4.4525美元/蒲式耳。 CBOT小麦期货涨1.91%，报5.4825美元/蒲式耳。 CBOT大豆期货涨0.52%，报12.6025美元/蒲式耳，豆粕期货涨0.86%，豆油期货涨0.51%。",
-   "link": "https://wallstreetcn.com/news/global/3222808",
+   "title": "日经225指数收盘上涨0.5%，报61,060.46点。 日本东证指数收盘上涨0.6%，报3,981",
+   "summary": "日经225指数收盘上涨0.5%，报61,060.46点。 日本东证指数收盘上涨0.6%，报3,981.45点。 韩国KOSPI指数收跌1.16%，报5177.80点。",
+   "link": "https://wallstreetcn.com/news/global/3223078",
    "source": "华尔街见闻",
-   "published_at": "2026-12-29 20:02"
+   "published_at": "2026-12-30 06:31"
   },
   {
    "category": "finance",
-   "title": "WTI 2月原油期货收跌0.96美元，跌幅1.20%，报78.93美元/桶。 布伦特2月原油期货收跌",
-   "summary": "WTI 2月原油期货收跌0.96美元，跌幅1.20%，报78.93美元/桶。 布伦特2月原油期货收跌0.78美元，跌幅0.87%，报89.37美元/桶。 NYMEX 1月天然气期货收报3.08美元/百万英热单位。 NYMEX 1月汽油期货收报2.4194美元/加仑，NYMEX 1月取暖油期货收报3.0788美元/加仑。",
-   "link": "https://wallstreetcn.com/news/global/3222805",
+   "title": "蔚来法务部公布NOMI知识产权维权进展",
+   "summary": "蔚来法务部发布关于NOMI知识产权维权进展的公告称，注意到市场上针对NOMI及蔚来相关知识产权的侵权行为屡禁不止，这类侵权行为不仅损害蔚来的创新成果，也可能影响用户的产品体验，甚至可能影响行车安全。",
+   "link": "https://wallstreetcn.com/news/global/3223076",
    "source": "华尔街见闻",
-   "published_at": "2026-12-29 19:30"
+   "published_at": "2026-12-30 06:23"
   },
   {
    "category": "finance",
-   "title": "墨西哥外交部表示，墨西哥正寻求达成对古巴的燃料供应协议。",
-   "summary": "墨西哥外交部表示，墨西哥正寻求达成对古巴的燃料供应协议。",
-   "link": "https://wallstreetcn.com/news/global/3222803",
+   "title": "韩国扩大护航任务区 伊朗斥违反国际法",
+   "summary": "韩国国会29日举行全体会议，表决通过延长派驻亚丁湾海域的护航部队（即清海部队）派遣期限的议案，并将其任务区域扩大至更靠近霍尔木兹海峡的区域。伊朗外交部发言人巴加埃当天在社交媒体上表示，该行为违反国际法，助长美国对伊敌对态势，韩方将为此举产生的后果承担责任。",
+   "link": "https://wallstreetcn.com/news/global/3223075",
    "source": "华尔街见闻",
-   "published_at": "2026-12-29 19:26"
+   "published_at": "2026-12-30 06:23"
   },
   {
    "category": "finance",
-   "title": "NYMEX天然气期货涨幅超过5%。",
-   "summary": "NYMEX天然气期货涨幅超过5%。",
-   "link": "https://wallstreetcn.com/news/global/3222802",
+   "title": "李书福：中国汽车产业简单规模扩张、快速放量出海已告一段落，吉利加快迈向“世界的吉利”",
+   "summary": "吉利控股集团董事长李书福发布2027新年致辞，提出要围绕“一个吉利、全面领先”的2030战略目标，加快从“中国的吉利”迈向“世界的吉利”。",
+   "link": "https://wallstreetcn.com/news/global/3223072",
    "source": "华尔街见闻",
-   "published_at": "2026-12-29 19:22"
+   "published_at": "2026-12-30 06:14"
   },
   {
    "category": "finance",
-   "title": "特斯拉门把手调查范围扩大，覆盖2013年以来在美国销售的大部分汽车",
-   "summary": "美国国家公路交通安全管理局（NHTSA）已将针对特斯拉电子门把手的安全调查升级为“工程分析”（Engineering Analysis），调查范围从最初的17.4万辆扩大至约370万辆，涵盖Model S、X、3、Y及Cybertruck全系车型，几乎覆盖特斯拉在美国售出的所有汽车。NHTSA已收到34起相关投诉，其中29起涉及乘员被困，1起受伤。若最终认定存在安全缺陷，特斯拉可能面临大规模召回。",
-   "link": "https://wallstreetcn.com/news/global/3222801",
+   "title": "报道：越南将于1月5日起开放加密货币市场",
+   "summary": "据越南《前锋报》，越南将开放加密货币市场，Sacom加密资产交易所（简称SCEX）将成为该国首家获批的持牌平台，并将于1月5日起提供比特币交易服务。",
+   "link": "https://wallstreetcn.com/news/global/3223071",
    "source": "华尔街见闻",
-   "published_at": "2026-12-29 19:21"
+   "published_at": "2026-12-30 06:13"
   },
   {
    "category": "finance",
-   "title": "现货白银日内跌幅达2.0%，报41.07美元/盎司。",
-   "summary": "现货白银日内跌幅达2.0%，报41.07美元/盎司。",
-   "link": "https://wallstreetcn.com/news/global/3222799",
+   "title": "伊朗称又有三艘油轮在霍尔木兹海峡以东海域起火",
+   "summary": "当地时间30日上午，伊朗军队海军表示，自29日22时30分至30日黎明，又有三艘油轮在霍尔木兹海峡以东的限制区域内航行时触雷起火。因此，在这一期间，在霍尔木兹海峡以东海域起火的油轮总数已达四艘。（央视）",
+   "link": "https://wallstreetcn.com/news/global/3223069",
    "source": "华尔街见闻",
-   "published_at": "2026-12-29 19:19"
+   "published_at": "2026-12-30 06:12"
   },
   {
    "category": "finance",
-   "title": "报道：美国FBI正在调查谷歌遭受的网络攻击",
-   "summary": "美国联邦调查局（FBI）正在调查谷歌遭遇的网络攻击事件：黑客窃取了谷歌两款顶级AI模型的专有代码。这暴露出全球大型科技企业最宝贵的知识产权，极易成为网络入侵的目标。 据知情人士透露，谷歌已经向FBI报案，正配合机构开展调查。母公司Alphabet还向美国证券交易委员会（SEC）提交监管文件，将本次攻击定性为重大事件。（英国金融时报）",
-   "link": "https://wallstreetcn.com/news/global/3222797",
+   "title": "张旭：利率新低之后 2027年债市中枢仍可下移、信用分层更明显",
+   "summary": "近日，光大证券固定收益首席分析师张旭接受新华财经专访时表示，增长、价格、融资状况与政策响应构成债券收益率年度中枢的主要影响因素，机构行为、政府债券供给等更多影响年内节奏。他预计，2027年货币政策仍将保持适度宽松取向，央行有可能降准50BPs，并在确有必要时下调主要政策利率10BPs；10年期国债全年收益率中枢约1.40%、年末约1.35%，30年期国债全年中枢约1.80%、年末约1.70%。信用",
+   "link": "https://wallstreetcn.com/news/global/3223068",
    "source": "华尔街见闻",
-   "published_at": "2026-12-29 19:13"
+   "published_at": "2026-12-30 06:10"
   },
   {
    "category": "finance",
-   "title": "布伦特原油失守87美元/桶，日内跌1.14%。",
-   "summary": "布伦特原油失守87美元/桶，日内跌1.14%。",
-   "link": "https://wallstreetcn.com/news/global/3222796",
+   "title": "集邦咨询：2027年一季度MLCC合约价定价分歧 消费类现货价已现警示",
+   "summary": "集邦咨询表示，2027年第一季MLCC合约价的议价结果已大致确定，不同供应商的定价出现分歧，从持平前一季到季增逾30%不等。值得注意的是，消费类MLCC价格已出现警示。部分地区渠道市场的中低容产品现货价持续下滑，2026年12月下跌幅度已超过第三季涨幅的一半以上，与仍在上涨的合约价走势背离。集邦咨询认为，若2027年1月初库存回补疲弱，第二季消费类合约价格或面临转跌风险；AI规格则仍有供给缺口支撑",
+   "link": "https://wallstreetcn.com/news/global/3223067",
    "source": "华尔街见闻",
-   "published_at": "2026-12-29 19:11"
+   "published_at": "2026-12-30 06:09"
   },
   {
    "category": "finance",
-   "title": "美股费城半导体指数日内跌2.00%，英伟达跌1.53%，博通跌1.33%，美光跌4.57%，英特尔跌",
-   "summary": "美股费城半导体指数日内跌2.00%，英伟达跌1.53%，博通跌1.33%，美光跌4.57%，英特尔跌1.56%，AMD跌1.67%，高通跌1.11%，台积电跌1.52%，阿斯麦跌1.79%。",
-   "link": "https://wallstreetcn.com/news/global/3222795",
+   "title": "小鹏集团总裁王凤英再度减持，12月累计套现约481万港元",
+   "summary": "当地时间12月28日，美国证券交易委员会（SEC）披露的文件显示，王凤英于12月22日在港股市场以每股39.70港元的价格减持3.5万股小鹏集团A类普通股，套现约138.95万港元。此次减持完成后，王凤英仍直接持有小鹏集团151.5万股A类普通股。",
+   "link": "https://wallstreetcn.com/news/global/3223065",
    "source": "华尔街见闻",
-   "published_at": "2026-12-29 19:08"
+   "published_at": "2026-12-30 06:06"
   },
   {
    "category": "finance",
-   "title": "在岸人民币兑美元（CNY）北京时间03:00收报6.6723元，较周一夜盘收盘涨98点。成交量316",
-   "summary": "在岸人民币兑美元（CNY）北京时间03:00收报6.6723元，较周一夜盘收盘涨98点。成交量316.20亿美元。",
-   "link": "https://wallstreetcn.com/news/global/3222792",
+   "title": "特斯拉中国再延购车优惠至明年1月底，尾款立减最高1万元",
+   "summary": "12月30日，特斯拉中国官网更新Model 3、Model Y购车优惠政策。即日起至2027年1月31日（含），下单指定版本车型并按活动要求提车，可享受限时尾款立减、车漆选装优惠及金融权益等。值得一提的是，此次延续的尾款立减和金融特惠方案最早于10月30日推出，此后经过调整，活动期限进一步延长。车漆选装优惠则是特斯拉此前已推出的购车权益。此次特斯拉将尾款立减、车漆选装和金融方案等多项权益一并延续，",
+   "link": "https://wallstreetcn.com/news/global/3223064",
    "source": "华尔街见闻",
-   "published_at": "2026-12-29 19:01"
+   "published_at": "2026-12-30 06:04"
   },
   {
    "category": "finance",
-   "title": "恒生指数主连夜盘收跌0.24%，报22435点。 恒生科技指数主连夜盘收跌0.54%，报3491点。",
-   "summary": "恒生指数主连夜盘收跌0.24%，报22435点。 恒生科技指数主连夜盘收跌0.54%，报3491点。",
-   "link": "https://wallstreetcn.com/news/global/3222791",
+   "title": "小米发布新一代通用机器人基座模型Xiaomi-Robotics-2",
+   "summary": "12月30日，小米技术发文称，小米正式发布新一代通用机器人基座模型Xiaomi-Robotics-2。小米计划于近期全面开源Xiaomi-Robotics-2模型。",
+   "link": "https://wallstreetcn.com/news/global/3223060",
    "source": "华尔街见闻",
-   "published_at": "2026-12-29 19:00"
+   "published_at": "2026-12-30 06:02"
   },
   {
    "category": "finance",
-   "title": "报道：三星显示M17 OLED材料套装获苹果初步批准，将被用于iPhone 20",
-   "summary": "苹果已初步批准三星显示（Samsung Display）专为iPhone 20周年机型开发的下一代OLED材料套装“M17”，面板量产审批预计于2027年5-6月进行。M17相较于iPhone 18 Pro使用的M16，核心突破在于绿色发光层引入磷光敏化荧光（PSF）技术，在维持高发光效率的同时实现更纯净的绿色和更宽的色域（目标BT.2020标准）。不过，由于iPhone 20周年款最终形态和出货",
-   "link": "https://wallstreetcn.com/news/global/3222789",
+   "title": "沪深两市成交额突破1万亿，较上日此时放量超700亿。",
+   "summary": "沪深两市成交额突破1万亿，较上日此时放量超700亿。",
+   "link": "https://wallstreetcn.com/news/global/3223057",
    "source": "华尔街见闻",
-   "published_at": "2026-12-29 18:48"
+   "published_at": "2026-12-30 05:59"
   },
   {
    "category": "finance",
-   "title": "Waymo无人出租车获得美国宾州运营许可",
-   "summary": "谷歌母公司Alphabet旗下Waymo无人出租车抢在特斯拉、Zoox之前获得美国宾夕法尼亚州运营许可该许可为宾州首份同类许可，允许车辆在划定区域内实现无人类方向盘驾驶员运行。拿下宾州这一里程碑之前，Waymo过去一年商业布局规模扩大两倍，业务覆盖美国15座城市，为数百万新增用户提供全自动驾驶服务。 Waymo公布的运营地图划定了费城与匹兹堡的作业范围，现阶段不包含主要高速公路。这份许可系宾州首次",
-   "link": "https://wallstreetcn.com/news/global/3222788",
+   "title": "中微公司ICP刻蚀设备Nanova出货超2000个反应腔",
+   "summary": "近日，中微半导体设备（上海）股份有限公司宣布，公司自主研发的Primo Nanova®12英寸电感耦合等离子体（ICP）刻蚀设备迎来关键里程碑，全球出货突破2000个反应腔。Primo Nanova®是中微公司面向逻辑芯片、DRAM、3DNAND存储芯片推出的ICP低能等离子体刻蚀设备，可最多配置6个反应腔及可选集成除胶反应腔，搭载中微公司自主知识产权的低电容耦合3D线圈、多区细分动态温控静电吸盘",
+   "link": "https://wallstreetcn.com/news/global/3223056",
    "source": "华尔街见闻",
-   "published_at": "2026-12-29 18:34"
+   "published_at": "2026-12-30 05:58"
   },
   {
    "category": "finance",
-   "title": "LME期铜跌1.02%，报11882美元/吨。 LME期铝跌1.18%，报2552美元/吨。 LME",
-   "summary": "LME期铜跌1.02%，报11882美元/吨。 LME期铝跌1.18%，报2552美元/吨。 LME期锌跌0.76%，报3633美元/吨。 LME期铅涨0.24%，报1890.50美元/吨。 LME期镍跌1.61%，报14640美元/吨。 LME期锡跌7.29%，报38886美元/吨。",
-   "link": "https://wallstreetcn.com/news/global/3222787",
+   "title": "机构：MLCC合约价定价分歧，消费类现货价已现警示",
+   "summary": "根据TrendForce集邦咨询最新MLCC产业研究，2026年美国黑色星期五网购支出虽年增逾10%，但因存储器成本攀高，消费电子呈现“量减价增”。ODM厂商面对订单不如预期的情况，于年底盘点前紧缩消费类MLCC库存，12月部分笔记本电脑ODM拉货已年减10%~20%，预期2027年1月的需求可能低于以往淡季的水平。",
+   "link": "https://wallstreetcn.com/news/global/3223050",
    "source": "华尔街见闻",
-   "published_at": "2026-12-29 18:32"
+   "published_at": "2026-12-30 05:56"
   },
   {
    "category": "finance",
-   "title": "上期所原油期货2702合约夜盘收跌1.24%，报566.50元人民币/桶。 沪金夜盘收跌1.24%，",
-   "summary": "上期所原油期货2702合约夜盘收跌1.24%，报566.50元人民币/桶。 沪金夜盘收跌1.24%，沪银收跌1.55%。",
-   "link": "https://wallstreetcn.com/news/global/3222786",
+   "title": "长沙1宗宅地溢价近21%成交",
+   "summary": "12月30日，长沙1宗宅地出让，土地出让面积26482.52平方米，规划建筑面积66206.3平方米，起始价3.24亿元，起始楼面价4900元/平方米。最终河南锦承置业有限公司以3.92亿元竞得该地块，成交楼面价5928元/平方米，溢价率20.97%。",
+   "link": "https://wallstreetcn.com/news/global/3223048",
    "source": "华尔街见闻",
-   "published_at": "2026-12-29 18:30"
+   "published_at": "2026-12-30 05:54"
   },
   {
    "category": "finance",
-   "title": "纳斯达克金龙中国指数跌超4%，美团跌超2.7%，京东、百度跌2.3%，阿里巴巴跌1.6%，腾讯、拼多",
-   "summary": "纳斯达克金龙中国指数跌超4%，美团跌超2.7%，京东、百度跌2.3%，阿里巴巴跌1.6%，腾讯、拼多多跌1.5%，网易跌0.7%，日月光半导体跌0.6%，小米跌0.3%，蔚来目前持平，理想涨0.37%，比亚迪涨2.57%，小鹏涨2.8%，联想涨5.34%。 ETF中，KWEB跌超1.5%，CQQQ跌1%。",
-   "link": "https://wallstreetcn.com/news/global/3222784",
+   "title": "A股红利股午后持续活跃，中国外运涨超5%，交通银行、青岛港、瀚蓝环境、长沙银行、成都银行、华新建材跟",
+   "summary": "A股红利股午后持续活跃，中国外运涨超5%，交通银行、青岛港、瀚蓝环境、长沙银行、成都银行、华新建材跟涨，均创历史新高，锦江航运、浦发银行、沪农商行、盐田港等刷新阶段高点。",
+   "link": "https://wallstreetcn.com/news/global/3223043",
    "source": "华尔街见闻",
-   "published_at": "2026-12-29 18:24"
+   "published_at": "2026-12-30 05:51"
   },
   {
    "category": "finance",
-   "title": "美元指数涨至106.75，为2025年3月以来最高。 欧元兑美元跌至1.0624，创2025年3月以",
-   "summary": "美元指数涨至106.75，为2025年3月以来最高。 欧元兑美元跌至1.0624，创2025年3月以来新低。",
-   "link": "https://wallstreetcn.com/news/global/3222783",
+   "title": "智谱午后跌幅扩大至10%，MINIMAX跌超17%。",
+   "summary": "智谱午后跌幅扩大至10%，MINIMAX跌超17%。",
+   "link": "https://wallstreetcn.com/news/global/3223038",
    "source": "华尔街见闻",
-   "published_at": "2026-12-29 18:17"
+   "published_at": "2026-12-30 05:41"
+  },
+  {
+   "category": "finance",
+   "title": "宁德时代涨幅扩大至4%，A+H股总市值重回1万亿上方。",
+   "summary": "宁德时代涨幅扩大至4%，A+H股总市值重回1万亿上方。",
+   "link": "https://wallstreetcn.com/news/global/3223036",
+   "source": "华尔街见闻",
+   "published_at": "2026-12-30 05:38"
+  },
+  {
+   "category": "finance",
+   "title": "美股股指期货短线拉升，纳指期货涨超0.5%，标普500指数期货涨0.18%，道琼斯指数期货涨0.06",
+   "summary": "美股股指期货短线拉升，纳指期货涨超0.5%，标普500指数期货涨0.18%，道琼斯指数期货涨0.06%。",
+   "link": "https://wallstreetcn.com/news/global/3223035",
+   "source": "华尔街见闻",
+   "published_at": "2026-12-30 05:33"
+  },
+  {
+   "category": "finance",
+   "title": "多只宽基ETF午后拉升放量",
+   "summary": "创业板ETF易方达（159915）、科创50ETF华夏（588000）、中证A500ETF国泰（159338）等多只ETF宽基午后拉升超1%，近5分钟成交额分别为5.02亿、4.98亿、3.16亿元。",
+   "link": "https://wallstreetcn.com/news/global/3223034",
+   "source": "华尔街见闻",
+   "published_at": "2026-12-30 05:26"
+  },
+  {
+   "category": "finance",
+   "title": "韩国叫停Naver收购加密货币交易所运营商Dunamu的交易",
+   "summary": "韩国以存在竞争垄断风险为由，叫停了互联网巨头Naver斥资110亿美元收购加密货币交易所运营商Dunamu的交易。此举重创了双方共同打造全球数字金融平台的计划。根据原计划，该换股交易对Dunamu的估值为15.1万亿韩元（约合113.4 亿美元）。",
+   "link": "https://wallstreetcn.com/news/global/3223033",
+   "source": "华尔街见闻",
+   "published_at": "2026-12-30 05:25"
+  },
+  {
+   "category": "finance",
+   "title": "科创50指数午后拉升，现涨幅扩大至1%。摩尔线程涨超8%，华丰科技、中控技术、中微公司涨幅居前。",
+   "summary": "科创50指数午后拉升，现涨幅扩大至1%。摩尔线程涨超8%，华丰科技、中控技术、中微公司涨幅居前。",
+   "link": "https://wallstreetcn.com/news/global/3223032",
+   "source": "华尔街见闻",
+   "published_at": "2026-12-30 05:22"
+  },
+  {
+   "category": "finance",
+   "title": "A股小金属概念震荡拉升，章源钨业、盛龙股份午后涨停，翔鹭钨业、金钼股份、厦门钨业、宝武镁业跟涨。",
+   "summary": "A股小金属概念震荡拉升，章源钨业、盛龙股份午后涨停，翔鹭钨业、金钼股份、厦门钨业、宝武镁业跟涨。",
+   "link": "https://wallstreetcn.com/news/global/3223031",
+   "source": "华尔街见闻",
+   "published_at": "2026-12-30 05:19"
+  },
+  {
+   "category": "finance",
+   "title": "A股三大指数午后集体翻红，创业板指此前一度跌超1%。 富时中国A50指数期货涨幅扩大至2%。",
+   "summary": "A股三大指数午后集体翻红，创业板指此前一度跌超1%。 富时中国A50指数期货涨幅扩大至2%。",
+   "link": "https://wallstreetcn.com/news/global/3223029",
+   "source": "华尔街见闻",
+   "published_at": "2026-12-30 05:18"
   }
  ]
 }
